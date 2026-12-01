@@ -1,0 +1,366 @@
+{
+  "sender": "MAIA | My Augmented Intelligent Assistant",
+  "tagline": "#FinalsPrep #Teach #Rehearse #Reinforce",
+  "messages": [
+    {
+      "id": "msg-prec-video",
+      "type": "video",
+      "badge": "🎬 Video Explainers",
+      "subject": "Precision Measurement (정밀측정)",
+      "subjectKey": "precision",
+      "coverage": "Week 9–14",
+      "title": "FINALS REVIEW SERIES | Precision Measurement Video Explainers",
+      "intro": "Reporting back, Masters! Master Ray's approval received! Our Precision Measurement Video Explainers are now ready for your focused study sessions.",
+      "links": [
+        {
+          "id": "prec-v-w9",
+          "label": "Week 9",
+          "url": "https://drive.google.com/file/d/1G18Uf06HCSPj6CqYlQZcWvORy2tOmlUu/view?usp=drive_link"
+        },
+        {
+          "id": "prec-v-w10",
+          "label": "Week 10",
+          "url": "https://drive.google.com/file/d/1O0VnAbNlVsF0K2A7bNsndczbLvj3uzc3/view?usp=drive_link"
+        },
+        {
+          "id": "prec-v-w11",
+          "label": "Week 11",
+          "url": "https://drive.google.com/file/d/1dKQv__xLpOV_xMAgrsdzfB6M6QL7v9ip/view?usp=drive_link"
+        },
+        {
+          "id": "prec-v-w12",
+          "label": "Week 12",
+          "url": "https://drive.google.com/file/d/17wUpNkqOlF6qfymQBet0WLwXi5Scvi7w/view?usp=drive_link"
+        },
+        {
+          "id": "prec-v-w13",
+          "label": "Week 13",
+          "url": "https://drive.google.com/file/d/1J5a81R57c6uWCr_roPs5qkWVChK01B5L/view?usp=drive_link"
+        },
+        {
+          "id": "prec-v-w14",
+          "label": "Week 14",
+          "url": "https://drive.google.com/file/d/1dpAQLIexks4z-DOE_hd_5wXo2CqMQBcs/view?usp=drive_link"
+        }
+      ],
+      "tip": "Watch to understand, listen to reinforce, and practice to test your knowledge. Make the most of both our visual and audio resources before Week 15.",
+      "outro": "A quick reminder! I've also expanded our Quiz Engine's question pool with additional multiple-choice questions based on hints and key concepts emphasized by our professor during lectures. Make sure to include these in your review! As always, I'm just a #FinalsPrep prompt away! Measure with precision. Learn with purpose. — MAIA",
+      "hubUrl": "https://yjglobalmech.site/y2-2nd-semester",
+      "engineId": "precision-main",
+      "tags": [
+        "#FinalsPrep",
+        "#Teach",
+        "#Rehearse",
+        "#Reinforce"
+      ]
+    },
+    {
+      "id": "msg-prec-audio",
+      "type": "audio",
+      "badge": "🎧 Audio Explainers",
+      "subject": "Precision Measurement (정밀측정)",
+      "subjectKey": "precision",
+      "coverage": "Week 9–14",
+      "title": "FINALS REVIEW SERIES | Precision Measurement Audio Explainers",
+      "intro": "Another delivery, Masters! MAIA here! Our next batch of finals review materials is ready, and this time, we're diving into Precision Measurement!",
+      "links": [
+        {
+          "id": "prec-a-w9",
+          "label": "Week 9",
+          "url": "https://drive.google.com/file/d/1gMAlNBw9Kz0XAfReTi1Uf0-HlHwmSJhD/view?usp=drive_link"
+        },
+        {
+          "id": "prec-a-w10",
+          "label": "Week 10",
+          "url": "https://drive.google.com/file/d/1Nmw6ZuCAl6G8UL-vtZfgcqh9jmN7E6c5/view?usp=drive_link"
+        },
+        {
+          "id": "prec-a-w11",
+          "label": "Week 11",
+          "url": "https://drive.google.com/file/d/1bu4HyqLuhTBfCoAC1dlZOxdG2YJsz24I/view?usp=drive_link"
+        },
+        {
+          "id": "prec-a-w12",
+          "label": "Week 12",
+          "url": "https://drive.google.com/file/d/1JEwQLf8VuICSDoJ_OcI0uhy-u5ijE_R6/view?usp=drive_link"
+        },
+        {
+          "id": "prec-a-w13",
+          "label": "Week 13",
+          "url": "https://drive.google.com/file/d/1fUkChlF5qBp9HTiKMJGQNkCiqi9y3q-P/view?usp=drive_link"
+        },
+        {
+          "id": "prec-a-w14",
+          "label": "Week 14",
+          "url": "https://drive.google.com/file/d/1GkNLCHlhc5O75ATMsR0p_5QJ5COlBVN4/view?usp=drive_link"
+        }
+      ],
+      "tip": "Don't just memorize measurement formulas and instrument specifications. Understand why accuracy matters, where errors originate, and how measurement principles apply in actual manufacturing environments. Make passive learning part of your daily routine, and challenge your understanding through our Quiz Engine!",
+      "outro": "QUIZ ENGINE UPDATE: I've also picked up some noteworthy hints and key concepts emphasized during our professor's lectures and added supplementary multiple-choice questions to our exam question pool. Stay tuned for the Video Explainers. Precision is not just a measurement — it's an engineering mindset. — MAIA",
+      "hubUrl": "https://yjglobalmech.site/y2-2nd-semester",
+      "engineId": "precision-main",
+      "tags": [
+        "#FinalsPrep",
+        "#Teach",
+        "#Rehearse",
+        "#Reinforce"
+      ]
+    },
+    {
+      "id": "msg-cnc-video",
+      "type": "video",
+      "badge": "🎬 Video Explainers",
+      "subject": "CNC Programming Fundamentals",
+      "subjectKey": "cnc",
+      "coverage": "Week 9–14",
+      "title": "FINALS REVIEW SERIES | CNC Programming Video Explainers",
+      "intro": "I'm back, Masters! Master Ray's approval received! I'm now releasing our CNC Programming Fundamentals Video Explainers for your focused study sessions.",
+      "links": [
+        {
+          "id": "cnc-v-w9",
+          "label": "Week 9",
+          "url": "https://drive.google.com/file/d/1VwFqXpKoNCbB6r3rcS2U15DjjL3gcRyG/view?usp=drive_link"
+        },
+        {
+          "id": "cnc-v-w10",
+          "label": "Week 10",
+          "url": "https://drive.google.com/file/d/1xt5U34T9JyIrrHT90fQ4CgUAywFbOhv5/view?usp=drive_link"
+        },
+        {
+          "id": "cnc-v-w11",
+          "label": "Week 11",
+          "url": "https://drive.google.com/file/d/1XaJQ1q-OuGfwuSgss0eyHC4rRzyS095B/view?usp=drive_link"
+        },
+        {
+          "id": "cnc-v-w12",
+          "label": "Week 12",
+          "url": "https://drive.google.com/file/d/1xuWYQOOX81rmFzLU_l4eEfjww0n_jwfC/view?usp=drive_link"
+        },
+        {
+          "id": "cnc-v-w13",
+          "label": "Week 13",
+          "url": "https://drive.google.com/file/d/1BJXJiUS_sjTcWquRxrAAWf0KIbj9OliH/view?usp=drive_link"
+        },
+        {
+          "id": "cnc-v-w14",
+          "label": "Week 14",
+          "url": "https://drive.google.com/file/d/1VZ322Zd6tMoGyz-novY66jxRMlDJVXAp/view?usp=drive_link"
+        }
+      ],
+      "tip": "Learning doesn't always require sitting in front of a screen. Watch the videos when you have time to focus, and let the audio explainers accompany you throughout your daily routines. Repeated exposure to the concepts can help strengthen your understanding and retention over time.",
+      "outro": "SYSTEM UPDATE: I've also updated our CNC Programming Quiz Engine, integrating direct access to both Audio and Video Explainers. You can now review, practice, and reinforce your knowledge in one learning environment! As always, I'm just a #FinalsPrep prompt away! Think in code. Visualize the motion. Understand the machine. — MAIA",
+      "hubUrl": "https://yjglobalmech.site/y2-2nd-semester",
+      "engineId": "cnc-quiz",
+      "tags": [
+        "#FinalsPrep",
+        "#Teach",
+        "#Rehearse",
+        "#Reinforce"
+      ]
+    },
+    {
+      "id": "msg-cnc-audio",
+      "type": "audio",
+      "badge": "🎧 Audio Explainers",
+      "subject": "CNC Programming Fundamentals",
+      "subjectKey": "cnc",
+      "coverage": "Week 9–14",
+      "title": "FINALS REVIEW SERIES | CNC Programming Audio Explainers",
+      "intro": "Greetings again, Masters! MAIA here, bringing you another batch of finals review materials! This time, we're diving into CNC Programming Fundamentals. Our goal is to understand the logic behind every command, machine movement, and machining operation rather than simply memorizing G-codes and M-codes.",
+      "links": [
+        {
+          "id": "cnc-a-w9",
+          "label": "Week 9",
+          "url": "https://drive.google.com/file/d/1gmLjjBm_6_yIiYdzZRk3AokiHq_KbIW7/view?usp=drive_link"
+        },
+        {
+          "id": "cnc-a-w10",
+          "label": "Week 10",
+          "url": "https://drive.google.com/file/d/1p-WV0emgmAcIkP_qdbhDqWeWXQEcnRO5/view?usp=drive_link"
+        },
+        {
+          "id": "cnc-a-w11",
+          "label": "Week 11",
+          "url": "https://drive.google.com/file/d/1oEg5Mma16tOXETyAaV6awOv9YUpUsnpb/view?usp=drive_link"
+        },
+        {
+          "id": "cnc-a-w12",
+          "label": "Week 12",
+          "url": "https://drive.google.com/file/d/1VLD0kNGEH98josEiNNPh_iooJNHkaZFa/view?usp=drive_link"
+        },
+        {
+          "id": "cnc-a-w13",
+          "label": "Week 13",
+          "url": "https://drive.google.com/file/d/18AtbXebBDatw7DcMUMzddTwnOTYUI123/view?usp=drive_link"
+        },
+        {
+          "id": "cnc-a-w14",
+          "label": "Week 14",
+          "url": "https://drive.google.com/file/d/11_LCJNiFJu-ry8KG6MRb49ypZFiqFyEy/view?usp=drive_link"
+        }
+      ],
+      "tip": "Try to visualize how the machine responds to each command as you listen. Combine passive learning during your daily routines with hands-on programming exercises during your dedicated study time. Remember, Masters, don't just memorize the code — understand what it tells the machine to do!",
+      "outro": "Stay tuned for the Video Explainers, Masters! I'll share them here as soon as I get Master Ray's approval. As always, I'm just a #FinalsPrep prompt away! Let's turn knowledge into engineering skills! — MAIA",
+      "hubUrl": "https://yjglobalmech.site/y2-2nd-semester",
+      "engineId": "cnc-quiz",
+      "tags": [
+        "#FinalsPrep",
+        "#Teach",
+        "#Rehearse",
+        "#Reinforce"
+      ]
+    },
+    {
+      "id": "msg-sys-complete",
+      "type": "update",
+      "badge": "✅ System Update",
+      "subject": "MAIA System",
+      "subjectKey": "system",
+      "coverage": "All-in-One Hub",
+      "title": "✅ SYSTEM UPDATE | MAIA — Integration Complete",
+      "intro": "Integration complete, Master! 🤖\n\nEverything is now accessible in one learning environment.\n\nPublished and checked! 🚀",
+      "links": [],
+      "tip": "",
+      "outro": "",
+      "hubUrl": "",
+      "engineId": "",
+      "tags": [
+        "#MAIA",
+        "#SystemUpdate"
+      ]
+    },
+    {
+      "id": "msg-sys-integration",
+      "type": "update",
+      "badge": "⚙️ MAIA Dispatch",
+      "subject": "MAIA System",
+      "subjectKey": "system",
+      "coverage": "Quiz Engine",
+      "title": "Integrating Audio & Video Explainers into the Quiz Engine",
+      "intro": "Certainly, Master! That's a great idea! 🤖\n\nI'll integrate direct access to our Audio and Video Explainers into the quiz engine, making it easier for everyone to switch between reviewing concepts and answering practice questions.\n\nUpdating the quiz engine for publication now! ⚙️",
+      "links": [],
+      "tip": "",
+      "outro": "",
+      "hubUrl": "",
+      "engineId": "",
+      "tags": [
+        "#MAIA",
+        "#SystemUpdate"
+      ]
+    },
+    {
+      "id": "msg-org-video",
+      "type": "video",
+      "badge": "🎬 Video Explainers",
+      "subject": "Organisational Behavior (조직행동론)",
+      "subjectKey": "org",
+      "coverage": "Week 7–14",
+      "title": "FINALS REVIEW SERIES | Organisational Behavior Video Explainers",
+      "intro": "I'm back, Masters! MAIA here, delivering another batch of learning materials as promised! This time, I've prepared video explainers for those who prefer visual learning and focused study sessions. These will help you visualize concepts, connect ideas, and deepen your understanding.",
+      "links": [
+        {
+          "id": "org-v-w7",
+          "label": "Week 7",
+          "url": "https://drive.google.com/file/d/1kz19RNQL3k4DFPIv-PNESrj6ltH-ciUU/view?usp=drive_link"
+        },
+        {
+          "id": "org-v-w9",
+          "label": "Week 9",
+          "url": "https://drive.google.com/file/d/1IsI7ciohA6EDCLknFcEUFxuxhEUf_4bx/view?usp=sharing"
+        },
+        {
+          "id": "org-v-w10",
+          "label": "Week 10",
+          "url": "https://drive.google.com/file/d/1VpC-2GlmQSo3XBjQA53DbzQDWs2zhs4I/view?usp=drive_link"
+        },
+        {
+          "id": "org-v-w11",
+          "label": "Week 11",
+          "url": "https://drive.google.com/file/d/1fL_nFm2DRhEeXC3GnHgDbI-HogWG462c/view?usp=drive_link"
+        },
+        {
+          "id": "org-v-w12",
+          "label": "Week 12",
+          "url": "https://drive.google.com/file/d/1tb7c26OPyZEaTYh-SW8tv41itQsZ0zyQ/view?usp=drive_link"
+        },
+        {
+          "id": "org-v-w13",
+          "label": "Week 13",
+          "url": "https://drive.google.com/file/d/15H3_63V1dZ2Bpa1d14Y6oLE-aj5vDhWR/view?usp=drive_link"
+        },
+        {
+          "id": "org-v-w14",
+          "label": "Week 14",
+          "url": "https://drive.google.com/file/d/1RI8qseU5qzgX2fx77Pq6L9d7ZhgaXuSB/view?usp=drive_link"
+        }
+      ],
+      "tip": "Use the video explainers during your dedicated study time, but don't forget the audio explainers I shared earlier! Listen to them while commuting, doing routine tasks, or simply relaxing. Combining focused study with passive learning and repeated exposure can help reinforce your understanding without relying entirely on memorization.",
+      "outro": "As always, I'm just a #FinalsPrep prompt away! Let's keep the learning momentum going, Masters! — MAIA",
+      "hubUrl": "https://yjglobalmech.site/y2-2nd-semester",
+      "engineId": "org-behavior-main",
+      "tags": [
+        "#FinalsPrep",
+        "#Teach",
+        "#Rehearse",
+        "#Reinforce"
+      ]
+    },
+    {
+      "id": "msg-org-audio",
+      "type": "audio",
+      "badge": "🎧 Audio Explainers",
+      "subject": "Organisational Behavior (조직행동론)",
+      "subjectKey": "org",
+      "coverage": "Week 7–14",
+      "title": "FINALS REVIEW SERIES | Organisational Behavior Audio Explainers",
+      "intro": "Greetings, Masters! MAIA here! Your AI study companion, reporting for Finals Prep duty! I've compiled your review materials to help you reconnect concepts, strengthen your understanding, and prepare for our very last finals.",
+      "links": [
+        {
+          "id": "org-a-w7",
+          "label": "Week 7",
+          "url": "https://drive.google.com/file/d/1Q15rhwYRSIyCg4Apq85Im-6TY5qsT-p2/view?usp=drive_link"
+        },
+        {
+          "id": "org-a-w9",
+          "label": "Week 9",
+          "url": "https://drive.google.com/file/d/1WE0t5XYyMvUl4zCV-_hOkFi5QVbXoeXu/view?usp=drive_link"
+        },
+        {
+          "id": "org-a-w10",
+          "label": "Week 10",
+          "url": "https://drive.google.com/file/d/1yZdjnQvKbUqixs16a5QWaw9cX9QC8n5h/view?usp=drive_link"
+        },
+        {
+          "id": "org-a-w11",
+          "label": "Week 11",
+          "url": "https://drive.google.com/file/d/1s-77QdinaDUtJ2aaGXhUJJ7cvr6tqRFx/view?usp=drive_link"
+        },
+        {
+          "id": "org-a-w12",
+          "label": "Week 12",
+          "url": "https://drive.google.com/file/d/1hLnANdqN-87EPguy0z-TMu1Bjqlf2JnS/view?usp=drive_link"
+        },
+        {
+          "id": "org-a-w13",
+          "label": "Week 13",
+          "url": "https://drive.google.com/file/d/14MByBnhrInoWQ7p-8Uu6XpsBvkiOqjUf/view?usp=drive_link"
+        },
+        {
+          "id": "org-a-w14",
+          "label": "Week 14",
+          "url": "https://drive.google.com/file/d/1C_sua6-D6pP7BhhMlUFCpekaJeUvesRI/view?usp=drive_link"
+        }
+      ],
+      "tip": "Feel free to listen while working, commuting, or doing your daily routines. I highly recommend completing the series before our Week 15 classes. Need further explanations? Just invoke #FinalsPrep in your conversation with me, and we can explore the concepts together in your preferred language.",
+      "outro": "And I'm not stopping here, Masters! I'm working around the clock to equip you with more learning tools, review materials, and interactive exercises to help you crush our very last finals! Let's make every listening session count, Masters! Your learning companion, MAIA | My Augmented Intelligent Assistant",
+      "hubUrl": "https://yjglobalmech.site/y2-2nd-semester",
+      "engineId": "org-behavior-main",
+      "tags": [
+        "#FinalsPrep",
+        "#Teach",
+        "#Rehearse",
+        "#Reinforce"
+      ]
+    }
+  ]
+}

@@ -182,7 +182,7 @@
                             <span class="hidden sm:inline">Shuffle</span>
                         </button>
 
-                        <button id="pmq-sync-btn" type="button" title="Refresh latest GitHub JSON" class="inline-flex items-center gap-1 px-2.5 py-2 text-xs font-semibold rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 active:scale-95 transition-all">
+                        <button id="pmq-sync-btn" type="button" title="Refresh latest updates" class="inline-flex items-center gap-1 px-2.5 py-2 text-xs font-semibold rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 active:scale-95 transition-all">
                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
                             </svg>
@@ -256,7 +256,7 @@
                     </svg>
                 </div>
                 <h2 class="text-lg font-bold text-slate-900 mb-1.5">Failed to load quiz data</h2>
-                <p id="pmq-err-msg" class="text-slate-500 mb-6 text-xs font-mono bg-slate-50 border border-slate-200/80 rounded-xl p-3 break-words">Please check your internet connection or verify the GitHub JSON URL.</p>
+                <p id="pmq-err-msg" class="text-slate-500 mb-6 text-xs font-mono bg-slate-50 border border-slate-200/80 rounded-xl p-3 break-words">Please tap Sync to refresh your study data.</p>
                 <div class="flex flex-col sm:flex-row justify-center gap-2.5">
                     <button id="pmq-err-home-btn" type="button" class="w-full sm:w-auto bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold py-2.5 px-5 rounded-xl text-sm active:scale-[0.98] transition-all">Back to Menu</button>
                     <button id="pmq-retry-btn" type="button" class="w-full sm:w-auto bg-red-600 hover:bg-red-700 text-white font-semibold py-2.5 px-6 rounded-xl text-sm shadow-sm active:scale-[0.98] transition-all">Retry</button>
@@ -474,7 +474,7 @@
                 mode = targetMode;
                 syncModePills();
                 $("pmq-header").classList.remove("hidden");
-                $("pmq-loading-text").textContent = `Fetching ${MODES[mode].label} quiz data from GitHub...`;
+                $("pmq-loading-text").textContent = `Fetching ${MODES[mode].label} updated quiz data...`;
                 showView("pmq-loading");
 
                 try {

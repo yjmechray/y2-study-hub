@@ -57,7 +57,7 @@ body{font-family:'Inter',sans-serif;background:radial-gradient(circle at top lef
 <header class="mb-6 text-center max-w-4xl w-full">
   <div id="h-badge" class="inline-block bg-indigo-100 text-indigo-800 text-xs px-3.5 py-1.5 rounded-full font-bold tracking-wider uppercase mb-2.5">ORGANIZATIONAL BEHAVIOR • MASTER REVIEW HUB</div>
   <h1 id="h-title" class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-1.5 tracking-tight">Organizational Behavior Review</h1>
-  <p id="h-sub" class="text-slate-500 text-sm sm:text-base">Choose your exam deck below — synced live with your GitHub repository</p>
+  <p id="h-sub" class="text-slate-500 text-sm sm:text-base">Choose your exam deck below — Updated</p>
 </header>
 
 <main class="w-full max-w-4xl glass p-5 sm:p-8 flex flex-col min-h-[580px]">
@@ -267,7 +267,7 @@ async function fetchDeck(k){
     decks[k]=null;card.classList.add('off');
     if(e.message==='NOT_FOUND'){
       st.innerHTML='<span class="text-amber-600">● Awaiting JSON</span>';
-      meta.innerHTML='<span class="bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-1 rounded-md">Upload JSON to GitHub to activate</span>';
+      meta.innerHTML='<span class="bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-1 rounded-md">Tap Sync to activate</span>';
       btn.textContent='Waiting for Deck';
     }else{
       st.innerHTML='<span class="text-rose-600">● Sync Error</span>';
@@ -305,7 +305,7 @@ function goHome(){
   $('h-badge').className='inline-block bg-indigo-100 text-indigo-800 text-xs px-3.5 py-1.5 rounded-full font-bold tracking-wider uppercase mb-2.5';
   $('h-badge').textContent='ORGANIZATIONAL BEHAVIOR • MASTER REVIEW HUB';
   $('h-title').textContent='Organizational Behavior Review';
-  $('h-sub').textContent='Choose your exam deck below — synced live with your GitHub repository';
+  $('h-sub').textContent='Choose your exam deck below — Updated';
   showScreen('scr-home');
 }
 

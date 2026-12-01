@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Y2 2nd Semester \u2014 Offline Study Hub",
-  "short_name": "Y2 Study Hub",
-  "description": "Offline review & quiz hub for Y2 2nd Semester Global Mechanical Engineering.",
+  "name": "MAIA Study Hub \u2014 Y2 2nd Semester",
+  "short_name": "MAIA Hub",
+  "description": "MAIA | My Augmented Intelligent Assistant \u2014 Offline Finals Prep & Review Hub.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

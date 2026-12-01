@@ -1,5 +1,5 @@
 // Offline-First Service Worker for Y2 2nd Semester Study Hub
-const CACHE_NAME = "y2-study-hub-20261201161624";
+const CACHE_NAME = "y2-study-hub-20261201171309";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -34,7 +34,8 @@ const PRECACHE_URLS = [
   "./engines/korean-conv.html",
   "./data/korean_conv_data/korean_conv_data.json",
   "./engines/adv-korean-main.html",
-  "./data/Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json"
+  "./data/Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json",
+  "./data/maia_inbox.json"
 ];
 
 self.addEventListener("install", (event) => {

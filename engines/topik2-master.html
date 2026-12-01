@@ -248,16 +248,16 @@
         const res = await fetch(TAB_URLS[mId] + "?t=" + Date.now());
         if (!res.ok) throw new Error(res.status);
         cache[mId] = await res.json();
-        $("mt2-status").innerText = "GitHub 연동됨";
+        $("mt2-status").innerText = "Updated";
         $("mt2-banner").classList.add("hidden");
       } catch (e) {
         cache[mId] = FALLBACK[mId];
         $("mt2-status").innerText = "내장 임시 데이터";
-        $("mt2-banner-txt").innerText = `[${mId}] GitHub JSON 확인 필요 (${e.message})`;
+        $("mt2-banner-txt").innerText = `[${mId}] 업데이트 확인 필요 (${e.message})`;
         $("mt2-banner").classList.remove("hidden");
       }
     } else {
-      $("mt2-status").innerText = cache[mId] === FALLBACK[mId] ? "내장 임시 데이터" : "GitHub 연동됨";
+      $("mt2-status").innerText = cache[mId] === FALLBACK[mId] ? "내장 임시 데이터" : "Updated";
     }
     curData = cache[mId];
     const wks = Object.keys(curData);
