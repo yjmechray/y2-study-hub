@@ -3,7 +3,31 @@
   "tagline": "#FinalsPrep #Teach #Rehearse #Reinforce",
   "messages": [
     {
+      "id": "msg-personalize",
+      "order": 9,
+      "type": "update",
+      "badge": "✨ Personalize",
+      "subject": "Custom Language Audio & Video Explainers",
+      "subjectKey": "system",
+      "coverage": "Latest",
+      "title": "Masters, let's make your learning experience more personal! 🤖",
+      "intro": "Masters, let's make your learning experience more personal! 🤖\n\nDid you know that you can also generate Audio and Video Explainers in your preferred language? Simply start a conversation with me through our learning portal!",
+      "links": [],
+      "tip": "Here's how to get started:\n1️⃣ Start your first conversation with \"Hi, MAIA!\" and briefly introduce yourself so I can personalize your learning experience and prepare the relevant resources.\n2️⃣ Use the #FinalsPrep hashtag so I can activate our finals preparation workflow and guide you in accessing the appropriate learning tools and materials.\n3️⃣ Tell me which subject, week, or concept you want to review and what language you prefer for your Audio or Video Explainers.",
+      "outro": "Don't hesitate to ask questions, even about the simplest concepts. Speak to me naturally, in whatever language you're most comfortable with!\n\nRemember, Masters, you don't have to adapt to my way of teaching. I'm here to adapt to your way of learning. 🧠\n\nSee you in our chats!\n\nYour learning companion,\nMAIA | My Augmented Intelligent Assistant 🤖",
+      "portalLabel": "🌐 Open Learning Portal",
+      "hubUrl": "https://yjglobalmech.site/m/login?r=%2Fy2-2nd-semester",
+      "engineId": "",
+      "tags": [
+        "#FinalsPrep",
+        "#Teach",
+        "#Rehearse",
+        "#Reinforce"
+      ]
+    },
+    {
       "id": "msg-prec-video",
+      "order": 8,
       "type": "video",
       "badge": "🎬 Video Explainers",
       "subject": "Precision Measurement (정밀측정)",
@@ -104,7 +128,8 @@
         "#Teach",
         "#Rehearse",
         "#Reinforce"
-      ]
+      ],
+      "order": 7
     },
     {
       "id": "msg-cnc-video",
@@ -156,7 +181,8 @@
         "#Teach",
         "#Rehearse",
         "#Reinforce"
-      ]
+      ],
+      "order": 6
     },
     {
       "id": "msg-cnc-audio",
@@ -208,7 +234,8 @@
         "#Teach",
         "#Rehearse",
         "#Reinforce"
-      ]
+      ],
+      "order": 5
     },
     {
       "id": "msg-sys-complete",
@@ -227,7 +254,8 @@
       "tags": [
         "#MAIA",
         "#SystemUpdate"
-      ]
+      ],
+      "order": 4
     },
     {
       "id": "msg-sys-integration",
@@ -246,7 +274,8 @@
       "tags": [
         "#MAIA",
         "#SystemUpdate"
-      ]
+      ],
+      "order": 3
     },
     {
       "id": "msg-org-video",
@@ -303,7 +332,8 @@
         "#Teach",
         "#Rehearse",
         "#Reinforce"
-      ]
+      ],
+      "order": 2
     },
     {
       "id": "msg-org-audio",
@@ -360,7 +390,8 @@
         "#Teach",
         "#Rehearse",
         "#Reinforce"
-      ]
+      ],
+      "order": 1
     }
   ]
 }
