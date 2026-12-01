@@ -1,10 +1,11 @@
 // Offline-First Service Worker for Y2 2nd Semester Study Hub
-const CACHE_NAME = "y2-study-hub-20261201154616";
+const CACHE_NAME = "y2-study-hub-20261201161624";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./icons/icon.svg",
+  "./favicon.ico",
+  "./icons/favicon-64.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",

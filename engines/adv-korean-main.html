@@ -2,6 +2,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<style id="offline-mobile-fix">
+  html, body { max-width: 100% !important; overflow-x: clip; -webkit-overflow-scrolling: touch; }
+  body { min-height: 100%; padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+  #app-root { min-height: 0 !important; height: 100vh !important; height: 100dvh !important; }
+</style>
 <script>(function(){
   const LOCAL_MAP = {"urls": {"https://raw.githubusercontent.com/yjmechray/Advanced_Korean_2nd_sem/refs/heads/main/Advance_Korean_Midterms.json": "Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json", "https://raw.githubusercontent.com/yjmechray/Advanced_Korean_2nd_sem/main/Advance_Korean_Midterms.json": "Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json"}, "files": {"advance_korean_midterms.json": "Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json"}};
   const origFetch = window.fetch.bind(window);
@@ -24,7 +29,7 @@
 <script src="../vendor/tailwind-3.4.17.js"></script>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>MAIA Dynamic Learning Engine</title>
     
     <style>

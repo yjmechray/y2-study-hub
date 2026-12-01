@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<style id="offline-mobile-fix">
+  html, body { max-width: 100% !important; overflow-x: clip; -webkit-overflow-scrolling: touch; }
+  body { min-height: 100%; padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+  #app-root { min-height: 0 !important; height: 100vh !important; height: 100dvh !important; }
+</style>
 <script>(function(){
   const LOCAL_MAP = {"urls": {"https://raw.githubusercontent.com/yjmechray/korean_conv_data/refs/heads/main/korean_conv_data.json": "korean_conv_data/korean_conv_data.json", "https://raw.githubusercontent.com/yjmechray/korean_conv_data/main/korean_conv_data.json": "korean_conv_data/korean_conv_data.json"}, "files": {"korean_conv_data.json": "korean_conv_data/korean_conv_data.json"}};
   const origFetch = window.fetch.bind(window);
@@ -23,7 +28,7 @@
 <script src="../vendor/tailwind-3.4.17.js"></script>
 
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
     
     

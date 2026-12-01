@@ -6,8 +6,9 @@
   <meta name="theme-color" content="#0f172a">
   <title>Y2 2nd Semester — Offline Study Hub</title>
   <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" href="./icons/favicon-64.png" sizes="64x64" type="image/png">
   <link rel="icon" href="./icons/icon-192.png" sizes="192x192" type="image/png">
-  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./icons/icon-192.png">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -36,11 +37,19 @@
     html, body {
       margin: 0;
       padding: 0;
-      height: 100%;
+      min-height: 100%;
+      width: 100%;
+      overflow-x: hidden;
       font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, 'Noto Sans KR', 'Malgun Gothic', sans-serif;
       background: var(--bg);
       color: var(--text);
       -webkit-tap-highlight-color: transparent;
+    }
+    body.engine-open {
+      overflow: hidden;
+      height: 100%;
+      position: fixed;
+      inset: 0;
     }
 
     /* Top Bar */
@@ -48,52 +57,65 @@
       position: fixed;
       top: 0; left: 0; right: 0;
       height: calc(var(--topbar-h) + env(safe-area-inset-top, 0px));
-      padding: env(safe-area-inset-top, 0px) 12px 0;
+      padding: env(safe-area-inset-top, 0px) 10px 0;
       background: #0f172a;
       color: #f8fafc;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      gap: 6px;
       z-index: 40;
       box-shadow: 0 2px 10px rgba(15, 23, 42, 0.2);
     }
     .topbar-left {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       min-width: 0;
       flex: 1;
     }
     .brand-btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       background: transparent;
       border: none;
       color: #f8fafc;
       font-weight: 800;
       font-size: 14px;
       cursor: pointer;
-      padding: 6px 8px;
+      padding: 5px 6px;
       border-radius: 10px;
       white-space: nowrap;
       flex-shrink: 0;
     }
     .brand-btn:hover { background: rgba(255,255,255,0.1); }
+    .brand-back {
+      display: none;
+      font-size: 15px;
+      font-weight: 900;
+      color: #93c5fd;
+    }
+    body.engine-open .brand-back { display: inline; }
     .brand-logo {
-      width: 28px; height: 28px;
+      width: 30px; height: 30px;
       border-radius: 8px;
-      background: linear-gradient(135deg, #3b82f6, #6366f1);
+      background: #ffffff;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 13px;
-      font-weight: 900;
-      letter-spacing: -0.5px;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.25);
+    }
+    .brand-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
     .brand-text { display: inline; }
-    @media (max-width: 540px) {
+    @media (max-width: 580px) {
       .brand-text { display: none; }
     }
 
@@ -102,21 +124,23 @@
       color: #f8fafc;
       border: 1px solid #334155;
       border-radius: 10px;
-      padding: 6px 10px;
+      padding: 6px 8px;
       font-size: 13px;
       font-weight: 600;
       max-width: 260px;
       min-width: 0;
-      flex: 0 1 240px;
+      flex: 1 1 120px;
+      width: 100%;
       cursor: pointer;
       outline: none;
+      text-overflow: ellipsis;
     }
     .engine-select:focus { border-color: #60a5fa; }
 
     .topbar-right {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       flex-shrink: 0;
     }
     .status-pill {
@@ -145,6 +169,9 @@
     @media (max-width: 680px) {
       .status-pill .status-label { display: none; }
       .status-pill { padding: 5px 7px; }
+    }
+    @media (max-width: 520px) {
+      #install-app-btn { display: none !important; }
     }
 
     .top-btn {
@@ -414,17 +441,23 @@
     }
     .launch-btn.secondary:hover { background: #e2e8f0; filter: none; }
 
-    /* Engine Viewer */
+    /* Engine Viewer — Fixed full-viewport below topbar so it NEVER collapses on mobile Chrome/WebView */
     .engine-view {
       display: none;
-      flex: 1;
+      position: fixed;
+      top: calc(var(--topbar-h) + env(safe-area-inset-top, 0px));
+      left: 0;
+      right: 0;
+      bottom: 0;
       width: 100%;
-      height: calc(100dvh - var(--topbar-h) - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
-      position: relative;
       background: #f8fafc;
+      z-index: 20;
     }
     .engine-view.active { display: block; }
     .engine-frame {
+      position: absolute;
+      top: 0;
+      left: 0;
       width: 100%;
       height: 100%;
       border: none;
@@ -638,7 +671,8 @@
   <header class="topbar">
     <div class="topbar-left">
       <button class="brand-btn" id="home-btn" title="Back to all subjects">
-        <span class="brand-logo">Y2</span>
+        <span class="brand-back" aria-hidden="true">←</span>
+        <span class="brand-logo"><img src="./icons/favicon-64.png" alt="YJU Global Engineering"></span>
         <span class="brand-text">Study Hub</span>
       </button>
       <select class="engine-select" id="engine-select" aria-label="Switch quiz engine">
@@ -763,7 +797,7 @@
   </div>
 
   <!-- Embedded Manifest & Portable Bundles -->
-  <script id="hub-config" type="application/json">{"appTitle": "Y2 2nd Semester — Offline Study Hub", "appSubtitle": "Global Mechanical Engineering · Offline Quiz & Review Suite", "builtAt": "2026-12-01T15:46:16.688859+00:00", "subjects": [{"id": "mechatronics", "name": "Mechatronics", "shortName": "Mechatronics", "category": "Engineering", "accent": "#2563eb", "badge": "MECH", "description": "Midterms, Finals, and Technical Glossary interactive quiz & flashcards.", "engines": [{"id": "mechatronics-main", "name": "Mechatronics Quiz Engine", "shortLabel": "Quiz & Glossary", "repo": "yjmechray/Mechatronics", "htmlFile": "Mechatronics_Engine.html", "datasets": [{"key": "Mechatronics/Mechatronics_Midterms.json", "label": "Midterms", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Midterms.json"}, {"key": "Mechatronics/Mechatronics_Finals.json", "label": "Finals", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Finals.json"}, {"key": "Mechatronics/Mechatronics_Glossary.json", "label": "Glossary", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Glossary.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Glossary.json"}]}]}, {"id": "organizational-behavior", "name": "Organizational Behavior", "shortName": "Org. Behavior", "category": "Management", "accent": "#0d9488", "badge": "ORG", "description": "Midterms and Finals review questions for Organizational Behavior.", "engines": [{"id": "org-behavior-main", "name": "Organizational Behavior Reviewer", "shortLabel": "Midterms & Finals", "repo": "yjmechray/Organizational_Behavior", "htmlFile": "ORG_Quiz_Engine.html", "datasets": [{"key": "Organizational_Behavior/Org_Behavior_Midterms.json", "label": "Midterms", "repo": "yjmechray/Organizational_Behavior", "file": "Org_Behavior_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Organizational_Behavior/refs/heads/main/Org_Behavior_Midterms.json"}, {"key": "Organizational_Behavior/Org_Behavior_Finals.json", "label": "Finals", "repo": "yjmechray/Organizational_Behavior", "file": "Org_Behavior_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Organizational_Behavior/refs/heads/main/Org_Behavior_Finals.json"}]}]}, {"id": "cnc-programming", "name": "CNC Programming", "shortName": "CNC Prog.", "category": "Engineering", "accent": "#4f46e5", "badge": "CNC", "description": "Midterms & Finals quiz reviewer plus the interactive CNC G-Code Analyzer.", "engines": [{"id": "cnc-quiz", "name": "CNC Programming Reviewer", "shortLabel": "Quiz Reviewer", "repo": "yjmechray/CNC-Programming", "htmlFile": "CNC_Prog_Engine.html", "datasets": [{"key": "CNC-Programming/CNC_Prog_Quiz.json", "label": "Midterms Quiz", "repo": "yjmechray/CNC-Programming", "file": "CNC_Prog_Quiz.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Quiz.json"}, {"key": "CNC-Programming/CNC_Prog_Finals.json", "label": "Finals", "repo": "yjmechray/CNC-Programming", "file": "CNC_Prog_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Finals.json"}]}, {"id": "cnc-code-analyzer", "name": "CNC Code Analyzer", "shortLabel": "Code Analyzer", "repo": "yjmechray/CNC-Programming", "htmlFile": "Code_analizer_engine.html", "datasets": [{"key": "CNC-Programming/CNC_Programming_Sample_Codeblocks.json", "label": "Sample Codeblocks", "repo": "yjmechray/CNC-Programming", "file": "CNC_Programming_Sample_Codeblocks.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Programming_Sample_Codeblocks.json"}]}]}, {"id": "precision-measurement", "name": "Precision Measurement", "shortName": "Precision Meas.", "category": "Engineering", "accent": "#7c3aed", "badge": "PREC", "description": "Midterms and Finals questions on metrology and precision measurement.", "engines": [{"id": "precision-main", "name": "Precision Measurement Reviewer", "shortLabel": "Midterms & Finals", "repo": "yjmechray/Precision_Measurement", "htmlFile": "Precision_Measurement_Engine.html", "datasets": [{"key": "Precision_Measurement/Precision_Measurement_Midterms.json", "label": "Midterms", "repo": "yjmechray/Precision_Measurement", "file": "Precision_Measurement_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Midterms.json"}, {"key": "Precision_Measurement/Precision_Measurement_Finals.json", "label": "Finals", "repo": "yjmechray/Precision_Measurement", "file": "Precision_Measurement_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Finals.json"}]}]}, {"id": "topik2", "name": "TOPIK II & Korean Conversation", "shortName": "TOPIK II", "category": "Korean", "accent": "#dc2626", "badge": "한", "description": "5-tab TOPIK II Master engine (O/X, Vocab, Lessons, Writing) & Conversation Flashcards.", "engines": [{"id": "topik2-master", "name": "TOPIK II Master Engine", "shortLabel": "TOPIK II (5 Tabs)", "repo": "yjmechray/topik2_Y2_2nd", "htmlFile": "Topik2_y2_2nd Engine 2.html", "datasets": [{"key": "topik2_Y2_2nd/tab1_quiz_ox.json", "label": "Tab 1: O/X Quiz", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab1_quiz_ox.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab1_quiz_ox.json"}, {"key": "topik2_Y2_2nd/tab2_quiz_vocab.json", "label": "Tab 2: Vocab Quiz", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab2_quiz_vocab.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab2_quiz_vocab.json"}, {"key": "topik2_Y2_2nd/tab3_lesson_vocab.json", "label": "Tab 3: Lesson Vocab", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab3_lesson_vocab.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab3_lesson_vocab.json"}, {"key": "topik2_Y2_2nd/tab4_lesson_questions.json", "label": "Tab 4: Lesson Questions", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab4_lesson_questions.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab4_lesson_questions.json"}, {"key": "topik2_Y2_2nd/tab5_writing_cards.json", "label": "Tab 5: Writing Cards", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab5_writing_cards.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab5_writing_cards.json"}]}, {"id": "korean-conv", "name": "Korean Conversation Vocab", "shortLabel": "Conv. Flashcards", "repo": "yjmechray/topik2_Y2_2nd", "htmlFile": "Topik2_y2_2nd Engine.html", "datasets": [{"key": "korean_conv_data/korean_conv_data.json", "label": "Conversation Decks", "repo": "yjmechray/korean_conv_data", "file": "korean_conv_data.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/korean_conv_data/refs/heads/main/korean_conv_data.json"}]}]}, {"id": "advanced-korean", "name": "Advanced Korean 2", "shortName": "Adv. Korean 2", "category": "Korean", "accent": "#ea580c", "badge": "고급", "description": "Advanced Korean 2 dynamic learning and review quizzes.", "engines": [{"id": "adv-korean-main", "name": "Advanced Korean 2 Engine", "shortLabel": "Review Engine", "repo": "yjmechray/Advanced_Korean_2nd_sem", "htmlFile": "Advanced Korean Engine.html", "datasets": [{"key": "Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json", "label": "Midterms", "repo": "yjmechray/Advanced_Korean_2nd_sem", "file": "Advance_Korean_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Advanced_Korean_2nd_sem/refs/heads/main/Advance_Korean_Midterms.json"}]}]}]}</script>
+  <script id="hub-config" type="application/json">{"appTitle": "Y2 2nd Semester — Offline Study Hub", "appSubtitle": "Global Mechanical Engineering · Offline Quiz & Review Suite", "builtAt": "2026-12-01T16:16:24.654662+00:00", "subjects": [{"id": "mechatronics", "name": "Mechatronics", "shortName": "Mechatronics", "category": "Engineering", "accent": "#2563eb", "badge": "MECH", "description": "Midterms, Finals, and Technical Glossary interactive quiz & flashcards.", "engines": [{"id": "mechatronics-main", "name": "Mechatronics Quiz Engine", "shortLabel": "Quiz & Glossary", "repo": "yjmechray/Mechatronics", "htmlFile": "Mechatronics_Engine.html", "datasets": [{"key": "Mechatronics/Mechatronics_Midterms.json", "label": "Midterms", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Midterms.json"}, {"key": "Mechatronics/Mechatronics_Finals.json", "label": "Finals", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Finals.json"}, {"key": "Mechatronics/Mechatronics_Glossary.json", "label": "Glossary", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Glossary.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Glossary.json"}]}]}, {"id": "organizational-behavior", "name": "Organizational Behavior", "shortName": "Org. Behavior", "category": "Management", "accent": "#0d9488", "badge": "ORG", "description": "Midterms and Finals review questions for Organizational Behavior.", "engines": [{"id": "org-behavior-main", "name": "Organizational Behavior Reviewer", "shortLabel": "Midterms & Finals", "repo": "yjmechray/Organizational_Behavior", "htmlFile": "ORG_Quiz_Engine.html", "datasets": [{"key": "Organizational_Behavior/Org_Behavior_Midterms.json", "label": "Midterms", "repo": "yjmechray/Organizational_Behavior", "file": "Org_Behavior_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Organizational_Behavior/refs/heads/main/Org_Behavior_Midterms.json"}, {"key": "Organizational_Behavior/Org_Behavior_Finals.json", "label": "Finals", "repo": "yjmechray/Organizational_Behavior", "file": "Org_Behavior_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Organizational_Behavior/refs/heads/main/Org_Behavior_Finals.json"}]}]}, {"id": "cnc-programming", "name": "CNC Programming", "shortName": "CNC Prog.", "category": "Engineering", "accent": "#4f46e5", "badge": "CNC", "description": "Midterms & Finals quiz reviewer plus the interactive CNC G-Code Analyzer.", "engines": [{"id": "cnc-quiz", "name": "CNC Programming Reviewer", "shortLabel": "Quiz Reviewer", "repo": "yjmechray/CNC-Programming", "htmlFile": "CNC_Prog_Engine.html", "datasets": [{"key": "CNC-Programming/CNC_Prog_Quiz.json", "label": "Midterms Quiz", "repo": "yjmechray/CNC-Programming", "file": "CNC_Prog_Quiz.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Quiz.json"}, {"key": "CNC-Programming/CNC_Prog_Finals.json", "label": "Finals", "repo": "yjmechray/CNC-Programming", "file": "CNC_Prog_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Finals.json"}]}, {"id": "cnc-code-analyzer", "name": "CNC Code Analyzer", "shortLabel": "Code Analyzer", "repo": "yjmechray/CNC-Programming", "htmlFile": "Code_analizer_engine.html", "datasets": [{"key": "CNC-Programming/CNC_Programming_Sample_Codeblocks.json", "label": "Sample Codeblocks", "repo": "yjmechray/CNC-Programming", "file": "CNC_Programming_Sample_Codeblocks.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Programming_Sample_Codeblocks.json"}]}]}, {"id": "precision-measurement", "name": "Precision Measurement", "shortName": "Precision Meas.", "category": "Engineering", "accent": "#7c3aed", "badge": "PREC", "description": "Midterms and Finals questions on metrology and precision measurement.", "engines": [{"id": "precision-main", "name": "Precision Measurement Reviewer", "shortLabel": "Midterms & Finals", "repo": "yjmechray/Precision_Measurement", "htmlFile": "Precision_Measurement_Engine.html", "datasets": [{"key": "Precision_Measurement/Precision_Measurement_Midterms.json", "label": "Midterms", "repo": "yjmechray/Precision_Measurement", "file": "Precision_Measurement_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Midterms.json"}, {"key": "Precision_Measurement/Precision_Measurement_Finals.json", "label": "Finals", "repo": "yjmechray/Precision_Measurement", "file": "Precision_Measurement_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Finals.json"}]}]}, {"id": "topik2", "name": "TOPIK II & Korean Conversation", "shortName": "TOPIK II", "category": "Korean", "accent": "#dc2626", "badge": "한", "description": "5-tab TOPIK II Master engine (O/X, Vocab, Lessons, Writing) & Conversation Flashcards.", "engines": [{"id": "topik2-master", "name": "TOPIK II Master Engine", "shortLabel": "TOPIK II (5 Tabs)", "repo": "yjmechray/topik2_Y2_2nd", "htmlFile": "Topik2_y2_2nd Engine 2.html", "datasets": [{"key": "topik2_Y2_2nd/tab1_quiz_ox.json", "label": "Tab 1: O/X Quiz", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab1_quiz_ox.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab1_quiz_ox.json"}, {"key": "topik2_Y2_2nd/tab2_quiz_vocab.json", "label": "Tab 2: Vocab Quiz", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab2_quiz_vocab.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab2_quiz_vocab.json"}, {"key": "topik2_Y2_2nd/tab3_lesson_vocab.json", "label": "Tab 3: Lesson Vocab", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab3_lesson_vocab.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab3_lesson_vocab.json"}, {"key": "topik2_Y2_2nd/tab4_lesson_questions.json", "label": "Tab 4: Lesson Questions", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab4_lesson_questions.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab4_lesson_questions.json"}, {"key": "topik2_Y2_2nd/tab5_writing_cards.json", "label": "Tab 5: Writing Cards", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab5_writing_cards.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab5_writing_cards.json"}]}, {"id": "korean-conv", "name": "Korean Conversation Vocab", "shortLabel": "Conv. Flashcards", "repo": "yjmechray/topik2_Y2_2nd", "htmlFile": "Topik2_y2_2nd Engine.html", "datasets": [{"key": "korean_conv_data/korean_conv_data.json", "label": "Conversation Decks", "repo": "yjmechray/korean_conv_data", "file": "korean_conv_data.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/korean_conv_data/refs/heads/main/korean_conv_data.json"}]}]}, {"id": "advanced-korean", "name": "Advanced Korean 2", "shortName": "Adv. Korean 2", "category": "Korean", "accent": "#ea580c", "badge": "고급", "description": "Advanced Korean 2 dynamic learning and review quizzes.", "engines": [{"id": "adv-korean-main", "name": "Advanced Korean 2 Engine", "shortLabel": "Review Engine", "repo": "yjmechray/Advanced_Korean_2nd_sem", "htmlFile": "Advanced Korean Engine.html", "datasets": [{"key": "Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json", "label": "Midterms", "repo": "yjmechray/Advanced_Korean_2nd_sem", "file": "Advance_Korean_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Advanced_Korean_2nd_sem/refs/heads/main/Advance_Korean_Midterms.json"}]}]}]}</script>
   
 
   <script>
@@ -1125,6 +1159,7 @@
     function showHome(fromPopstate) {
       activeEngineId = "";
       engineSelect.value = "";
+      document.body.classList.remove("engine-open");
       engineView.classList.remove("active");
       dashboardView.classList.remove("hidden");
       reloadEngineBtn.classList.add("hidden");
@@ -1143,6 +1178,7 @@
       const wasHome = !activeEngineId;
       activeEngineId = engineId;
       engineSelect.value = engineId;
+      document.body.classList.add("engine-open");
       dashboardView.classList.add("hidden");
       engineView.classList.add("active");
       reloadEngineBtn.classList.remove("hidden");
@@ -1319,6 +1355,8 @@
         const cReload = clone.querySelector("#reload-engine-btn");
         if (cDash) cDash.classList.remove("hidden");
         if (cEng) cEng.classList.remove("active");
+        const cBody = clone.querySelector("body");
+        if (cBody) cBody.classList.remove("engine-open");
         if (cFrame) { cFrame.removeAttribute("srcdoc"); cFrame.removeAttribute("src"); }
         if (cModal) cModal.classList.remove("open");
         if (cAlert) { cAlert.className = "sync-alert"; cAlert.textContent = ""; }
