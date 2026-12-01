@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<script>(function(){
+  const LOCAL_MAP = {"urls": {"https://raw.githubusercontent.com/yjmechray/korean_conv_data/refs/heads/main/korean_conv_data.json": "korean_conv_data/korean_conv_data.json", "https://raw.githubusercontent.com/yjmechray/korean_conv_data/main/korean_conv_data.json": "korean_conv_data/korean_conv_data.json"}, "files": {"korean_conv_data.json": "korean_conv_data/korean_conv_data.json"}};
+  const origFetch = window.fetch.bind(window);
+  window.fetch = function(input, init) {
+    try {
+      const raw = typeof input === 'string' ? input : (input && input.url ? input.url : String(input));
+      const clean = raw.split('?')[0].split('#')[0];
+      if (window.parent && window.parent !== window && typeof window.parent.__OFFLINE_HUB_RESOLVE_FETCH__ === 'function') {
+        const synced = window.parent.__OFFLINE_HUB_RESOLVE_FETCH__(clean);
+        if (synced !== null) {
+          return Promise.resolve(new Response(synced, { status: 200, statusText: 'OK', headers: { 'Content-Type': 'application/json; charset=utf-8' } }));
+        }
+      }
+      let key = LOCAL_MAP.urls[clean] || LOCAL_MAP.files[clean.split('/').pop().toLowerCase()];
+      if (key) return origFetch('../data/' + key);
+    } catch (e) {}
+    return origFetch(input, init);
+  };
+})();</script>
+<script src="../vendor/tailwind-3.4.17.js"></script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    
+    
+    
+
+</head>
+<body class="bg-slate-50 min-h-screen p-3 sm:p-6">
+<!-- Created by YJU_Mech_RAY for the Greater Glory and Honor to GOD!!! -->
+<!-- Korean Conversation Quiz -->
+
+
+<style>
+/* Scoped styles to prevent conflicts */
+#korean-conv-quiz-container { font-family: 'Noto Sans KR', sans-serif; touch-action: manipulation; }
+#korean-conv-quiz-container .perspective-1000 { perspective: 1000px; }
+#korean-conv-quiz-container .card { transform-style: preserve-3d; transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1); }
+#korean-conv-quiz-container .card.is-flipped { transform: rotateY(180deg); }
+#korean-conv-quiz-container .card-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; position: absolute; width: 100%; height: 100%; }
+#korean-conv-quiz-container .card-back { transform: rotateY(180deg); }
+#korean-conv-quiz-container .korean-text { font-size: 3.5rem; font-weight: 700; }
+@media (max-width: 640px) {
+    #korean-conv-quiz-container .korean-text { font-size: 2.5rem; }
+}
+#korean-conv-quiz-container .custom-focus-ring:focus { outline: none; box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.5); }
+</style>
+
+<!-- Main Container: Added a beautiful gradient background, padding, and rounded corners to isolate it from the dark theme -->
+<div id="korean-conv-quiz-container" class="w-full max-w-2xl mx-auto p-6 sm:p-8 bg-gradient-to-br from-cyan-50 via-blue-50 to-indigo-100 rounded-3xl shadow-2xl border border-white/60 text-slate-800 my-8">
+    
+    <header class="text-center mb-6">
+        <!-- Vibrant gradient text for the title -->
+        <h1 class="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-blue-600">Korean Conversation Vocabulary</h1>
+        <p class="text-slate-500 mt-2 font-medium">Master your weekly conversation words!</p>
+    </header>
+
+    <div class="quiz-main-content">
+        <!-- Deck Selection -->
+        <div class="mb-6 bg-white/60 p-4 rounded-xl shadow-sm border border-white">
+            <label for="deck-select-conv" class="block text-sm font-bold text-slate-700 mb-2">Select a Lesson:</label>
+            <select id="deck-select-conv" class="w-full p-3 bg-white border border-blue-200 rounded-lg custom-focus-ring text-slate-700 font-medium cursor-pointer shadow-sm"></select>
+        </div>
+
+        <!-- Progress Bars -->
+        <div class="mb-6 bg-white/60 p-4 rounded-xl shadow-sm border border-white">
+            <div class="flex justify-between items-center mb-2 text-sm font-bold">
+                <span class="text-slate-600">Lesson Progress</span>
+                <span id="deck-progress-text-conv" class="text-teal-600">0 / 0</span>
+            </div>
+            <div class="w-full bg-slate-200/80 rounded-full h-3 mb-4 shadow-inner">
+                <div id="deck-progress-bar-conv" class="bg-gradient-to-r from-teal-400 to-teal-500 h-3 rounded-full transition-all duration-500 shadow-sm" style="width:0%"></div>
+            </div>
+            <div class="flex justify-between items-center mb-2 text-sm font-bold">
+                <span class="text-slate-600">Overall Mastery</span>
+                <span id="total-progress-text-conv" class="text-blue-600">0 / 0</span>
+            </div>
+            <div class="w-full bg-slate-200/80 rounded-full h-3 shadow-inner">
+                <div id="total-progress-bar-conv" class="bg-gradient-to-r from-blue-400 to-indigo-500 h-3 rounded-full transition-all duration-500 shadow-sm" style="width:0%"></div>
+            </div>
+        </div>
+
+        <!-- Card -->
+        <div class="relative perspective-1000 h-64 sm:h-72 mb-6">
+            <div id="card-conv" class="card relative w-full h-full cursor-pointer">
+                <!-- Front of Card: Refined shadow and border -->
+                <div class="card-face flex items-center justify-center bg-white rounded-2xl shadow-xl shadow-blue-900/5 border border-blue-100 p-6 text-center transition-transform hover:scale-[1.02] duration-300">
+                    <h2 id="question-text-conv" class="text-transparent bg-clip-text bg-gradient-to-br from-slate-800 to-slate-600 korean-text"></h2>
+                </div>
+                <!-- Back of Card: Soft colorful background -->
+                <div class="card-back card-face flex flex-col items-center justify-center bg-gradient-to-br from-teal-50 to-cyan-100 rounded-2xl shadow-xl shadow-teal-900/5 border border-teal-200 p-6 text-center">
+                    <div>
+                        <h3 class="text-3xl font-extrabold text-teal-800 mb-4" id="question-repeat-text-conv"></h3>
+                        <p class="text-slate-700 font-medium text-lg bg-white/50 px-4 py-2 rounded-lg inline-block mb-2 shadow-sm" id="sentence-text-conv"></p>
+                        <p class="text-slate-600 mt-2 font-medium" id="sentence-en-text-conv"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Deck Complete Message -->
+        <div id="deck-complete-message-conv" class="text-center p-8 bg-white/80 backdrop-blur rounded-2xl shadow-xl border border-blue-100 hidden">
+            <h2 class="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-teal-500 mb-3">Lesson Complete! 🎉</h2>
+            <p class="text-slate-600 font-medium text-lg">Excellent work. Select another lesson above to continue learning.</p>
+        </div>
+        
+        <!-- Input Area -->
+        <div id="input-area-conv" class="bg-white/80 backdrop-blur p-6 rounded-2xl shadow-xl border border-blue-100">
+            <div id="feedback-message-conv" class="h-8 mb-4 text-center font-bold text-lg"></div>
+            <div id="options-container-conv" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+            <button id="next-btn-conv" class="w-full mt-5 px-6 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold text-lg rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 hidden">Next Word →</button>
+        </div>
+    </div>
+    <div id="error-message-conv" class="text-center p-8 bg-red-50 rounded-2xl shadow-lg border border-red-200 hidden mt-6">
+         <h2 class="text-2xl font-bold text-red-700 mb-2">Error Loading Data</h2>
+         <p class="text-slate-600">Could not load vocabulary data. Please check the URL in the script.</p>
+    </div>
+</div>
+
+<script>
+(function() {
+    const containerId = 'korean-conv-quiz-container';
+    const container = document.getElementById(containerId);
+    if (!container) return; 
+
+    // Your live GitHub Data URL
+    const vocabDataUrl = 'https://raw.githubusercontent.com/yjmechray/korean_conv_data/refs/heads/main/korean_conv_data.json';
+
+    // --- DOM Elements ---
+    const qT = container.querySelector('#question-text-conv');
+    const qRT = container.querySelector('#question-repeat-text-conv');
+    const sT = container.querySelector('#sentence-text-conv');
+    const sE = container.querySelector('#sentence-en-text-conv');
+    const card = container.querySelector('#card-conv');
+    const oC = container.querySelector('#options-container-conv');
+    const nB = container.querySelector('#next-btn-conv');
+    const fM = container.querySelector('#feedback-message-conv');
+    const dS = container.querySelector('#deck-select-conv');
+    const dPB = container.querySelector('#deck-progress-bar-conv');
+    const dPT = container.querySelector('#deck-progress-text-conv');
+    const tPB = container.querySelector('#total-progress-bar-conv');
+    const tPT = container.querySelector('#total-progress-text-conv');
+    const dCM = container.querySelector('#deck-complete-message-conv');
+    const iA = container.querySelector('#input-area-conv');
+    const eM = container.querySelector('#error-message-conv');
+    const qMC = container.querySelector('.quiz-main-content');
+
+    // --- State & Sound ---
+    let vD = [], cD = [], cC = {}, cDI = 0, cCI = 0, tC = 0;
+    let mI = new Set();
+    const lSKey = 'korean_conv_mastered_words';
+    let audioCtx;
+
+    const playSound = (isCorrect) => {
+        if (!audioCtx) {
+            try { audioCtx = new (window.AudioContext || window.webkitAudioContext)(); } 
+            catch (e) { return; }
+        }
+        const now = audioCtx.currentTime;
+        if (isCorrect) {
+            const gainNode = audioCtx.createGain();
+            gainNode.connect(audioCtx.destination);
+            gainNode.gain.setValueAtTime(0.2, now);
+            gainNode.gain.exponentialRampToValueAtTime(0.00001, now + 0.4);
+
+            const freqs = [523.25, 659.25, 783.99]; 
+            freqs.forEach((freq, i) => {
+                const osc = audioCtx.createOscillator();
+                osc.connect(gainNode);
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(freq, now + i * 0.08);
+                osc.start(now + i * 0.08);
+                osc.stop(now + i * 0.08 + 0.1);
+            });
+        } else {
+            const gainNode = audioCtx.createGain();
+            gainNode.connect(audioCtx.destination);
+            gainNode.gain.setValueAtTime(0.25, now);
+            gainNode.gain.exponentialRampToValueAtTime(0.00001, now + 0.3);
+            
+            const osc = audioCtx.createOscillator();
+            osc.connect(gainNode);
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(164.81, now); 
+            osc.frequency.exponentialRampToValueAtTime(82.41, now + 0.2); 
+            osc.start(now);
+            osc.stop(now + 0.2);
+        }
+    };
+
+    // Click card to flip logic
+    card.addEventListener('click', () => {
+        if (fM.textContent !== '') { // Only allow manual flip after an answer is given
+            card.classList.toggle('is-flipped');
+        }
+    });
+
+    // --- Functions ---
+    const sLS = () => { try { localStorage.setItem(lSKey, JSON.stringify(Array.from(mI))); } catch (e) {} };
+    const lLS = () => { try { const s = localStorage.getItem(lSKey); return s ? new Set(JSON.parse(s)) : new Set(); } catch (e) { return new Set(); } };
+
+    const uP = () => {
+        const dM = cD.filter(card => mI.has(card.question)).length;
+        dPB.style.width = `${cD.length > 0 ? (dM / cD.length) * 100 : 0}%`;
+        dPT.textContent = `${dM} / ${cD.length}`;
+        tPB.style.width = `${tC > 0 ? (mI.size / tC) * 100 : 0}%`;
+        tPT.textContent = `${mI.size} / ${tC}`;
+    };
+
+    const sC = () => {
+        card.classList.remove('is-flipped');
+        fM.textContent = '';
+        nB.classList.add('hidden');
+        oC.classList.remove('hidden');
+
+        if (cCI >= cD.length) {
+            iA.classList.add('hidden');
+            dCM.classList.remove('hidden');
+            uP();
+            return;
+        }
+
+        iA.classList.remove('hidden');
+        dCM.classList.add('hidden');
+        cC = cD[cCI];
+        qT.textContent = cC.question;
+
+        const correctAns = cC.answer[0];
+        let options = [correctAns];
+        
+        // Flatten all answers from all decks to create distractors
+        let allAnswers = [];
+        vD.forEach(deck => deck.cards.forEach(c => allAnswers.push(c.answer[0])));
+        
+        while (options.length < 4 && allAnswers.length >= 4) {
+            const randomAnswer = allAnswers[Math.floor(Math.random() * allAnswers.length)];
+            if (!options.includes(randomAnswer)) options.push(randomAnswer);
+        }
+
+        options.sort(() => Math.random() - 0.5);
+
+        oC.innerHTML = '';
+        options.forEach(opt => {
+            const btn = document.createElement('button');
+            btn.textContent = opt;
+            // Updated button styling for a more colorful, premium feel
+            btn.className = "w-full px-4 py-4 bg-white border-2 border-blue-100 rounded-xl hover:bg-blue-50 hover:border-blue-400 hover:text-blue-700 transition-all duration-200 custom-focus-ring text-slate-700 font-bold shadow-sm";
+            btn.onclick = () => hG(opt);
+            oC.appendChild(btn);
+        });
+        uP();
+    };
+
+    const hG = (guess) => {
+        const isCorrect = cC.answer.includes(guess.trim());
+        playSound(isCorrect);
+
+        Array.from(oC.children).forEach(btn => {
+            btn.disabled = true;
+            btn.classList.remove('hover:bg-blue-50', 'hover:border-blue-400', 'hover:text-blue-700', 'cursor-pointer');
+            
+            if (cC.answer.includes(btn.textContent)) {
+                btn.className += ' bg-gradient-to-r from-teal-50 to-green-50 border-teal-400 text-teal-800 font-extrabold shadow-md transform scale-[1.02]';
+            } else if (btn.textContent === guess && !isCorrect) {
+                btn.className += ' bg-red-50 border-red-300 text-red-500 opacity-70';
+            } else {
+                btn.className += ' opacity-50';
+            }
+        });
+
+        if (isCorrect) {
+            fM.textContent = 'Correct! ✨';
+            fM.className = 'h-8 mb-4 text-center font-extrabold text-teal-600 text-xl tracking-wide';
+            if (!mI.has(cC.question)) { mI.add(cC.question); sLS(); }
+        } else {
+            fM.textContent = 'Not quite! Review the answer below.';
+            fM.className = 'h-8 mb-4 text-center font-extrabold text-red-500 text-xl tracking-wide';
+        }
+
+        qRT.textContent = cC.question;
+        sT.textContent = `"${cC.sentence}"`;
+        sE.textContent = `"${cC.sentence_en}"`;
+        setTimeout(() => card.classList.add('is-flipped'), 150);
+
+        nB.classList.remove('hidden');
+        cCI++;
+    };
+
+    const lD = (index) => {
+        cDI = index;
+        cD = [...vD[cDI].cards]; // clone array
+        cCI = 0;
+        cD.sort(() => Math.random() - 0.5);
+        sC();
+    };
+
+    const iQ = (data) => {
+        vD = data.decks;
+        tC = vD.reduce((acc, deck) => acc + deck.cards.length, 0);
+        mI = lLS();
+        dS.innerHTML = vD.map((d, i) => `<option value="${i}">${d.deckName}</option>`).join('');
+        dS.onchange = (e) => lD(parseInt(e.target.value));
+        nB.onclick = sC;
+        lD(0);
+    };
+
+    fetch(vocabDataUrl)
+        .then(res => res.ok ? res.json() : Promise.reject(res))
+        .then(iQ)
+        .catch(err => {
+            console.error('Failed to load vocabulary data:', err);
+            qMC.classList.add('hidden');
+            eM.classList.remove('hidden');
+        });
+})();
+</script>
+
+</body>
+</html>

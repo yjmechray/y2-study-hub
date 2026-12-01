@@ -1,0 +1,643 @@
+{
+  "decks": [
+    {
+      "deckName": "Week 1 Lesson 1",
+      "cards": [
+        {
+          "question": "감소하다",
+          "answer": ["적어지다 / 줄어들다"],
+          "sentence": "Tip: Think of '감소' as numbers going down, often used in formal news or reports.",
+          "sentence_en": "To decrease, to be reduced, or to go down."
+        },
+        {
+          "question": "개최되다",
+          "answer": ["열리다"],
+          "sentence": "Tip: '개최' is the formal way to say something is held, like events, conferences, or the Olympics.",
+          "sentence_en": "To be held or to take place."
+        },
+        {
+          "question": "검소하다",
+          "answer": ["알뜰하다 / 아껴 쓰다"],
+          "sentence": "Tip: Someone who is '검소하다' is not wasteful and is very careful with their spending.",
+          "sentence_en": "To be frugal, thrifty, or economical."
+        },
+        {
+          "question": "겪다",
+          "answer": ["경험하다"],
+          "sentence": "Tip: Directly 'going through' something difficult.",
+          "sentence_en": "To experience or to go through."
+        }
+      ]
+    },
+    {
+      "deckName": "Week 1 Lesson 2",
+      "cards": [
+        {
+          "question": "곤란하다",
+          "answer": ["난처하다 / 어렵다"],
+          "sentence": "Tip: Think of being stuck in a 'problem situation'.",
+          "sentence_en": "To be in trouble, or to be in a difficult/awkward situation."
+        },
+        {
+          "question": "관람하다",
+          "answer": ["감상하다 / 즐기다"],
+          "sentence": "Tip: Use this for viewing exhibitions, performances, movies, or museums.",
+          "sentence_en": "To watch or view formally."
+        },
+        {
+          "question": "기원하다",
+          "answer": ["바라다 / 희망하다"],
+          "sentence": "Tip: This is a formal/polite way to wish someone well, like '성공을 기원합니다'.",
+          "sentence_en": "To wish, hope, or pray for."
+        },
+        {
+          "question": "까다롭다",
+          "answer": ["취향에 맞추기가 어렵다"],
+          "sentence": "Tip: To be picky, demanding, strict, or hard to satisfy.",
+          "sentence_en": "To be picky, demanding, strict, or hard to satisfy."
+        },
+        {
+          "question": "연결하다",
+          "answer": ["이어주다 / 같이 붙여 주다"],
+          "sentence": "Extra Vocabulary from Week 1 Class Lectures.",
+          "sentence_en": "To connect or link A and B together."
+        }
+      ]
+    },
+    {
+      "deckName": "Week 2 Lesson 1",
+      "cards": [
+        {
+          "question": "동일하다",
+          "answer": ["같다"],
+          "sentence": "Tip: '동일하다' is more formal than '같다'.",
+          "sentence_en": "To be identical or the same."
+        },
+        {
+          "question": "모색하다",
+          "answer": ["찾아보다"],
+          "sentence": "Tip: '모색하다' is often used specifically when seeking solutions or new methods.",
+          "sentence_en": "To seek, explore, or look for."
+        },
+        {
+          "question": "바람직하다",
+          "answer": ["좋다"],
+          "sentence": "Tip: '바람직하다' is used when something is 'desirable' or 'the right way to be'.",
+          "sentence_en": "To be desirable or good."
+        },
+        {
+          "question": "반복하다",
+          "answer": ["되풀이하다"],
+          "sentence": "Tip: These two words can be used completely interchangeably.",
+          "sentence_en": "To repeat or do over."
+        }
+      ]
+    },
+    {
+      "deckName": "Week 2 Lesson 2",
+      "cards": [
+        {
+          "question": "발생하다",
+          "answer": ["생기다 / 일어나다"],
+          "sentence": "Tip: '발생하다' is a formal Sino-Korean word. '생기다' and '일어나다' are native Korean words.",
+          "sentence_en": "To occur, to happen, or to arise."
+        },
+        {
+          "question": "방지하다",
+          "answer": ["막다 / 예방하다"],
+          "sentence": "Synonym pair from Week 2.",
+          "sentence_en": "To prevent or to block."
+        },
+        {
+          "question": "배려하다",
+          "answer": ["남의 입장을 생각하다"],
+          "sentence": "Synonym pair from Week 2.",
+          "sentence_en": "To be considerate, or to think of another person's situation/perspective."
+        },
+        {
+          "question": "부족하다",
+          "answer": ["모자라다"],
+          "sentence": "Synonym pair from Week 2.",
+          "sentence_en": "To be lacking or insufficient."
+        },
+        {
+          "question": "-(으)ㄴ/는 셈이다",
+          "answer": ["마찬가지이다 / 똑같다"],
+          "sentence": "Tip: To be practically the same as. '마찬가지이다' means '똑같다'.",
+          "sentence_en": "To be practically the same as."
+        }
+      ]
+    },
+    {
+      "deckName": "Week 3",
+      "cards": [
+        {
+          "question": "유사하다",
+          "answer": ["비슷하다"],
+          "sentence": "To be similar.",
+          "sentence_en": "To be similar."
+        },
+        {
+          "question": "우려하다",
+          "answer": ["걱정하다 / 염려하다"],
+          "sentence": "To worry or to fear.",
+          "sentence_en": "To worry or to fear."
+        },
+        {
+          "question": "서둘러",
+          "answer": ["급하게 / 빨리빨리"],
+          "sentence": "Hurriedly, quickly, or in a rush.",
+          "sentence_en": "Hurriedly, quickly, or in a rush."
+        },
+        {
+          "question": "마찬가지이다",
+          "answer": ["똑같다 / 다름없다"],
+          "sentence": "To be exactly the same, or practically the same.",
+          "sentence_en": "To be exactly the same, or practically the same."
+        },
+        {
+          "question": "무관하다",
+          "answer": ["상관없다 / 관계가 없다"],
+          "sentence": "To be unrelated, or 'it doesn't matter'.",
+          "sentence_en": "To be unrelated, or 'it doesn't matter'."
+        },
+        {
+          "question": "반면에",
+          "answer": ["반대로"],
+          "sentence": "On the contrary / on the other hand.",
+          "sentence_en": "On the contrary / on the other hand."
+        },
+        {
+          "question": "곤란하다",
+          "answer": ["힘들다 / 어렵다"],
+          "sentence": "To be in a difficult or tough situation.",
+          "sentence_en": "To be in a difficult or tough situation."
+        },
+        {
+          "question": "문어(체)",
+          "answer": ["구어(체) (Antonym)"],
+          "sentence": "문어 is written language, while 구어 is spoken language.",
+          "sentence_en": "Written vs. Spoken language."
+        },
+        {
+          "question": "-ㄹ 듯하다",
+          "answer": ["-ㄹ 모양이다"],
+          "sentence": "비가 올 듯하다 = 비가 올 모양이다",
+          "sentence_en": "It seems like it will rain."
+        },
+        {
+          "question": "-ㄹ 정도로",
+          "answer": ["-게"],
+          "sentence": "몰라볼 정도로 = 몰라보게",
+          "sentence_en": "To the point of not recognizing."
+        },
+        {
+          "question": "-기 마련이다",
+          "answer": ["-는 법이다"],
+          "sentence": "실수하기 마련이다 = 실수하는 법이다",
+          "sentence_en": "It is natural/expected to make mistakes."
+        },
+        {
+          "question": "-ㄹ 수밖에 없었다",
+          "answer": ["-야만 했다"],
+          "sentence": "택시를 탈 수밖에 없었다 = 택시를 타야만 했다",
+          "sentence_en": "Had no choice but to take a taxi."
+        },
+        {
+          "question": "-ㄹ 뿐만 아니라",
+          "answer": ["-은 데다가"],
+          "sentence": "가까울 뿐만 아니라 = 가까운 데다가",
+          "sentence_en": "Not only is it close, but also..."
+        },
+        {
+          "question": "-는 바람에",
+          "answer": ["-는 통에"],
+          "sentence": "떠드는 바람에 = 떠드는 통에 (Always used for negative results)",
+          "sentence_en": "Because they were making noise."
+        },
+        {
+          "question": "-ㄹ까 봐",
+          "answer": ["-ㄹ 것 같아서"],
+          "sentence": "넘어질까 봐 걱정했는데 = 넘어질 것 같아서 걱정했는데",
+          "sentence_en": "Worried that I might fall."
+        },
+        {
+          "question": "-자마자",
+          "answer": ["-는 대로"],
+          "sentence": "끝나자마자 = 끝나는 대로",
+          "sentence_en": "As soon as it ends."
+        },
+        {
+          "question": "-ㄴ 셈이다",
+          "answer": ["-ㄴ 거나 같다"],
+          "sentence": "마친 셈이다 = 마친 거나 같다",
+          "sentence_en": "It is practically the same as finishing."
+        },
+        {
+          "question": "-나 마나",
+          "answer": ["-지 않아도"],
+          "sentence": "물어보나 마나 = 물어보지 않아도",
+          "sentence_en": "Whether you ask or not / Without even asking."
+        }
+      ]
+    },
+    {
+      "deckName": "Week 4",
+      "cards": [
+        {
+          "question": "-게",
+          "answer": ["-도록"],
+          "sentence": "깨지 않게 = 깨지 않도록",
+          "sentence_en": "In order to / so that they don't wake up."
+        },
+        {
+          "question": "-고자",
+          "answer": ["-기 위해서 / -(으)려고"],
+          "sentence": "실력을 늘리고자 = 늘리기 위해서",
+          "sentence_en": "In order to improve skills (purpose)."
+        },
+        {
+          "question": "-기 무섭게",
+          "answer": ["-자마자"],
+          "sentence": "Used when you don't have time to wait, like '끝나기 무섭게'.",
+          "sentence_en": "As soon as / immediately."
+        },
+        {
+          "question": "관련이 있다",
+          "answer": ["관계가 있다 / 연관이 있다 / 상관이 있다"],
+          "sentence": "Tip: Memorize all four together.",
+          "sentence_en": "To be related / connected."
+        },
+        {
+          "question": "절약하다",
+          "answer": ["아끼다"],
+          "sentence": "전기 절약",
+          "sentence_en": "To save or be thrifty."
+        },
+        {
+          "question": "예절",
+          "answer": ["예의"],
+          "sentence": "예절 교육",
+          "sentence_en": "Manners or etiquette."
+        },
+        {
+          "question": "채용하다",
+          "answer": ["모집하다"],
+          "sentence": "직원 채용",
+          "sentence_en": "To hire or recruit employees."
+        },
+        {
+          "question": "회복하다",
+          "answer": ["다시 돌아오다"],
+          "sentence": "피로 회복",
+          "sentence_en": "To recover or return to a healthy state."
+        },
+        {
+          "question": "능숙하다",
+          "answer": ["잘하고 익숙하다"],
+          "sentence": "전자기기에 능숙한",
+          "sentence_en": "To be skilled and familiar with something."
+        },
+        {
+          "question": "두렵다",
+          "answer": ["무섭다"],
+          "sentence": "To be scared or afraid.",
+          "sentence_en": "To be scared or afraid."
+        },
+        {
+          "question": "골고루",
+          "answer": ["전부 다"],
+          "sentence": "골고루 참여하다",
+          "sentence_en": "Evenly or all together."
+        },
+        {
+          "question": "안전하다",
+          "answer": ["위험하다 (Antonym)"],
+          "sentence": "교통 안전",
+          "sentence_en": "Safe vs. Dangerous."
+        },
+        {
+          "question": "늘다",
+          "answer": ["줄다 (Antonym)"],
+          "sentence": "Used heavily in graph and chart interpretation.",
+          "sentence_en": "To increase vs. To decrease."
+        },
+        {
+          "question": "적극적인",
+          "answer": ["소극적인 (Antonym)"],
+          "sentence": "Used to describe student participation.",
+          "sentence_en": "Active vs. Passive."
+        },
+        {
+          "question": "부드럽다",
+          "answer": ["딱딱하다 / 단단하다 (Antonym)"],
+          "sentence": "Used to describe making class progress smoother.",
+          "sentence_en": "Soft vs. Hard/Stiff."
+        },
+        {
+          "question": "제 눈에 안경이다",
+          "answer": ["(Idiom)"],
+          "sentence": "'Glasses for my own eyes.'",
+          "sentence_en": "Beauty is in the eye of the beholder."
+        },
+        {
+          "question": "엎질러진 물이다",
+          "answer": ["(Idiom) 쏟아진 물이다"],
+          "sentence": "'Spilled water.' You cannot turn back time.",
+          "sentence_en": "What's done is done."
+        },
+        {
+          "question": "싼 게 비지떡이다",
+          "answer": ["(Idiom)"],
+          "sentence": "'Cheap things are Bijitteok.'",
+          "sentence_en": "Cheap items are naturally of bad quality."
+        }
+      ]
+    },
+    {
+      "deckName": "Week 5",
+      "cards": [
+        {
+          "question": "-에 따라 다르다",
+          "answer": ["-에 달려 있다 / -기 나름이다"],
+          "sentence": "It depends on... / It is up to...",
+          "sentence_en": "It depends on... / It is up to..."
+        },
+        {
+          "question": "세일(하다)",
+          "answer": ["할인(하다)"],
+          "sentence": "To have a sale / to discount.",
+          "sentence_en": "To have a sale / to discount."
+        },
+        {
+          "question": "-는 대로",
+          "answer": ["-자마자 / 바로"],
+          "sentence": "As soon as / immediately.",
+          "sentence_en": "As soon as / immediately."
+        },
+        {
+          "question": "가득",
+          "answer": ["아주 많다 / 풀"],
+          "sentence": "비타민이 가득 = full of vitamins",
+          "sentence_en": "Full / a lot."
+        },
+        {
+          "question": "숨은",
+          "answer": ["숨기다 / 잘 안 보이는 것"],
+          "sentence": "숨은 불씨 (A hidden spark/seed of fire)",
+          "sentence_en": "Hidden / to hide / hard to see."
+        },
+        {
+          "question": "영양소",
+          "answer": ["영양분 / 영양"],
+          "sentence": "Like protein or vitamins.",
+          "sentence_en": "Nutrients / nutrition."
+        },
+        {
+          "question": "기회를 잡다",
+          "answer": ["기회를 놓치다 (Antonym)"],
+          "sentence": "To catch an opportunity vs. To miss an opportunity.",
+          "sentence_en": "To catch an opportunity vs. To miss an opportunity."
+        },
+        {
+          "question": "반려식물",
+          "answer": ["Companion plant"],
+          "sentence": "A plant kept for companionship.",
+          "sentence_en": "Companion plant."
+        },
+        {
+          "question": "위안을 주다",
+          "answer": ["외로움을 달래 주다"],
+          "sentence": "To give comfort / to soothe loneliness.",
+          "sentence_en": "To give comfort / to soothe loneliness."
+        },
+        {
+          "question": "담을 쌓다",
+          "answer": ["To disconnect"],
+          "sentence": "To build a wall (Metaphorically meaning to disconnect from neighbors).",
+          "sentence_en": "To build a wall (disconnect from neighbors)."
+        },
+        {
+          "question": "제공하다",
+          "answer": ["주다"],
+          "sentence": "간식을 제공하다 = giving snacks",
+          "sentence_en": "To provide / to give."
+        },
+        {
+          "question": "만족하다",
+          "answer": ["To be satisfied"],
+          "sentence": "마음에 너무 들어요",
+          "sentence_en": "To be satisfied."
+        }
+      ]
+    },
+    {
+      "deckName": "Week 6",
+      "cards": [
+        {
+          "question": "끝난 거나 마찬가지다",
+          "answer": ["끝난 셈이다 / 똑같다 / 같다"],
+          "sentence": "It is practically the same as finishing.",
+          "sentence_en": "It is practically the same as finishing."
+        },
+        {
+          "question": "기 나름이다",
+          "answer": ["-에 따라 다르다 / -에 달려 있다"],
+          "sentence": "It depends on... / It differs according to...",
+          "sentence_en": "It depends on... / It differs according to..."
+        },
+        {
+          "question": "신선하다",
+          "answer": ["싱싱하다"],
+          "sentence": "Used for ingredients/food.",
+          "sentence_en": "To be fresh."
+        },
+        {
+          "question": "싸다",
+          "answer": ["저렴하다"],
+          "sentence": "To be cheap / inexpensive.",
+          "sentence_en": "To be cheap / inexpensive."
+        },
+        {
+          "question": "지키다",
+          "answer": ["보호하다"],
+          "sentence": "To protect (nature, self-protection, etc.).",
+          "sentence_en": "To protect."
+        },
+        {
+          "question": "구매하다",
+          "answer": ["구입하다 / 사다"],
+          "sentence": "To purchase or buy.",
+          "sentence_en": "To purchase or buy."
+        },
+        {
+          "question": "장점",
+          "answer": ["좋은 점 / 이점"],
+          "sentence": "Advantage / good point.",
+          "sentence_en": "Advantage / good point."
+        },
+        {
+          "question": "절반 이상",
+          "answer": ["과반수 / 반을 넘는다"],
+          "sentence": "More than half / the majority.",
+          "sentence_en": "More than half / the majority."
+        },
+        {
+          "question": "고객",
+          "answer": ["손님"],
+          "sentence": "Customer or guest.",
+          "sentence_en": "Customer or guest."
+        },
+        {
+          "question": "제외하다",
+          "answer": ["뺀다 / 안 된다"],
+          "sentence": "To exclude or leave out.",
+          "sentence_en": "To exclude or leave out."
+        },
+        {
+          "question": "꺼리다",
+          "answer": ["피하다 / 안 좋아하다"],
+          "sentence": "E.g., people avoiding bitter tastes.",
+          "sentence_en": "To avoid or dislike."
+        },
+        {
+          "question": "거부하다",
+          "answer": ["거절하다"],
+          "sentence": "To reject or refuse (saying '안 돼요').",
+          "sentence_en": "To reject or refuse."
+        },
+        {
+          "question": "함부로",
+          "answer": ["마음대로 / 생각하지 않고"],
+          "sentence": "Thoughtlessly / recklessly.",
+          "sentence_en": "Thoughtlessly / recklessly."
+        },
+        {
+          "question": "사라지다",
+          "answer": ["없어지다"],
+          "sentence": "To disappear.",
+          "sentence_en": "To disappear."
+        },
+        {
+          "question": "원활하다",
+          "answer": ["활발하게 돌아가다"],
+          "sentence": "To be smooth (like smooth communication).",
+          "sentence_en": "To be smooth / to run actively."
+        },
+        {
+          "question": "장애인",
+          "answer": ["몸이 불편한 사람들"],
+          "sentence": "Disabled people / people with physical difficulties.",
+          "sentence_en": "Disabled people / people with physical difficulties."
+        },
+        {
+          "question": "공감하다",
+          "answer": ["같은 감정이다 / 같은 생각이다"],
+          "sentence": "To empathize / share the same feeling.",
+          "sentence_en": "To empathize / share the same feeling or thought."
+        },
+        {
+          "question": "장점",
+          "answer": ["단점 / 나쁜 점 (Antonym)"],
+          "sentence": "Advantage vs. Disadvantage.",
+          "sentence_en": "Advantage vs. Disadvantage."
+        },
+        {
+          "question": "이롭다",
+          "answer": ["해롭다 (Antonym)"],
+          "sentence": "Beneficial vs. Harmful.",
+          "sentence_en": "Beneficial vs. Harmful."
+        },
+        {
+          "question": "늘다 / 증가하다",
+          "answer": ["줄다 / 감소하다 (Antonym)"],
+          "sentence": "To increase vs. To decrease.",
+          "sentence_en": "To increase vs. To decrease."
+        },
+        {
+          "question": "공격하다",
+          "answer": ["방어하다 / 수비하다 (Antonym)"],
+          "sentence": "To attack vs. To defend.",
+          "sentence_en": "To attack vs. To defend."
+        },
+        {
+          "question": "강화하다",
+          "answer": ["약화하다 (Antonym)"],
+          "sentence": "To strengthen vs. To weaken.",
+          "sentence_en": "To strengthen vs. To weaken."
+        },
+        {
+          "question": "식물",
+          "answer": ["동물 (Antonym)"],
+          "sentence": "Plant vs. Animal.",
+          "sentence_en": "Plant vs. Animal."
+        },
+        {
+          "question": "맛의 종류 (Tastes)",
+          "answer": ["쓰다 / 시다 / 달다 / 짜다 / 맵다 / 싱겁다"],
+          "sentence": "Bitter, Sour, Sweet, Salty, Spicy, Bland.",
+          "sentence_en": "Bitter, Sour, Sweet, Salty, Spicy, Bland."
+        }
+      ]
+    },
+    {
+      "deckName": "Week 7",
+      "cards": [
+        {
+          "question": "고르다",
+          "answer": ["선택하다"],
+          "sentence": "가장 알맞은 것을 고르십시오",
+          "sentence_en": "To choose."
+        },
+        {
+          "question": "지나치다",
+          "answer": ["과하다"],
+          "sentence": "E.g., missing your stop (역을 지나쳤다).",
+          "sentence_en": "To go too far, to do too much, or to be excessive."
+        },
+        {
+          "question": "예방하다",
+          "answer": ["미리 막다"],
+          "sentence": "화재 예방 = Fire prevention",
+          "sentence_en": "To prevent or to block in advance."
+        },
+        {
+          "question": "화재",
+          "answer": ["불이 나다"],
+          "sentence": "A fire breaking out.",
+          "sentence_en": "A fire breaking out / a fire occurring."
+        },
+        {
+          "question": "절약하다",
+          "answer": ["아끼다"],
+          "sentence": "전기 절약",
+          "sentence_en": "To save or be thrifty."
+        },
+        {
+          "question": "음주",
+          "answer": ["술을 마시는 것"],
+          "sentence": "Drinking alcohol.",
+          "sentence_en": "Drinking alcohol."
+        },
+        {
+          "question": "주의하다",
+          "answer": ["조심하다"],
+          "sentence": "Used heavily in '주의 사항' (Precautions).",
+          "sentence_en": "To be careful or to take precaution."
+        },
+        {
+          "question": "-든지",
+          "answer": ["무관 / 관계가 없다 / 상관이 없다"],
+          "sentence": "Regardless, unrelated, or 'it doesn't matter.'",
+          "sentence_en": "Regardless, unrelated, or 'it doesn't matter.'"
+        },
+        {
+          "question": "안전하다",
+          "answer": ["위험하다 (Antonym)"],
+          "sentence": "Used in questions about traffic safety.",
+          "sentence_en": "Safe vs. Dangerous."
+        }
+      ]
+    }
+  ]
+}

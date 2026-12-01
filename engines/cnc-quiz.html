@@ -1,0 +1,902 @@
+<!-- Created by YJU_Mech_RAY for the Greater Glory and Honor to GOD!!! -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){
+  const LOCAL_MAP = {"urls": {"https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Quiz.json": "CNC-Programming/CNC_Prog_Quiz.json", "https://raw.githubusercontent.com/yjmechray/CNC-Programming/main/CNC_Prog_Quiz.json": "CNC-Programming/CNC_Prog_Quiz.json", "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Finals.json": "CNC-Programming/CNC_Prog_Finals.json", "https://raw.githubusercontent.com/yjmechray/CNC-Programming/main/CNC_Prog_Finals.json": "CNC-Programming/CNC_Prog_Finals.json"}, "files": {"cnc_prog_quiz.json": "CNC-Programming/CNC_Prog_Quiz.json", "cnc_prog_finals.json": "CNC-Programming/CNC_Prog_Finals.json"}};
+  const origFetch = window.fetch.bind(window);
+  window.fetch = function(input, init) {
+    try {
+      const raw = typeof input === 'string' ? input : (input && input.url ? input.url : String(input));
+      const clean = raw.split('?')[0].split('#')[0];
+      if (window.parent && window.parent !== window && typeof window.parent.__OFFLINE_HUB_RESOLVE_FETCH__ === 'function') {
+        const synced = window.parent.__OFFLINE_HUB_RESOLVE_FETCH__(clean);
+        if (synced !== null) {
+          return Promise.resolve(new Response(synced, { status: 200, statusText: 'OK', headers: { 'Content-Type': 'application/json; charset=utf-8' } }));
+        }
+      }
+      let key = LOCAL_MAP.urls[clean] || LOCAL_MAP.files[clean.split('/').pop().toLowerCase()];
+      if (key) return origFetch('../data/' + key);
+    } catch (e) {}
+    return origFetch(input, init);
+  };
+})();</script>
+<script src="../vendor/tailwind-3.4.17.js"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CNC Programming Reviewer — Midterms & Finals</title>
+    
+    <style>
+        /* Google Fonts removed for instant offline loading */
+
+        :root {
+            --accent-color: #2563eb;
+            --accent-hover: #1d4ed8;
+            --accent-soft: #eff6ff;
+            --accent-border: #93c5fd;
+            --accent-glow: rgba(37, 99, 235, 0.14);
+        }
+
+        body.mode-finals {
+            --accent-color: #4f46e5;
+            --accent-hover: #4338ca;
+            --accent-soft: #eef2ff;
+            --accent-border: #a5b4fc;
+            --accent-glow: rgba(79, 70, 229, 0.16);
+        }
+
+        html, body {
+            overflow-x: clip;
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Sans KR', sans-serif;
+            background-color: #f8fafc;
+            background-image:
+                radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.08) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(99, 102, 241, 0.09) 0px, transparent 50%),
+                radial-gradient(at 50% 100%, rgba(14, 165, 233, 0.06) 0px, transparent 55%);
+            color: #0f172a;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Apply fixed background only on larger screens to avoid iOS/mobile scroll glitches */
+        @media (min-width: 768px) {
+            body {
+                background-attachment: fixed;
+            }
+        }
+
+        /* Active navigation states */
+        .nav-btn {
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .nav-btn.active {
+            background-color: var(--accent-color);
+            color: #ffffff;
+            border-color: var(--accent-color);
+            box-shadow: 0 4px 12px var(--accent-glow);
+        }
+
+        .lesson-btn {
+            position: relative;
+            transition: color 0.2s ease;
+        }
+        .lesson-btn.active {
+            color: var(--accent-color);
+            font-weight: 700;
+        }
+        .lesson-btn.active::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -1px;
+            height: 2.5px;
+            border-radius: 9999px;
+            background-color: var(--accent-color);
+        }
+
+        /* Quiz option cards */
+        .option-btn {
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .option-btn.correct-reveal {
+            border-color: #22c55e;
+            background-color: #f0fdf4;
+            box-shadow: 0 0 0 1px #22c55e, 0 6px 16px -4px rgba(34, 197, 94, 0.15);
+        }
+        .option-btn.selected-wrong {
+            border-color: #ef4444;
+            background-color: #fef2f2;
+            box-shadow: 0 0 0 1px #ef4444;
+        }
+
+        /* Landing mode cards */
+        .mode-card {
+            transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                        box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                        border-color 0.25s ease;
+        }
+        .mode-card:active {
+            transform: scale(0.99);
+        }
+
+        /* Restrict hover lift effects to fine pointers so touch taps never get stuck */
+        @media (hover: hover) and (pointer: fine) {
+            .option-btn:not(:disabled):hover {
+                border-color: var(--accent-border);
+                background-color: var(--accent-soft);
+                transform: translateY(-1px);
+                box-shadow: 0 6px 16px -4px rgba(15, 23, 42, 0.06);
+            }
+            .mode-card:hover {
+                transform: translateY(-4px);
+            }
+        }
+
+        /* Animations & utility classes */
+        .fade-in {
+            animation: fadeIn 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .loader {
+            border: 3px solid #e2e8f0;
+            border-top: 3px solid var(--accent-color);
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 0.85s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Custom select arrow */
+        select#subject-selector {
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            background-image: url("data:image/svg+xml;utf8,<svg fill='%23475569' height='22' viewBox='0 0 24 24' width='22' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/><path d='M0 0h24v24H0z' fill='none'/></svg>");
+            background-repeat: no-repeat;
+            background-position-x: 100%;
+            background-position-y: 50%;
+            padding-right: 1.75rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen min-h-[100dvh] flex flex-col antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+    <!-- ==========================================
+         STICKY QUIZ HEADER (Shown after mode selection)
+         ========================================== -->
+    <header class="bg-white/90 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-20 shadow-sm hidden" id="main-header">
+        <div class="max-w-4xl mx-auto px-3 sm:px-5 pt-2.5 pb-1 sm:pt-4">
+            
+            <!-- Top Row: Mode Switcher + Subject Dropdown + Mode Badge -->
+            <div class="flex items-center justify-between gap-2 sm:gap-3 mb-2.5 sm:mb-3">
+                <div class="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1">
+                    <button id="back-to-modes-btn" type="button" title="Switch Exam Mode" class="inline-flex items-center justify-center gap-1 sm:gap-1.5 min-h-[36px] px-2.5 sm:px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 text-xs sm:text-sm font-semibold transition-all shrink-0 active:scale-[0.97] border border-slate-200/70">
+                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M15 19l-7-7 7-7"></path>
+                        </svg>
+                        <span>Modes</span>
+                    </button>
+
+                    <div class="flex items-center gap-2 min-w-0 flex-1">
+                        <div id="header-icon-wrap" class="hidden sm:flex w-8 h-8 rounded-lg bg-blue-50 text-blue-600 items-center justify-center shrink-0 border border-blue-100">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                            </svg>
+                        </div>
+                        <select id="subject-selector" aria-label="Select Subject" class="text-sm sm:text-lg font-bold text-slate-800 bg-transparent border-none outline-none cursor-pointer hover:text-blue-600 transition-colors focus:ring-0 truncate w-full min-h-[36px]">
+                            <!-- Populated dynamically via JS -->
+                        </select>
+                    </div>
+                </div>
+
+                <span id="active-mode-badge" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-bold tracking-wider shrink-0 bg-blue-50 text-blue-700 border border-blue-200">
+                    <span class="w-1.5 h-1.5 rounded-full bg-current"></span>
+                    <span id="active-mode-label">MIDTERMS</span>
+                </span>
+            </div>
+
+            <!-- Mobile-Optimized Horizontal Scroll Tabs -->
+            <div class="flex overflow-x-auto hide-scrollbar scroll-smooth snap-x gap-1.5 sm:gap-2 pb-2 -mx-3 px-3 sm:mx-0 sm:px-0" id="week-nav"></div>
+            <div class="flex overflow-x-auto hide-scrollbar scroll-smooth snap-x gap-4 sm:gap-5 border-t border-slate-100 pt-1 -mx-3 px-3 sm:mx-0 sm:px-0" id="lesson-nav"></div>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-4xl mx-auto w-full px-3 sm:px-5 py-4 sm:py-8 flex flex-col">
+
+        <!-- ==========================================
+             LANDING PAGE UI (Exam Mode Selector)
+             ========================================== -->
+        <section id="landing-container" class="fade-in max-w-3xl mx-auto w-full my-auto py-2 sm:py-6">
+            <div class="text-center mb-6 sm:mb-10 px-1">
+                <div class="inline-flex items-center justify-center w-12 h-12 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white shadow-lg shadow-indigo-500/25 mb-4 sm:mb-5">
+                    <svg class="w-6 h-6 sm:w-8 sm:h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                    </svg>
+                </div>
+                <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-slate-900 mb-2 sm:mb-3">
+                    CNC Programming <span class="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">Reviewer</span>
+                </h1>
+                <p class="text-xs sm:text-base text-slate-600 max-w-xl mx-auto leading-relaxed">
+                    Select an exam mode to drill bilingual EN/KR questions with step-by-step explanations and Maia's Memory Tools.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                <!-- Midterms Mode Card -->
+                <button type="button" onclick="selectMode('midterms')" class="mode-card group relative overflow-hidden text-left bg-white/95 backdrop-blur-sm rounded-2xl sm:rounded-3xl border border-slate-200/90 hover:border-blue-400 shadow-lg shadow-slate-200/50 hover:shadow-xl hover:shadow-blue-500/10 p-5 sm:p-7 flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
+                    <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-sky-400 to-blue-600 opacity-80 group-hover:opacity-100 transition-opacity"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4 sm:mb-5">
+                            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center border border-blue-100 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600 transition-all shadow-sm">
+                                <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                                </svg>
+                            </div>
+                            <span class="px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-bold bg-slate-100 text-slate-600 group-hover:bg-blue-50 group-hover:text-blue-700 border border-slate-200/70 group-hover:border-blue-200 transition-colors">
+                                Weeks 1 – 8
+                            </span>
+                        </div>
+                        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 mb-1.5 sm:mb-2 group-hover:text-blue-700 transition-colors">
+                            Midterms Mode
+                        </h2>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 sm:mb-6">
+                            Master foundational NC/CNC concepts, servo mechanisms, G/M code syntax, coordinate systems, and CAD/CAM workflows.
+                        </p>
+                    </div>
+                    <div class="inline-flex items-center text-xs sm:text-sm font-bold text-blue-600 group-hover:text-blue-700">
+                        <span>Start Midterms Review</span>
+                        <svg class="w-4 h-4 ml-1.5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                        </svg>
+                    </div>
+                </button>
+
+                <!-- Finals Mode Card -->
+                <button type="button" onclick="selectMode('finals')" class="mode-card group relative overflow-hidden text-left bg-white/95 backdrop-blur-sm rounded-2xl sm:rounded-3xl border border-indigo-200/90 hover:border-indigo-500 shadow-lg shadow-indigo-200/40 hover:shadow-xl hover:shadow-indigo-500/15 p-5 sm:p-7 flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+                    <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-indigo-500 to-violet-600"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4 sm:mb-5">
+                            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center border border-indigo-100 group-hover:bg-indigo-600 group-hover:text-white group-hover:border-indigo-600 transition-all shadow-sm">
+                                <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                                </svg>
+                            </div>
+                            <span class="px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-200/80">
+                                Weeks 9 – 15
+                            </span>
+                        </div>
+                        <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 mb-1.5 sm:mb-2 group-hover:text-indigo-700 transition-colors">
+                            Finals Mode
+                        </h2>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 sm:mb-6">
+                            Prepare for Final Exams with canned cycles, cutter & length compensation, machining time calculations, and comprehensive drills.
+                        </p>
+                    </div>
+                    <div class="inline-flex items-center text-xs sm:text-sm font-bold text-indigo-600 group-hover:text-indigo-700">
+                        <span>Start Finals Prep</span>
+                        <svg class="w-4 h-4 ml-1.5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                        </svg>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             LOADING UI
+             ========================================== -->
+        <div id="loading-container" class="hidden flex flex-col items-center justify-center my-auto py-12 fade-in">
+            <div class="bg-white/90 backdrop-blur-sm border border-slate-200/80 rounded-2xl shadow-sm px-6 sm:px-8 py-5 sm:py-6 flex flex-col items-center">
+                <div class="loader mb-4"></div>
+                <p id="loading-text" class="text-slate-600 font-semibold text-sm sm:text-base text-center">Fetching latest quiz data...</p>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             ERROR UI
+             ========================================== -->
+        <div id="error-container" class="hidden bg-white/95 backdrop-blur-sm border border-red-200 rounded-2xl sm:rounded-3xl shadow-lg shadow-red-100/50 p-5 sm:p-8 text-center max-w-xl mx-auto my-auto w-full fade-in">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-red-50 text-red-500 border border-red-100 flex items-center justify-center mx-auto mb-4">
+                <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+            </div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 mb-2">Failed to load quiz data</h2>
+            <p id="error-message-text" class="text-slate-600 mb-4 text-xs sm:text-sm font-mono bg-red-50/70 border border-red-100 rounded-xl p-3 break-words">
+                Please check your internet connection or verify the GitHub JSON URL.
+            </p>
+            <div class="flex flex-col-reverse sm:flex-row justify-center gap-2.5 sm:gap-3">
+                <button type="button" onclick="showLandingPage()" class="w-full sm:w-auto min-h-[44px] bg-slate-100 hover:bg-slate-200/80 active:scale-[0.98] text-slate-700 font-semibold py-2.5 px-6 rounded-xl transition-all border border-slate-200/70">
+                    Back to Modes
+                </button>
+                <button type="button" onclick="fetchQuizData()" class="w-full sm:w-auto min-h-[44px] bg-red-600 hover:bg-red-700 active:scale-[0.98] text-white font-semibold py-2.5 px-6 rounded-xl transition-all shadow-sm">
+                    Retry
+                </button>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             QUIZ UI
+             ========================================== -->
+        <div id="quiz-container" class="hidden bg-white/95 backdrop-blur-sm rounded-2xl sm:rounded-3xl shadow-xl shadow-slate-200/50 border border-slate-200/80 p-4 sm:p-8 fade-in w-full">
+            <div class="flex justify-between items-center gap-2 mb-3.5 sm:mb-5">
+                <span id="quiz-title" class="font-bold text-blue-700 bg-blue-50 border border-blue-100 px-3 sm:px-3.5 py-1 rounded-full text-xs sm:text-sm truncate"></span>
+                <span class="text-xs sm:text-sm font-semibold text-slate-500 bg-slate-100 px-2.5 sm:px-3 py-1 rounded-full shrink-0">
+                    <span id="current-q-num" class="text-slate-800">1</span> / <span id="total-q-num">4</span>
+                </span>
+            </div>
+            
+            <div class="w-full bg-slate-100 rounded-full h-2 sm:h-2.5 mb-5 sm:mb-8 overflow-hidden">
+                <div id="progress-bar" class="bg-gradient-to-r from-sky-500 to-blue-600 h-2 sm:h-2.5 rounded-full transition-all duration-300" style="width: 0%"></div>
+            </div>
+            
+            <div class="mb-5 sm:mb-8">
+                <h2 id="question-en" class="text-base sm:text-xl md:text-2xl font-bold text-slate-900 mb-2 sm:mb-2.5 leading-snug sm:leading-relaxed whitespace-pre-line break-words"></h2>
+                <h3 id="question-ko" class="text-xs sm:text-sm md:text-base text-slate-500 font-normal leading-relaxed whitespace-pre-line break-words"></h3>
+            </div>
+            
+            <div id="options-container" class="space-y-2.5 sm:space-y-3 mb-5 sm:mb-8"></div>
+            
+            <div id="feedback-container" class="hidden fade-in rounded-2xl p-3.5 sm:p-5 mb-5 sm:mb-8">
+                <div class="flex items-start gap-2.5 sm:gap-3">
+                    <div id="feedback-icon" class="mt-0.5 shrink-0"></div>
+                    <div class="w-full min-w-0">
+                        <h4 id="feedback-title" class="font-bold mb-1.5 text-sm sm:text-base"></h4>
+                        <div class="space-y-1.5">
+                            <p id="feedback-en" class="text-xs sm:text-base font-semibold text-slate-800 whitespace-pre-line break-words leading-relaxed"></p>
+                            <p id="feedback-ko" class="text-xs sm:text-sm font-normal text-slate-600 whitespace-pre-line break-words leading-relaxed"></p>
+                            
+                            <!-- Maia's Memory Tool UI -->
+                            <div id="feedback-mt" class="hidden mt-3 p-3 sm:p-3.5 bg-gradient-to-r from-indigo-50 to-violet-50 border border-indigo-200/80 rounded-xl text-xs sm:text-base font-medium text-indigo-900 shadow-sm flex items-start gap-2 sm:gap-2.5">
+                                <span class="text-base sm:text-lg leading-none shrink-0 pt-0.5">🧠</span>
+                                <div class="min-w-0">
+                                    <span class="block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-indigo-500 mb-0.5">Maia's Memory Tool</span>
+                                    <span id="feedback-mt-text" class="leading-relaxed break-words"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-end">
+                <button id="next-btn" type="button" class="hidden w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[48px] bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 active:scale-[0.98] text-white font-semibold py-3 px-8 rounded-xl transition-all shadow-md shadow-blue-500/20">
+                    Next Question
+                </button>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             RESULTS UI
+             ========================================== -->
+        <div id="results-container" class="hidden bg-white/95 backdrop-blur-sm rounded-2xl sm:rounded-3xl shadow-xl shadow-slate-200/50 border border-slate-200/80 p-5 sm:p-10 text-center fade-in w-full my-auto">
+            <div class="w-14 h-14 sm:w-20 sm:h-20 bg-gradient-to-br from-emerald-100 to-green-50 text-emerald-600 rounded-2xl sm:rounded-3xl flex items-center justify-center mx-auto mb-4 sm:mb-5 border border-emerald-200/80 shadow-sm">
+                <svg class="w-7 h-7 sm:w-10 sm:h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+            </div>
+            <h2 class="text-xl sm:text-3xl font-extrabold text-slate-900 mb-1.5 sm:mb-2">Section Completed!</h2>
+            <p class="text-xs sm:text-base text-slate-600 mb-5 sm:mb-6">
+                You finished <span id="result-title" class="font-bold text-slate-800"></span>.
+            </p>
+            
+            <div class="bg-slate-50/90 border border-slate-200/80 rounded-2xl px-6 sm:px-8 py-4 sm:py-5 mb-6 sm:mb-7 inline-flex flex-col items-center w-full sm:w-auto sm:min-w-[240px]">
+                <p class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Your Score</p>
+                <p id="final-score-wrapper" class="text-4xl sm:text-5xl font-extrabold text-blue-600 tracking-tight">
+                    <span id="final-score">0</span> <span class="text-slate-300 font-normal">/</span> <span id="final-total">4</span>
+                </p>
+                <p id="result-percent" class="text-xs sm:text-sm font-semibold text-slate-500 mt-1.5"></p>
+            </div>
+            
+            <div class="flex flex-col-reverse sm:flex-row justify-center gap-2.5 sm:gap-4">
+                <button id="results-modes-btn" type="button" onclick="showLandingPage()" class="w-full sm:w-auto min-h-[46px] bg-slate-100 hover:bg-slate-200/80 active:scale-[0.98] text-slate-700 font-semibold py-3 px-6 rounded-xl transition-all border border-slate-200/70">
+                    Switch Mode
+                </button>
+                <button id="restart-btn" type="button" class="w-full sm:w-auto min-h-[46px] bg-white border-2 border-slate-200 hover:border-slate-300 hover:bg-slate-50 active:scale-[0.98] text-slate-700 font-semibold py-3 px-6 rounded-xl transition-all">
+                    Try Again
+                </button>
+                <button id="next-lesson-btn" type="button" class="w-full sm:w-auto min-h-[46px] bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 active:scale-[0.98] text-white font-semibold py-3 px-7 rounded-xl transition-all shadow-md shadow-blue-500/20">
+                    Next Lesson
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==========================================
+         BOTTOM RESOURCES & BRANDING FOOTER
+         ========================================== -->
+    <footer class="w-full pt-2 pb-[max(1.75rem,env(safe-area-inset-bottom))] px-3 sm:px-4">
+        <div class="max-w-3xl mx-auto flex flex-col items-center gap-2.5 sm:gap-3">
+            <!-- Audio and Video Explainers Button (Compact Secondary Pill) -->
+            <a href="https://drive.google.com/drive/folders/1XvcUb6x8lZ3BBdeYqbfy8dvS7Yua1bWI?usp=drive_link"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="group inline-flex items-center justify-center gap-2 min-h-[38px] px-4 py-2 rounded-full bg-white/90 hover:bg-white text-slate-700 hover:text-slate-900 font-semibold text-xs sm:text-sm shadow-sm hover:shadow hover:-translate-y-0.5 active:scale-[0.98] transition-all border border-slate-200/90 hover:border-slate-300">
+                <span class="flex items-center justify-center w-5 h-5 rounded-full bg-gradient-to-br from-blue-500 to-indigo-500 text-white shrink-0">
+                    <svg class="w-2.5 h-2.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M8 5v14l11-7z"></path>
+                    </svg>
+                </span>
+                <span>Audio and Video Explainers</span>
+                <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-600 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                </svg>
+            </a>
+
+            <!-- Department & MAIA Branding Badge -->
+            <div class="inline-flex items-center justify-center gap-2 px-3.5 sm:px-4 py-2 sm:py-1.5 rounded-2xl sm:rounded-full bg-white/80 backdrop-blur-sm border border-slate-200/90 text-slate-600 text-[11px] sm:text-xs font-semibold shadow-sm max-w-full text-center">
+                <span class="w-2 h-2 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 animate-pulse shrink-0"></span>
+                <span class="leading-snug">YJU AI Convergence Mechanical Engineering | Powered By MAIA v3</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ==========================================
+        // DYNAMIC DATA CONFIGURATION
+        // ==========================================
+        const DATA_SOURCES = {
+            midterms: {
+                label: "MIDTERMS",
+                loadingLabel: "Fetching Midterms quiz data...",
+                url: "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Quiz.json"
+            },
+            finals: {
+                label: "FINALS",
+                loadingLabel: "Fetching Finals quiz data...",
+                url: "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Finals.json"
+            }
+        };
+
+        let currentMode = null;
+        let quizData = {};
+        let currentSubject = null;
+        let currentWeek = null;
+        let currentLesson = null;
+
+        let currentQuestions = [];
+        let currentQIndex = 0;
+        let score = 0;
+        let hasAnswered = false;
+
+        // DOM Elements
+        const mainHeader = document.getElementById('main-header');
+        const landingContainer = document.getElementById('landing-container');
+        const loadingContainer = document.getElementById('loading-container');
+        const loadingText = document.getElementById('loading-text');
+        const errorContainer = document.getElementById('error-container');
+        const errorMessageText = document.getElementById('error-message-text');
+        const quizContainer = document.getElementById('quiz-container');
+        const resultsContainer = document.getElementById('results-container');
+
+        const subjectSelector = document.getElementById('subject-selector');
+        const backToModesBtn = document.getElementById('back-to-modes-btn');
+        const activeModeBadge = document.getElementById('active-mode-badge');
+        const activeModeLabel = document.getElementById('active-mode-label');
+        const headerIconWrap = document.getElementById('header-icon-wrap');
+
+        const weekNav = document.getElementById('week-nav');
+        const lessonNav = document.getElementById('lesson-nav');
+        const quizTitleBadge = document.getElementById('quiz-title');
+        const progressBar = document.getElementById('progress-bar');
+        const optionsContainer = document.getElementById('options-container');
+        const feedbackContainer = document.getElementById('feedback-container');
+        const nextBtn = document.getElementById('next-btn');
+        const nextLessonBtn = document.getElementById('next-lesson-btn');
+        const restartBtn = document.getElementById('restart-btn');
+        const finalScoreWrapper = document.getElementById('final-score-wrapper');
+        const resultPercent = document.getElementById('result-percent');
+
+        const iconCorrect = `<svg class="w-5 h-5 sm:w-6 sm:h-6 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>`;
+        const iconWrong = `<svg class="w-5 h-5 sm:w-6 sm:h-6 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>`;
+
+        function escapeHtml(text) {
+            return String(text ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function applyModeTheme(mode) {
+            const isFinals = mode === 'finals';
+            document.body.classList.toggle('mode-finals', isFinals);
+
+            activeModeLabel.innerText = DATA_SOURCES[mode].label;
+            activeModeBadge.className = isFinals
+                ? "inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-bold tracking-wider shrink-0 bg-indigo-50 text-indigo-700 border border-indigo-200"
+                : "inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-bold tracking-wider shrink-0 bg-blue-50 text-blue-700 border border-blue-200";
+
+            headerIconWrap.className = isFinals
+                ? "hidden sm:flex w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 items-center justify-center shrink-0 border border-indigo-100"
+                : "hidden sm:flex w-8 h-8 rounded-lg bg-blue-50 text-blue-600 items-center justify-center shrink-0 border border-blue-100";
+
+            quizTitleBadge.className = isFinals
+                ? "font-bold text-indigo-700 bg-indigo-50 border border-indigo-100 px-3 sm:px-3.5 py-1 rounded-full text-xs sm:text-sm truncate"
+                : "font-bold text-blue-700 bg-blue-50 border border-blue-100 px-3 sm:px-3.5 py-1 rounded-full text-xs sm:text-sm truncate";
+
+            progressBar.className = isFinals
+                ? "bg-gradient-to-r from-indigo-500 to-violet-600 h-2 sm:h-2.5 rounded-full transition-all duration-300"
+                : "bg-gradient-to-r from-sky-500 to-blue-600 h-2 sm:h-2.5 rounded-full transition-all duration-300";
+
+            finalScoreWrapper.className = isFinals
+                ? "text-4xl sm:text-5xl font-extrabold text-indigo-600 tracking-tight"
+                : "text-4xl sm:text-5xl font-extrabold text-blue-600 tracking-tight";
+
+            const primaryBtnClass = isFinals
+                ? "w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[48px] bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 active:scale-[0.98] text-white font-semibold py-3 px-8 rounded-xl transition-all shadow-md shadow-indigo-500/20"
+                : "w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[48px] bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 active:scale-[0.98] text-white font-semibold py-3 px-8 rounded-xl transition-all shadow-md shadow-blue-500/20";
+
+            nextBtn.className = nextBtn.classList.contains('hidden') ? `hidden ${primaryBtnClass}` : primaryBtnClass;
+            nextLessonBtn.className = nextLessonBtn.classList.contains('hidden') ? `hidden ${primaryBtnClass}` : primaryBtnClass;
+        }
+
+        function showLandingPage() {
+            currentMode = null;
+            document.body.classList.remove('mode-finals');
+            mainHeader.classList.add('hidden');
+            loadingContainer.classList.add('hidden');
+            errorContainer.classList.add('hidden');
+            quizContainer.classList.add('hidden');
+            resultsContainer.classList.add('hidden');
+            landingContainer.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function selectMode(mode) {
+            if (!DATA_SOURCES[mode]) return;
+            currentMode = mode;
+            applyModeTheme(mode);
+            fetchQuizData();
+        }
+
+        async function fetchQuizData() {
+            if (!currentMode || !DATA_SOURCES[currentMode]) {
+                showLandingPage();
+                return;
+            }
+
+            const source = DATA_SOURCES[currentMode];
+            landingContainer.classList.add('hidden');
+            errorContainer.classList.add('hidden');
+            quizContainer.classList.add('hidden');
+            resultsContainer.classList.add('hidden');
+            mainHeader.classList.add('hidden');
+            loadingText.innerText = source.loadingLabel;
+            loadingContainer.classList.remove('hidden');
+
+            try {
+                const urlWithCacheBust = `${source.url}?t=${Date.now()}`;
+                const response = await fetch(urlWithCacheBust);
+
+                if (!response.ok) {
+                    throw new Error(`HTTP Error ${response.status}: Could not load ${source.label} quiz data.`);
+                }
+
+                quizData = await response.json();
+                loadingContainer.classList.add('hidden');
+                initApp();
+            } catch (error) {
+                console.error("Failed to load quiz JSON:", error);
+                loadingContainer.classList.add('hidden');
+                errorContainer.classList.remove('hidden');
+                errorMessageText.innerText = `Error: ${error.message}`;
+            }
+        }
+
+        function initApp() {
+            const subjects = Object.keys(quizData || {});
+            if (subjects.length === 0) {
+                errorContainer.classList.remove('hidden');
+                errorMessageText.innerText = "Error: The loaded quiz JSON contains no subjects.";
+                return;
+            }
+
+            mainHeader.classList.remove('hidden');
+
+            subjectSelector.innerHTML = '';
+            subjects.forEach(subject => {
+                const option = document.createElement('option');
+                option.value = subject;
+                option.innerText = subject;
+                subjectSelector.appendChild(option);
+            });
+
+            currentSubject = subjects[0];
+            const weeks = Object.keys(quizData[currentSubject] || {});
+            currentWeek = weeks[0] || null;
+            const lessons = currentWeek ? Object.keys(quizData[currentSubject][currentWeek] || {}) : [];
+            currentLesson = lessons[0] || null;
+
+            renderNav();
+            loadQuiz();
+        }
+
+        function selectSubject(subject) {
+            currentSubject = subject;
+            const weeks = Object.keys(quizData[currentSubject] || {});
+            currentWeek = weeks[0] || null;
+            const lessons = currentWeek ? Object.keys(quizData[currentSubject][currentWeek] || {}) : [];
+            currentLesson = lessons[0] || null;
+            renderNav();
+            loadQuiz();
+        }
+
+        function renderNav() {
+            weekNav.innerHTML = '';
+            let activeWeekBtn = null;
+            if (quizData[currentSubject]) {
+                Object.keys(quizData[currentSubject]).forEach(week => {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.innerText = week;
+                    const isActive = week === currentWeek;
+                    btn.className = `nav-btn snap-start whitespace-nowrap min-h-[34px] sm:min-h-[36px] px-3.5 sm:px-4 py-1.5 text-xs sm:text-sm font-semibold rounded-full border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:border-slate-300 ${isActive ? 'active' : ''}`;
+                    btn.onclick = () => selectWeek(week);
+                    weekNav.appendChild(btn);
+                    if (isActive) activeWeekBtn = btn;
+                });
+            }
+
+            lessonNav.innerHTML = '';
+            let activeLessonBtn = null;
+            if (quizData[currentSubject] && quizData[currentSubject][currentWeek]) {
+                Object.keys(quizData[currentSubject][currentWeek]).forEach(lesson => {
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.innerText = lesson;
+                    const isActive = lesson === currentLesson;
+                    btn.className = `lesson-btn snap-start whitespace-nowrap min-h-[36px] px-1 py-2 text-xs sm:text-sm font-medium text-slate-500 hover:text-slate-800 ${isActive ? 'active' : ''}`;
+                    btn.onclick = () => selectLesson(lesson);
+                    lessonNav.appendChild(btn);
+                    if (isActive) activeLessonBtn = btn;
+                });
+            }
+
+            // Smoothly keep the selected Week/Lesson tab visible on mobile horizontal bars
+            requestAnimationFrame(() => {
+                if (activeWeekBtn) activeWeekBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                if (activeLessonBtn) activeLessonBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+            });
+        }
+
+        function selectWeek(week) {
+            currentWeek = week;
+            const lessons = Object.keys(quizData[currentSubject][week] || {});
+            currentLesson = lessons[0] || null;
+            renderNav();
+            loadQuiz();
+        }
+
+        function selectLesson(lesson) {
+            currentLesson = lesson;
+            renderNav();
+            loadQuiz();
+        }
+
+        function loadQuiz() {
+            if (!currentSubject || !currentWeek || !currentLesson) {
+                errorContainer.classList.remove('hidden');
+                errorMessageText.innerText = "Error: No quiz questions found for the selected section.";
+                quizContainer.classList.add('hidden');
+                return;
+            }
+
+            currentQuestions = quizData[currentSubject][currentWeek][currentLesson] || [];
+            if (currentQuestions.length === 0) {
+                errorContainer.classList.remove('hidden');
+                errorMessageText.innerText = `No questions available yet for ${currentWeek} - ${currentLesson}.`;
+                quizContainer.classList.add('hidden');
+                return;
+            }
+
+            currentQIndex = 0;
+            score = 0;
+
+            quizTitleBadge.innerText = `${currentWeek} · ${currentLesson}`;
+            document.getElementById('total-q-num').innerText = currentQuestions.length;
+
+            errorContainer.classList.add('hidden');
+            resultsContainer.classList.add('hidden');
+            quizContainer.classList.remove('hidden');
+
+            renderQuestion();
+        }
+
+        function renderQuestion() {
+            hasAnswered = false;
+            const q = currentQuestions[currentQIndex];
+
+            document.getElementById('current-q-num').innerText = currentQIndex + 1;
+
+            const progressPercent = (currentQIndex / currentQuestions.length) * 100;
+            progressBar.style.width = `${progressPercent}%`;
+
+            document.getElementById('question-en').innerText = q.qE || '';
+            document.getElementById('question-ko').innerText = q.qK || '';
+
+            optionsContainer.innerHTML = '';
+            (q.o || []).forEach((optText, index) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = "option-btn w-full min-h-[52px] text-left p-3 sm:p-4 rounded-xl sm:rounded-2xl border-2 border-slate-200/90 text-slate-700 bg-white flex items-start gap-2.5 sm:gap-3 active:scale-[0.99]";
+
+                let formattedText = `<span class="font-bold text-slate-900 text-sm sm:text-base leading-snug break-words">${escapeHtml(optText)}</span>`;
+
+                const match = optText.match(/^(.*?)\s*\((.*)\)$/);
+                if (match) {
+                    const p1 = match[1];
+                    const p2 = match[2];
+                    if (/[가-힣]/.test(p1) && !/[가-힣]/.test(p2)) {
+                        formattedText = `<span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug break-words">${escapeHtml(p2)}</span><span class="block text-xs sm:text-sm font-normal text-slate-500 mt-0.5 sm:mt-1 break-words">${escapeHtml(p1)}</span>`;
+                    } else {
+                        formattedText = `<span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug break-words">${escapeHtml(p1)}</span><span class="block text-xs sm:text-sm font-normal text-slate-500 mt-0.5 sm:mt-1 break-words">${escapeHtml(p2)}</span>`;
+                    }
+                }
+
+                const letter = String.fromCharCode(65 + index);
+                btn.innerHTML = `<span class="flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-lg sm:rounded-xl bg-slate-100 text-slate-600 font-bold flex items-center justify-center border border-slate-200/80 text-xs sm:text-sm mt-0.5">${letter}</span><div class="flex-grow min-w-0 mt-0.5">${formattedText}</div>`;
+                btn.onclick = () => handleAnswer(index);
+                optionsContainer.appendChild(btn);
+            });
+
+            feedbackContainer.classList.add('hidden');
+            nextBtn.classList.add('hidden');
+
+            if (currentQIndex > 0) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        function handleAnswer(selectedIndex) {
+            if (hasAnswered) return;
+            hasAnswered = true;
+
+            const q = currentQuestions[currentQIndex];
+            const isCorrect = selectedIndex === q.a;
+
+            if (isCorrect) score++;
+
+            // Advance progress bar cleanly upon answering
+            const answeredProgress = ((currentQIndex + 1) / currentQuestions.length) * 100;
+            progressBar.style.width = `${answeredProgress}%`;
+
+            const buttons = optionsContainer.querySelectorAll('button');
+            buttons.forEach((btn, idx) => {
+                btn.disabled = true;
+                const badge = btn.querySelector('span:first-child');
+                if (idx === q.a) {
+                    btn.classList.add('correct-reveal');
+                    if (badge) {
+                        badge.className = "flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-lg sm:rounded-xl bg-emerald-500 text-white font-bold flex items-center justify-center text-xs sm:text-sm mt-0.5";
+                    }
+                } else if (idx === selectedIndex && !isCorrect) {
+                    btn.classList.add('selected-wrong');
+                    if (badge) {
+                        badge.className = "flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-lg sm:rounded-xl bg-red-500 text-white font-bold flex items-center justify-center text-xs sm:text-sm mt-0.5";
+                    }
+                } else {
+                    btn.classList.add('opacity-50');
+                }
+            });
+
+            document.getElementById('feedback-icon').innerHTML = isCorrect ? iconCorrect : iconWrong;
+            const feedbackTitle = document.getElementById('feedback-title');
+            feedbackTitle.innerText = isCorrect ? 'Correct!' : 'Incorrect';
+            feedbackTitle.className = isCorrect
+                ? 'font-bold mb-1.5 text-sm sm:text-base text-emerald-700'
+                : 'font-bold mb-1.5 text-sm sm:text-base text-red-700';
+
+            feedbackContainer.className = isCorrect
+                ? 'fade-in rounded-2xl p-3.5 sm:p-5 mb-5 sm:mb-8 bg-emerald-50/80 border border-emerald-200/80'
+                : 'fade-in rounded-2xl p-3.5 sm:p-5 mb-5 sm:mb-8 bg-red-50/80 border border-red-200/80';
+
+            document.getElementById('feedback-en').innerText = q.eE || '';
+            document.getElementById('feedback-ko').innerText = q.eK || '';
+
+            const mtContainer = document.getElementById('feedback-mt');
+            const mtText = document.getElementById('feedback-mt-text');
+            if (q.mT) {
+                mtText.innerText = q.mT.replace(/^(🛠️\s*)?Maia's Memory Tool:\s*/i, '');
+                mtContainer.classList.remove('hidden');
+            } else {
+                mtContainer.classList.add('hidden');
+            }
+
+            feedbackContainer.classList.remove('hidden');
+
+            nextBtn.innerText = (currentQIndex === currentQuestions.length - 1) ? 'View Results' : 'Next Question';
+            nextBtn.classList.remove('hidden');
+        }
+
+        function showResults() {
+            quizContainer.classList.add('hidden');
+            resultsContainer.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            document.getElementById('result-title').innerText = `${currentWeek} · ${currentLesson}`;
+            document.getElementById('final-score').innerText = score;
+            document.getElementById('final-total').innerText = currentQuestions.length;
+
+            const pct = Math.round((score / currentQuestions.length) * 100);
+            let remark = "Keep practicing!";
+            if (pct === 100) remark = "Perfect Score!";
+            else if (pct >= 75) remark = "Great Job!";
+            else if (pct >= 50) remark = "Good Progress!";
+            resultPercent.innerText = `${pct}% · ${remark}`;
+
+            const weekKeys = Object.keys(quizData[currentSubject] || {});
+            const lessonKeys = Object.keys((quizData[currentSubject] && quizData[currentSubject][currentWeek]) || {});
+            const subjectKeys = Object.keys(quizData || {});
+
+            const nextLessonIndex = lessonKeys.indexOf(currentLesson) + 1;
+            const nextWeekIndex = weekKeys.indexOf(currentWeek) + 1;
+            const nextSubjectIndex = subjectKeys.indexOf(currentSubject) + 1;
+
+            if (nextLessonIndex < lessonKeys.length) {
+                nextLessonBtn.innerText = "Next Lesson";
+                nextLessonBtn.onclick = () => selectLesson(lessonKeys[nextLessonIndex]);
+                nextLessonBtn.classList.remove('hidden');
+            } else if (nextWeekIndex < weekKeys.length) {
+                nextLessonBtn.innerText = "Next Week";
+                nextLessonBtn.onclick = () => selectWeek(weekKeys[nextWeekIndex]);
+                nextLessonBtn.classList.remove('hidden');
+            } else if (nextSubjectIndex < subjectKeys.length) {
+                nextLessonBtn.innerText = "Next Subject";
+                nextLessonBtn.onclick = () => {
+                    subjectSelector.value = subjectKeys[nextSubjectIndex];
+                    selectSubject(subjectKeys[nextSubjectIndex]);
+                };
+                nextLessonBtn.classList.remove('hidden');
+            } else {
+                nextLessonBtn.classList.add('hidden');
+            }
+        }
+
+        // Attach static event listeners once
+        subjectSelector.addEventListener('change', (e) => {
+            selectSubject(e.target.value);
+        });
+
+        backToModesBtn.addEventListener('click', showLandingPage);
+        restartBtn.addEventListener('click', loadQuiz);
+
+        nextBtn.addEventListener('click', () => {
+            if (currentQIndex < currentQuestions.length - 1) {
+                currentQIndex++;
+                renderQuestion();
+            } else {
+                showResults();
+            }
+        });
+
+        // Start cleanly on the Landing Page
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', showLandingPage);
+        } else {
+            showLandingPage();
+        }
+    </script>
+</body>
+</html>

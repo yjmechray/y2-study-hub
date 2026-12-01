@@ -1,0 +1,755 @@
+<!-- Created by YJU_Mech_RAY for the Greater Glory and Honor to GOD!!! -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){
+  const LOCAL_MAP = {"urls": {"https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Midterms.json": "Precision_Measurement/Precision_Measurement_Midterms.json", "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/main/Precision_Measurement_Midterms.json": "Precision_Measurement/Precision_Measurement_Midterms.json", "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Finals.json": "Precision_Measurement/Precision_Measurement_Finals.json", "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/main/Precision_Measurement_Finals.json": "Precision_Measurement/Precision_Measurement_Finals.json"}, "files": {"precision_measurement_midterms.json": "Precision_Measurement/Precision_Measurement_Midterms.json", "precision_measurement_finals.json": "Precision_Measurement/Precision_Measurement_Finals.json"}};
+  const origFetch = window.fetch.bind(window);
+  window.fetch = function(input, init) {
+    try {
+      const raw = typeof input === 'string' ? input : (input && input.url ? input.url : String(input));
+      const clean = raw.split('?')[0].split('#')[0];
+      if (window.parent && window.parent !== window && typeof window.parent.__OFFLINE_HUB_RESOLVE_FETCH__ === 'function') {
+        const synced = window.parent.__OFFLINE_HUB_RESOLVE_FETCH__(clean);
+        if (synced !== null) {
+          return Promise.resolve(new Response(synced, { status: 200, statusText: 'OK', headers: { 'Content-Type': 'application/json; charset=utf-8' } }));
+        }
+      }
+      let key = LOCAL_MAP.urls[clean] || LOCAL_MAP.files[clean.split('/').pop().toLowerCase()];
+      if (key) return origFetch('../data/' + key);
+    } catch (e) {}
+    return origFetch(input, init);
+  };
+})();</script>
+<script src="../vendor/tailwind-3.4.17.js"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precision Measurement Midterms &amp; Finals Review</title>
+    
+    <style>
+        /* Google Fonts removed for instant offline loading */
+
+        /* SCOPED CSS: All custom rules stay strictly inside #pmq-widget to protect GoDaddy pages */
+        #pmq-widget {
+            font-family: 'Inter', 'Noto Sans KR', sans-serif;
+            color: #0f172a;
+            background: linear-gradient(180deg, #f8fafc 0%, #f1f5fb 55%, #eef2f9 100%);
+            -webkit-tap-highlight-color: transparent;
+            overflow-x: hidden;
+        }
+
+        /* Active navigation states matching the indigo-blue accent system */
+        #pmq-widget .nav-btn {
+            transition: all 0.18s ease;
+        }
+        #pmq-widget .nav-btn.active {
+            background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 4px 10px -2px rgba(79, 70, 229, 0.35);
+        }
+
+        #pmq-widget .lesson-btn {
+            position: relative;
+            transition: color 0.18s ease, background-color 0.18s ease;
+        }
+        #pmq-widget .lesson-btn.active {
+            color: #4f46e5;
+            font-weight: 700;
+        }
+        #pmq-widget .lesson-btn.active::after {
+            content: '';
+            position: absolute;
+            left: 0.25rem;
+            right: 0.25rem;
+            bottom: 0;
+            height: 2.5px;
+            border-radius: 9999px;
+            background: linear-gradient(90deg, #4f46e5, #3b82f6);
+        }
+        #pmq-widget .lesson-btn.maia-tab {
+            color: #6d28d9;
+            font-weight: 600;
+        }
+        #pmq-widget .lesson-btn.maia-tab.active {
+            color: #5b21b6;
+            font-weight: 700;
+        }
+        #pmq-widget .lesson-btn.maia-tab.active::after {
+            background: linear-gradient(90deg, #7c3aed, #ec4899);
+        }
+
+        #pmq-widget .mode-pill {
+            transition: all 0.18s ease;
+        }
+        #pmq-widget .mode-pill.active {
+            background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%);
+            color: #ffffff;
+            box-shadow: 0 2px 6px rgba(79, 70, 229, 0.28);
+        }
+
+        /* Option card interactions and feedback states */
+        #pmq-widget .option-btn {
+            transition: transform 0.14s ease, border-color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+        }
+        #pmq-widget .option-btn:not(:disabled):hover {
+            border-color: #a5b4fc;
+            background-color: #f5f7ff;
+            box-shadow: 0 4px 12px -4px rgba(79, 70, 229, 0.16);
+        }
+        #pmq-widget .option-btn.correct-reveal {
+            border-color: #22c55e;
+            background-color: #f0fdf4;
+            box-shadow: 0 0 0 1px #22c55e, 0 4px 12px -4px rgba(34, 197, 94, 0.18);
+        }
+        #pmq-widget .option-btn.selected-wrong {
+            border-color: #ef4444;
+            background-color: #fef2f2;
+            box-shadow: 0 0 0 1px #ef4444, 0 4px 12px -4px rgba(239, 68, 68, 0.16);
+        }
+
+        /* Floating bottom pills matching reference style */
+        #pmq-widget .pmq-pill-shadow {
+            box-shadow: 0 2px 10px -2px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+        }
+        #pmq-widget .pmq-pill-shadow:hover {
+            box-shadow: 0 8px 20px -6px rgba(79, 70, 229, 0.2), 0 2px 6px rgba(15, 23, 42, 0.06);
+        }
+
+        /* Animations & utility scrollbars */
+        #pmq-widget .fade-in {
+            animation: pmqFadeIn 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        #pmq-widget .hide-sb::-webkit-scrollbar { display: none; }
+        #pmq-widget .hide-sb { -ms-overflow-style: none; scrollbar-width: none; }
+
+        #pmq-widget .loader {
+            border: 3px solid #e0e7ff;
+            border-top-color: #4f46e5;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: pmqSpin 0.8s linear infinite;
+        }
+
+        @keyframes pmqFadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pmqSpin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen flex flex-col">
+    <!-- MASTER SCOPED WRAPPER FOR GODADDY HTML BLOCK -->
+    <div id="pmq-widget" class="w-full min-h-screen flex-grow flex flex-col">
+
+        <!-- STICKY GLASS NAVIGATION HEADER (Shown after entering Midterms or Finals) -->
+        <header id="pmq-header" class="hidden bg-white/85 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-20 shadow-[0_2px_12px_-4px_rgba(15,23,42,0.06)]">
+            <div class="max-w-3xl mx-auto px-3.5 sm:px-6 pt-3 pb-1">
+                <!-- Row 1: Brand Title + Mode Switcher -->
+                <div class="flex flex-wrap items-center justify-between gap-2.5 mb-2.5">
+                    <button id="pmq-home-btn" type="button" class="flex items-center gap-2.5 text-left group py-1 rounded-xl focus:outline-none">
+                        <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-500 text-white flex items-center justify-center shadow-sm shrink-0 group-hover:scale-105 transition-transform">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                            </svg>
+                        </span>
+                        <div>
+                            <span class="block text-sm sm:text-base font-bold text-slate-900 group-hover:text-indigo-600 transition-colors leading-tight">Precision Measurement</span>
+                            <span class="block text-[11px] font-medium text-slate-400 leading-tight">정밀측정 퀴즈</span>
+                        </div>
+                    </button>
+
+                    <!-- Controls: Mode Toggle + Shuffle & Sync -->
+                    <div class="flex items-center gap-1.5 ml-auto">
+                        <div class="inline-flex bg-slate-100/90 p-1 rounded-xl border border-slate-200/80 text-xs font-semibold" role="group" aria-label="Exam Period">
+                            <button type="button" data-mode="midterms" class="mode-pill px-2.5 sm:px-3 py-1.5 rounded-lg text-slate-600">Midterms</button>
+                            <button type="button" data-mode="finals" class="mode-pill px-2.5 sm:px-3 py-1.5 rounded-lg text-slate-600">Finals</button>
+                        </div>
+
+                        <button id="pmq-shuffle-btn" type="button" title="Toggle question shuffle" class="inline-flex items-center gap-1 px-2.5 py-2 text-xs font-semibold rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 active:scale-95 transition-all">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>
+                            </svg>
+                            <span class="hidden sm:inline">Shuffle</span>
+                        </button>
+
+                        <button id="pmq-sync-btn" type="button" title="Refresh latest GitHub JSON" class="inline-flex items-center gap-1 px-2.5 py-2 text-xs font-semibold rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 active:scale-95 transition-all">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                            </svg>
+                            <span class="hidden sm:inline">Sync</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Row 2: Horizontal Scrollable Week Pills -->
+                <div id="pmq-week-nav" class="flex overflow-x-auto hide-sb gap-2 py-1.5 -mx-3.5 px-3.5 sm:mx-0 sm:px-0"></div>
+
+                <!-- Row 3: Horizontal Scrollable Lesson Tabs -->
+                <div id="pmq-lesson-nav" class="flex overflow-x-auto hide-sb gap-3 sm:gap-5 border-t border-slate-100 mt-1 pt-0.5 -mx-3.5 px-3.5 sm:mx-0 sm:px-0"></div>
+            </div>
+        </header>
+
+        <!-- MAIN WORKSPACE -->
+        <main class="flex-grow max-w-3xl mx-auto w-full px-3.5 sm:px-6 py-5 sm:py-8 flex flex-col justify-center">
+
+            <!-- 1. MODE SELECTOR LANDING VIEW -->
+            <section id="pmq-landing" class="fade-in bg-white/95 rounded-3xl shadow-[0_10px_30px_-10px_rgba(15,23,42,0.08)] border border-slate-200/80 p-6 sm:p-10 text-center w-full">
+                <div class="w-16 h-16 bg-gradient-to-br from-indigo-500 to-blue-600 text-white rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-[0_8px_20px_-6px_rgba(79,70,229,0.5)]">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+                    </svg>
+                </div>
+
+                <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 border border-indigo-100 px-3 py-1 rounded-full mb-3">
+                    Interactive Bilingual Quiz
+                </span>
+                <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-2">Precision Measurement Reviewer</h1>
+                <p class="text-sm text-slate-500 mb-7 max-w-md mx-auto leading-relaxed">정밀측정 시험 대비 퀴즈 &bull; Choose an exam period below to start practicing</p>
+
+                <!-- Exam Mode Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
+                    <button type="button" data-start="midterms" class="group relative p-5 sm:p-6 rounded-2xl border-2 border-slate-200/90 bg-slate-50/40 hover:bg-white hover:border-blue-500 hover:shadow-[0_10px_25px_-10px_rgba(59,130,246,0.3)] transition-all duration-200 active:scale-[0.98]">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-blue-700 bg-blue-100/80 px-2.5 py-1 rounded-full">Weeks 1–7</span>
+                            <span class="w-8 h-8 rounded-full bg-white border border-slate-200 text-slate-400 group-hover:bg-blue-600 group-hover:border-blue-600 group-hover:text-white flex items-center justify-center transition-colors">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 5l7 7-7 7"/></svg>
+                            </span>
+                        </div>
+                        <h2 class="text-lg font-bold text-slate-900 group-hover:text-blue-700 transition-colors">Midterms Review</h2>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">중간고사 복습 &bull; Core metrology &amp; measurement foundations</p>
+                    </button>
+
+                    <button type="button" data-start="finals" class="group relative p-5 sm:p-6 rounded-2xl border-2 border-indigo-200 bg-indigo-50/40 hover:bg-white hover:border-indigo-600 hover:shadow-[0_10px_25px_-10px_rgba(79,70,229,0.32)] transition-all duration-200 active:scale-[0.98]">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-indigo-700 bg-indigo-100 px-2.5 py-1 rounded-full">Weeks 9–14</span>
+                            <span class="w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 5l7 7-7 7"/></svg>
+                            </span>
+                        </div>
+                        <h2 class="text-lg font-bold text-slate-900 group-hover:text-indigo-700 transition-colors">Finals Review</h2>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">기말고사 집중 대비 &bull; Instruments, angle metrology &amp; CMM</p>
+                    </button>
+                </div>
+            </section>
+
+            <!-- 2. LOADING STATE -->
+            <div id="pmq-loading" class="hidden flex flex-col items-center justify-center py-20">
+                <div class="loader mb-3.5"></div>
+                <p id="pmq-loading-text" class="text-slate-500 text-sm font-medium text-center">Fetching latest quiz data...</p>
+            </div>
+
+            <!-- 3. ERROR STATE -->
+            <div id="pmq-error" class="hidden fade-in bg-white border border-red-200/90 rounded-3xl shadow-sm p-6 sm:p-8 text-center max-w-lg mx-auto w-full">
+                <div class="w-14 h-14 bg-red-50 text-red-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <h2 class="text-lg font-bold text-slate-900 mb-1.5">Failed to load quiz data</h2>
+                <p id="pmq-err-msg" class="text-slate-500 mb-6 text-xs font-mono bg-slate-50 border border-slate-200/80 rounded-xl p-3 break-words">Please check your internet connection or verify the GitHub JSON URL.</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-2.5">
+                    <button id="pmq-err-home-btn" type="button" class="w-full sm:w-auto bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold py-2.5 px-5 rounded-xl text-sm active:scale-[0.98] transition-all">Back to Menu</button>
+                    <button id="pmq-retry-btn" type="button" class="w-full sm:w-auto bg-red-600 hover:bg-red-700 text-white font-semibold py-2.5 px-6 rounded-xl text-sm shadow-sm active:scale-[0.98] transition-all">Retry</button>
+                </div>
+            </div>
+
+            <!-- 4. ACTIVE QUIZ CARD -->
+            <section id="pmq-quiz" class="hidden fade-in bg-white rounded-3xl shadow-[0_10px_30px_-10px_rgba(15,23,42,0.08)] border border-slate-200/80 p-4 sm:p-8 w-full">
+                <!-- Quiz Metadata Bar -->
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                    <span id="pmq-quiz-title" class="font-semibold text-indigo-700 bg-indigo-50 border border-indigo-100/80 px-3 py-1 rounded-full text-xs sm:text-sm truncate max-w-full"></span>
+                    <div class="flex items-center gap-2 ml-auto">
+                        <span id="pmq-live-score" class="text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-2.5 py-1 rounded-full">Score: 0</span>
+                        <span class="text-xs sm:text-sm font-semibold text-slate-500 tabular-nums"><span id="pmq-cur-q" class="text-slate-900">1</span> / <span id="pmq-tot-q">1</span></span>
+                    </div>
+                </div>
+
+                <!-- Smooth Gradient Progress Bar -->
+                <div class="w-full bg-slate-100 rounded-full h-2 mb-6 overflow-hidden">
+                    <div id="pmq-bar" class="bg-gradient-to-r from-indigo-600 to-blue-500 h-2 rounded-full transition-all duration-300 ease-out" style="width: 0%"></div>
+                </div>
+
+                <!-- Bilingual Question Stem -->
+                <div class="mb-6 sm:mb-7">
+                    <h2 id="pmq-q-en" class="text-lg sm:text-[22px] font-bold text-slate-900 mb-2.5 leading-snug sm:leading-relaxed tracking-tight"></h2>
+                    <h3 id="pmq-q-ko" class="text-sm sm:text-[15px] text-slate-500 font-normal leading-relaxed"></h3>
+                </div>
+
+                <!-- Answer Choices -->
+                <div id="pmq-opts" class="space-y-3 mb-6"></div>
+
+                <!-- Instant Bilingual Feedback -->
+                <div id="pmq-fb" class="hidden fade-in rounded-2xl p-4 sm:p-5 mb-6">
+                    <div class="flex items-start gap-3">
+                        <div id="pmq-fb-icon" class="mt-0.5 shrink-0"></div>
+                        <div class="min-w-0">
+                            <h4 id="pmq-fb-title" class="font-bold mb-1.5 text-sm sm:text-base"></h4>
+                            <p id="pmq-fb-en" class="text-sm sm:text-[15px] font-semibold text-slate-800 mb-1.5 leading-relaxed"></p>
+                            <p id="pmq-fb-ko" class="text-xs sm:text-sm font-normal text-slate-600 leading-relaxed"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Next Question Action -->
+                <div class="flex justify-end">
+                    <button id="pmq-next-btn" type="button" class="hidden w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 active:scale-[0.98] text-white font-semibold py-3.5 px-7 rounded-2xl transition-all shadow-[0_6px_16px_-4px_rgba(79,70,229,0.45)]">
+                        <span id="pmq-next-btn-label">Next Question</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </button>
+                </div>
+            </section>
+
+            <!-- 5. SECTION RESULTS VIEW -->
+            <section id="pmq-results" class="hidden fade-in bg-white rounded-3xl shadow-[0_10px_30px_-10px_rgba(15,23,42,0.08)] border border-slate-200/80 p-6 sm:p-9 text-center w-full">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 bg-emerald-50 border border-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-9 h-9 sm:w-10 sm:h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mb-1">Section Completed!</h2>
+                <p class="text-sm text-slate-500 mb-6">Finished <span id="pmq-res-title" class="font-semibold text-slate-800"></span></p>
+
+                <div class="bg-gradient-to-b from-slate-50 to-indigo-50/40 border border-slate-200/80 rounded-2xl p-5 sm:p-6 mb-7 inline-block min-w-[200px]">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">Your Score</p>
+                    <p class="text-4xl font-extrabold text-indigo-600 tabular-nums"><span id="pmq-score">0</span> <span class="text-slate-300 font-semibold">/</span> <span id="pmq-total">0</span></p>
+                    <p id="pmq-pct" class="inline-block text-xs font-bold text-indigo-700 bg-indigo-100/70 px-3 py-0.5 rounded-full mt-2"></p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row justify-center gap-3">
+                    <button id="pmq-missed-btn" type="button" class="hidden w-full sm:w-auto bg-amber-500 hover:bg-amber-600 text-white font-semibold py-3.5 px-6 rounded-2xl active:scale-[0.98] shadow-sm transition-all">Retry Missed</button>
+                    <button id="pmq-restart-btn" type="button" class="w-full sm:w-auto bg-white border-2 border-slate-200 hover:border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold py-3.5 px-6 rounded-2xl active:scale-[0.98] transition-all">Try Again</button>
+                    <button id="pmq-next-sec-btn" type="button" class="w-full sm:w-auto bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 text-white font-semibold py-3.5 px-6 rounded-2xl active:scale-[0.98] shadow-[0_6px_16px_-4px_rgba(79,70,229,0.45)] transition-all">Next Lesson</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- PERSISTENT BOTTOM EXPLAINERS CTA & BRAND FOOTER PILL (Matches Reference Image) -->
+        <footer class="w-full max-w-3xl mx-auto px-4 pt-2 pb-8 mt-auto flex flex-col items-center gap-2.5">
+            <!-- Audio and Video Explainers Button -->
+            <a
+                href="https://drive.google.com/drive/folders/1wxIhSzSKC8rMhuthkMNPd0trEHTMsU80?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="pmq-pill-shadow group inline-flex items-center justify-center gap-2 bg-white border border-slate-200/80 hover:border-indigo-200 rounded-full pl-1.5 pr-3.5 py-1.5 transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
+            >
+                <!-- Solid Indigo-Blue Circular Play Icon -->
+                <span class="w-6 h-6 rounded-full bg-[#5b6ef5] group-hover:bg-[#4f46e5] text-white flex items-center justify-center shrink-0 transition-colors shadow-sm">
+                    <svg class="w-3 h-3 ml-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8 5.14v14l11-7-11-7z"/>
+                    </svg>
+                </span>
+                <span class="text-xs sm:text-[13px] font-bold text-slate-800 group-hover:text-slate-950 tracking-tight">Audio and Video Explainers</span>
+                <!-- External Link Icon -->
+                <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-indigo-500 transition-colors shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                </svg>
+            </a>
+
+            <!-- Footer Pill Badge (Exact Copy & Style from Reference Image) -->
+            <div class="pmq-pill-shadow inline-flex items-center justify-center gap-2.5 bg-white border border-slate-200/80 rounded-full px-4 sm:px-5 py-2 max-w-full">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#8b95f6] shrink-0" aria-hidden="true"></span>
+                <span class="text-[11px] sm:text-xs font-semibold text-slate-600 text-center leading-snug">
+                    YJU AI Convergence Mechanical Engineering <span class="text-slate-400 mx-0.5">|</span> Powered By MAIA v3
+                </span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- PRIVATE IIFE SCOPE: Prevents global variable leakage in GoDaddy -->
+    <script>
+        (() => {
+            // ==========================================================
+            // GITHUB RAW DATA SOURCES (MIDTERMS & FINALS)
+            // ==========================================================
+            const MODES = {
+                midterms: {
+                    label: "Midterms",
+                    url: "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Midterms.json"
+                },
+                finals: {
+                    label: "Finals",
+                    url: "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Finals.json"
+                }
+            };
+
+            // Application state
+            let mode = null;
+            let data = {};
+            let weeks = [];
+            let curWeek = "";
+            let curLesson = "";
+            let pool = [];
+            let missed = [];
+            let qIdx = 0;
+            let score = 0;
+            let answered = false;
+            let shuffled = false;
+
+            // DOM helper & XSS-safe HTML escaping (protects tolerance symbols like < 3 μm)
+            const $ = (id) => document.getElementById(id);
+            const esc = (str) => String(str ?? "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+            // Numeric-aware sorting so "Week 9" stays ahead of "Week 10",
+            // and unnumbered bonus tabs like "Maia's Pick" always sort after numbered lessons
+            const numSort = (a, b) => {
+                const ma = a.match(/\d+/);
+                const mb = b.match(/\d+/);
+                const na = ma ? parseInt(ma[0], 10) : Number.MAX_SAFE_INTEGER;
+                const nb = mb ? parseInt(mb[0], 10) : Number.MAX_SAFE_INTEGER;
+                return na !== nb ? na - nb : a.localeCompare(b);
+            };
+
+            const iconOk = `<svg class="w-5 h-5 sm:w-6 sm:h-6 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`;
+            const iconNo = `<svg class="w-5 h-5 sm:w-6 sm:h-6 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`;
+
+            /**
+             * Switches visible main view section.
+             * @param {string} activeId - ID of the container to display.
+             */
+            function showView(activeId) {
+                const views = ["pmq-landing", "pmq-loading", "pmq-error", "pmq-quiz", "pmq-results"];
+                views.forEach((id) => $(id).classList.toggle("hidden", id !== activeId));
+            }
+
+            /**
+             * Splits bilingual option text into bold English primary + muted Korean secondary.
+             * Supports: "True (참)", "참 (True)", "True / 참", and space-separated "True 참".
+             * @param {string} rawText - Raw option string from JSON.
+             * @returns {string} Safe HTML markup.
+             */
+            function formatOption(rawText) {
+                const text = String(rawText ?? "").trim();
+                const hasHangul = (s) => /[가-힣]/.test(s);
+
+                // 1. Parenthetical format: "English (한국어)" or "한국어 (English)"
+                let match = text.match(/^(.*?)\s*\(([^()]+)\)\s*$/);
+                // 2. Explicit separator format: "English / 한국어" or "English | 한국어"
+                if (!match) match = text.match(/^(.*?)\s*(?:\/|\||\n)\s*(.+)$/);
+                // 3. Space-separated bilingual pair: "True 참" or "False 거짓"
+                if (!match) match = text.match(/^([^가-힣]+?)\s+([가-힣][^A-Za-z]*)$/);
+
+                if (match) {
+                    const p1 = match[1].trim();
+                    const p2 = match[2].trim();
+                    if (p1 && p2) {
+                        const k1 = hasHangul(p1);
+                        const k2 = hasHangul(p2);
+                        if (k1 && !k2) {
+                            return `<span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">${esc(p2)}</span><span class="block text-xs font-normal text-slate-500 mt-0.5">${esc(p1)}</span>`;
+                        }
+                        if (!k1 && k2) {
+                            return `<span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">${esc(p1)}</span><span class="block text-xs font-normal text-slate-500 mt-0.5">${esc(p2)}</span>`;
+                        }
+                    }
+                }
+                return `<span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">${esc(text)}</span>`;
+            }
+
+            /** Updates active styling on header Midterms / Finals toggle pills. */
+            function syncModePills() {
+                document.querySelectorAll("#pmq-widget .mode-pill").forEach((btn) => {
+                    btn.classList.toggle("active", btn.dataset.mode === mode);
+                });
+            }
+
+            /**
+             * Fetches the selected exam period JSON from GitHub with cache-busting.
+             * @param {string} targetMode - "midterms" or "finals".
+             */
+            async function startMode(targetMode) {
+                if (!MODES[targetMode]) return;
+                mode = targetMode;
+                syncModePills();
+                $("pmq-header").classList.remove("hidden");
+                $("pmq-loading-text").textContent = `Fetching ${MODES[mode].label} quiz data from GitHub...`;
+                showView("pmq-loading");
+
+                try {
+                    const url = `${MODES[mode].url}?t=${Date.now()}`;
+                    const response = await fetch(url);
+                    if (!response.ok) {
+                        throw new Error(`HTTP ${response.status} — Could not fetch ${MODES[mode].label} JSON.`);
+                    }
+
+                    const raw = await response.json();
+                    const parsed = raw["Precision Measurement"] || raw;
+                    if (!parsed || typeof parsed !== "object") {
+                        throw new Error("Invalid JSON structure.");
+                    }
+
+                    data = parsed;
+                    weeks = Object.keys(data).sort(numSort);
+                    if (!weeks.length) {
+                        throw new Error(`No weeks found in ${MODES[mode].label} dataset.`);
+                    }
+
+                    curWeek = weeks[0];
+                    const lessons = Object.keys(data[curWeek] || {}).sort(numSort);
+                    if (!lessons.length) {
+                        throw new Error(`No lessons found under ${curWeek}.`);
+                    }
+                    curLesson = lessons[0];
+
+                    renderNav();
+                    loadQuiz();
+                } catch (err) {
+                    console.error("PMQ Fetch Error:", err);
+                    $("pmq-err-msg").textContent = `Error: ${err.message}`;
+                    showView("pmq-error");
+                }
+            }
+
+            /** Renders week pills and lesson tabs in numeric order. */
+            function renderNav() {
+                const weekNav = $("pmq-week-nav");
+                const lessonNav = $("pmq-lesson-nav");
+                weekNav.innerHTML = "";
+                lessonNav.innerHTML = "";
+
+                weeks.forEach((week) => {
+                    const btn = document.createElement("button");
+                    btn.type = "button";
+                    btn.textContent = week;
+                    btn.className = `nav-btn whitespace-nowrap px-3.5 py-1.5 text-xs sm:text-sm font-semibold rounded-full border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 active:scale-95 ${week === curWeek ? "active" : ""}`;
+                    btn.onclick = () => {
+                        curWeek = week;
+                        const lessons = Object.keys(data[week] || {}).sort(numSort);
+                        curLesson = lessons[0] || "";
+                        renderNav();
+                        loadQuiz();
+                    };
+                    weekNav.appendChild(btn);
+                });
+
+                if (data[curWeek]) {
+                    Object.keys(data[curWeek]).sort(numSort).forEach((lesson) => {
+                        const isMaia = /maia/i.test(lesson);
+                        const btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.innerHTML = isMaia
+                            ? `<span class="inline-flex items-center gap-1"><span class="text-violet-500" aria-hidden="true">✦</span><span>${esc(lesson)}</span></span>`
+                            : esc(lesson);
+                        btn.className = `lesson-btn whitespace-nowrap px-2 py-2.5 text-xs sm:text-sm font-medium text-slate-500 hover:text-slate-800 ${isMaia ? "maia-tab" : ""} ${lesson === curLesson ? "active" : ""}`;
+                        btn.onclick = () => {
+                            curLesson = lesson;
+                            renderNav();
+                            loadQuiz();
+                        };
+                        lessonNav.appendChild(btn);
+                    });
+                }
+            }
+
+            /**
+             * Initializes a quiz run for the active lesson or a subset of missed questions.
+             * @param {Array<Object>} [customSet] - Optional array of missed questions to retry.
+             */
+            function loadQuiz(customSet) {
+                const source = customSet || (data[curWeek] && data[curWeek][curLesson]) || [];
+                pool = [...source];
+
+                if (!pool.length) {
+                    $("pmq-err-msg").textContent = `No questions found in ${curWeek} - ${curLesson}.`;
+                    showView("pmq-error");
+                    return;
+                }
+
+                // Fisher-Yates shuffle when Shuffle mode is enabled
+                if (shuffled) {
+                    for (let i = pool.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [pool[i], pool[j]] = [pool[j], pool[i]];
+                    }
+                }
+
+                qIdx = 0;
+                score = 0;
+                missed = [];
+                $("pmq-quiz-title").textContent = `${MODES[mode].label} • ${curWeek} - ${curLesson}${customSet ? " (Missed)" : ""}`;
+                $("pmq-tot-q").textContent = pool.length;
+                $("pmq-live-score").textContent = "Score: 0";
+                showView("pmq-quiz");
+                renderQuestion();
+            }
+
+            /** Renders the current question stem and touch-friendly option buttons. */
+            function renderQuestion() {
+                answered = false;
+                const q = pool[qIdx];
+
+                $("pmq-cur-q").textContent = qIdx + 1;
+                $("pmq-bar").style.width = `${(qIdx / pool.length) * 100}%`;
+                $("pmq-q-en").textContent = q.qE || "";
+                $("pmq-q-ko").textContent = q.qK || "";
+
+                const optsEl = $("pmq-opts");
+                optsEl.innerHTML = "";
+
+                (q.o || []).forEach((optText, idx) => {
+                    const btn = document.createElement("button");
+                    btn.type = "button";
+                    btn.className = "option-btn w-full text-left p-3.5 sm:p-4 rounded-2xl border-2 border-slate-200/90 bg-white flex items-center gap-3 active:scale-[0.99]";
+                    const letter = String.fromCharCode(65 + idx);
+                    btn.innerHTML = `<span class="shrink-0 w-8 h-8 rounded-xl bg-slate-100 text-slate-600 font-bold flex items-center justify-center border border-slate-200/80 text-xs sm:text-sm">${letter}</span><div class="flex-grow min-w-0">${formatOption(optText)}</div>`;
+                    btn.onclick = () => handleAnswer(idx);
+                    optsEl.appendChild(btn);
+                });
+
+                $("pmq-fb").classList.add("hidden");
+                $("pmq-next-btn").classList.add("hidden");
+            }
+
+            /**
+             * Evaluates user selection, reveals correct option, and displays bilingual explanation.
+             * @param {number} selectedIdx - Index of the chosen option.
+             */
+            function handleAnswer(selectedIdx) {
+                if (answered) return;
+                answered = true;
+
+                const q = pool[qIdx];
+                const isCorrect = selectedIdx === q.a;
+                if (isCorrect) {
+                    score++;
+                    $("pmq-live-score").textContent = `Score: ${score}`;
+                } else {
+                    missed.push(q);
+                }
+
+                // Advance progress bar immediately upon answering
+                $("pmq-bar").style.width = `${((qIdx + 1) / pool.length) * 100}%`;
+
+                const buttons = $("pmq-opts").querySelectorAll("button");
+                buttons.forEach((btn, idx) => {
+                    btn.disabled = true;
+                    const badge = btn.firstElementChild;
+                    if (idx === q.a) {
+                        btn.classList.add("correct-reveal");
+                        badge.className = "shrink-0 w-8 h-8 rounded-xl bg-emerald-500 text-white font-bold flex items-center justify-center text-xs sm:text-sm shadow-sm";
+                    } else if (idx === selectedIdx) {
+                        btn.classList.add("selected-wrong");
+                        badge.className = "shrink-0 w-8 h-8 rounded-xl bg-red-500 text-white font-bold flex items-center justify-center text-xs sm:text-sm shadow-sm";
+                    } else {
+                        btn.classList.add("opacity-50");
+                    }
+                });
+
+                const fb = $("pmq-fb");
+                fb.className = `fade-in rounded-2xl p-4 sm:p-5 mb-6 border ${isCorrect ? "bg-emerald-50/90 border-emerald-200" : "bg-red-50/90 border-red-200"}`;
+                $("pmq-fb-icon").innerHTML = isCorrect ? iconOk : iconNo;
+                $("pmq-fb-title").textContent = isCorrect ? "Correct!" : "Incorrect";
+                $("pmq-fb-title").className = `font-bold mb-1 text-sm sm:text-base ${isCorrect ? "text-emerald-700" : "text-red-700"}`;
+                $("pmq-fb-en").textContent = q.eE || "";
+                $("pmq-fb-ko").textContent = q.eK || "";
+
+                $("pmq-next-btn-label").textContent = qIdx === pool.length - 1 ? "View Results" : "Next Question";
+                $("pmq-next-btn").classList.remove("hidden");
+            }
+
+            /** Displays score summary, Retry Missed button, and sequential navigation. */
+            function showResults() {
+                showView("pmq-results");
+                const pct = Math.round((score / pool.length) * 100);
+                $("pmq-res-title").textContent = `${MODES[mode].label} • ${curWeek} - ${curLesson}`;
+                $("pmq-score").textContent = score;
+                $("pmq-total").textContent = pool.length;
+                $("pmq-pct").textContent = `${pct}% Accuracy`;
+
+                const missedBtn = $("pmq-missed-btn");
+                if (missed.length > 0) {
+                    missedBtn.textContent = `Retry Missed (${missed.length})`;
+                    missedBtn.classList.remove("hidden");
+                } else {
+                    missedBtn.classList.add("hidden");
+                }
+
+                const lessons = Object.keys(data[curWeek] || {}).sort(numSort);
+                const nextLessonIdx = lessons.indexOf(curLesson) + 1;
+                const nextWeekIdx = weeks.indexOf(curWeek) + 1;
+                const nextSecBtn = $("pmq-next-sec-btn");
+
+                if (nextLessonIdx < lessons.length) {
+                    const nextLessonName = lessons[nextLessonIdx];
+                    nextSecBtn.textContent = /maia/i.test(nextLessonName) ? `Try ${nextLessonName} ✦` : "Next Lesson";
+                    nextSecBtn.onclick = () => {
+                        curLesson = nextLessonName;
+                        renderNav();
+                        loadQuiz();
+                    };
+                    nextSecBtn.classList.remove("hidden");
+                } else if (nextWeekIdx < weeks.length) {
+                    nextSecBtn.textContent = "Next Week";
+                    nextSecBtn.onclick = () => {
+                        curWeek = weeks[nextWeekIdx];
+                        curLesson = Object.keys(data[curWeek] || {}).sort(numSort)[0] || "";
+                        renderNav();
+                        loadQuiz();
+                    };
+                    nextSecBtn.classList.remove("hidden");
+                } else {
+                    nextSecBtn.classList.add("hidden");
+                }
+            }
+
+            // ==========================================================
+            // EVENT BINDINGS
+            // ==========================================================
+            document.querySelectorAll("#pmq-widget [data-start]").forEach((btn) => {
+                btn.onclick = () => startMode(btn.dataset.start);
+            });
+
+            document.querySelectorAll("#pmq-widget .mode-pill").forEach((btn) => {
+                btn.onclick = () => {
+                    if (btn.dataset.mode !== mode) startMode(btn.dataset.mode);
+                };
+            });
+
+            $("pmq-home-btn").onclick = () => {
+                $("pmq-header").classList.add("hidden");
+                showView("pmq-landing");
+            };
+
+            $("pmq-err-home-btn").onclick = () => {
+                $("pmq-header").classList.add("hidden");
+                showView("pmq-landing");
+            };
+
+            $("pmq-sync-btn").onclick = () => mode && startMode(mode);
+            $("pmq-retry-btn").onclick = () => mode && startMode(mode);
+
+            $("pmq-shuffle-btn").onclick = () => {
+                shuffled = !shuffled;
+                const btn = $("pmq-shuffle-btn");
+                btn.className = `inline-flex items-center gap-1 px-2.5 py-2 text-xs font-semibold rounded-xl border active:scale-95 transition-all ${
+                    shuffled
+                        ? "bg-indigo-600 text-white border-indigo-600 shadow-sm"
+                        : "border-slate-200 bg-white text-slate-600 hover:bg-slate-50"
+                }`;
+                if (curWeek && curLesson && !($("pmq-quiz").classList.contains("hidden"))) {
+                    loadQuiz();
+                }
+            };
+
+            $("pmq-next-btn").onclick = () => {
+                if (qIdx < pool.length - 1) {
+                    qIdx++;
+                    renderQuestion();
+                } else {
+                    showResults();
+                }
+            };
+
+            $("pmq-restart-btn").onclick = () => loadQuiz();
+            $("pmq-missed-btn").onclick = () => loadQuiz(missed);
+        })();
+    </script>
+</body>
+</html>

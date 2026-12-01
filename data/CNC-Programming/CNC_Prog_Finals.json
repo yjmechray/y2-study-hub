@@ -1,0 +1,712 @@
+{
+"CNC Programming": {
+"Week 9": {
+"Lesson 1": [
+{
+"qE": "Which of the following is INCORRECT regarding up-milling compared to down-milling in milling operations?",
+"qK": "밀링에서 하향절삭과 비교한 상향절삭 작업에 대한 설명 중 틀린 것은?",
+"o": [
+"Surface roughness is good / smooth. (표면 거칠기가 좋다.)",
+"Acceptable even if machine rigidity is low. (강성이 낮아도 무방하다.)",
+"Forces act to lift the cutting tool upward. (절삭 공구를 위로 들어 올리는 힘이 작용한다.)",
+"No need to eliminate backlash. (백래시를 제거하지 않아도 된다.)"
+],
+"a": 0,
+"eE": "Up-milling causes teeth to slide before biting into the workpiece, and upward forces cause vibration and poor surface finish. High surface quality is achieved through down-milling.",
+"eK": "상향절삭은 절삭날이 마찰 후 파고들어가며 가공물을 들어올리는 힘이 작용하여 진동 및 표면 거칠기가 불량해집니다. 우수한 표면 거칠기는 하향절삭에서 얻어집니다.",
+"mT": "🛠️ Maia's Memory Tool: Down-milling gives Delightful finish; Up-milling gives Ugly finish!"
+},
+{
+"qE": "Which of the following is NOT a primary core function of CAD/CAM software?",
+"qK": "CAD/CAM소프트웨어의 주요 기능이 아닌 것은?",
+"o": [
+"Data conversion / translation (데이터의 변환)",
+"Data output function (자료출력 기능)",
+"Data input function (자료입력 기능)",
+"Network communication function (네트워크 기능)"
+],
+"a": 3,
+"eE": "Core CAD/CAM software handles geometric modeling, toolpath generation (CL Data), and post-processing. Network communications and file streaming are handled by external network utilities or DNC systems.",
+"eK": "CAD/CAM 소프트웨어의 핵심 기능은 형상 모델링, 공구경로 생성 및 포스트 프로세싱입니다. 네트워크 기능은 통신 유틸리티나 DNC 호스트 시스템의 영역입니다.",
+"mT": "🛠️ Maia's Memory Tool: CAD/CAM creates code; Networks send code!"
+},
+{
+"qE": "Which of the following manufacturing automation terms is INCORRECTLY defined?",
+"qK": "다음 용어에 대한 설명 중 틀린 것은?",
+"o": [
+"CNC: Computerized Numerical Control (CNC: 컴퓨터를 이용한 수치제어)",
+"DNC: Direct / Distributed Numerical Control (DNC: 분배 수치제어)",
+"AGV: Automated Guided Vehicle (AGV: 무인 운반차(반송차))",
+"CIM: Computer-Aided Process Planning (CIM: 컴퓨터를 이용한 공정계획)"
+],
+"a": 3,
+"eE": "CIM stands for Computer Integrated Manufacturing (컴퓨터 통합 생산). Computer-Aided Process Planning is termed CAPP (컴퓨터 원용 공정계획).",
+"eK": "CIM은 컴퓨터 통합 생산(Computer Integrated Manufacturing)을 의미합니다. 컴퓨터를 이용한 공정계획은 CAPP(Computer-Aided Process Planning)입니다.",
+"mT": "🛠️ Maia's Memory Tool: CIM = Manufacturing Integration; CAPP = Process Planning!"
+},
+{
+"qE": "When the ball screw pitch of a CNC machine tool is 12 mm and the servo motor rotation angle is 240°, what is the table displacement?",
+"qK": "커플링으로 연결된 CNC공작기계의 볼 스크루 피치가 12mm이고, 서보모터의 회전각도가 240°일 때 테이블의 이동량은 얼마인가?",
+"o": [
+"2 mm",
+"4 mm",
+"8 mm",
+"12 mm"
+],
+"a": 2,
+"eE": "One full 360° rotation moves the table by 1 pitch (12 mm). For 240°, table displacement L = 12 * (240 / 360) = 12 * (2/3) = 8 mm.",
+"eK": "360° 1회전당 이동 거리는 피치인 12mm입니다. 240° 회전은 2/3회전이므로 이동량 L = 12 * (240/360) = 8mm입니다.",
+"mT": "🛠️ Maia's Memory Tool: Displacement = Pitch * (Angle / 360°) = 12 * (2/3) = 8 mm!"
+}
+],
+"Lesson 2": [
+{
+"qE": "Which servo mechanism detection method detects position using the rotation angle of the servo motor shaft or ball screw, and is most widely used in general CNC machine tools?",
+"qK": "서보기구에서 위치의 검출을 서보모터 축이나 볼 나사의 회전 각도로 검출하는 방식으로 일반 CNC공작기계에서 가장 많이 사용하는 것은?",
+"o": [
+"Semi-open loop system (반개방회로 방식)",
+"Open loop system (개방회로 방식)",
+"Closed loop system (폐쇄회로 방식)",
+"Semi-closed loop system (반폐쇄회로 방식)"
+],
+"a": 3,
+"eE": "A semi-closed loop system mounts rotary encoders or resolvers on the motor shaft or ball screw end, offering high reliability, cost-effectiveness, and noise immunity.",
+"eK": "모터 축이나 볼 스크루 끝단에 인코더/리졸버를 장착하여 회전각을 검출하는 반폐쇄회로 방식은 비용 대비 높은 신뢰성과 정밀도로 가장 널리 사용됩니다.",
+"mT": "🛠️ Maia's Memory Tool: Motor Shaft = Semi-Closed; Machine Table Scale = Full Closed!"
+},
+{
+"qE": "In the following machining center program, what does address Q represent?\n[ G83 G91 G99 X_ Y_ Z_ R_ Q_ F_ K_ ; ]",
+"qK": "다음 머시닝센터 프로그램에서 Q_는 무엇을 의미하는가?\n[ G83 G91 G99 X_ Y_ Z_ R_ Q_ F_ K_ ; ]",
+"o": [
+"Number of repetitions (반복 횟수)",
+"Position of reference return point (복귀점의 위치)",
+"Cutting feed rate (이송 속도)",
+"Depth of cut per peck (매회 절입량)"
+],
+"a": 3,
+"eE": "In deep-hole peck drilling cycles (G73 and G83), parameter Q defines the incremental depth of cut for each peck plunge.",
+"eK": "심공 드릴링 사이클(G73, G83)에서 Q는 공구가 1회 절입할 때마다 가공하는 증분 절삭 깊이(매회 절입량)를 의미합니다.",
+"mT": "🛠️ Maia's Memory Tool: Q = Quantity of cut per peck!"
+},
+{
+"qE": "When classifying the chronological evolution of numerical control automation systems into 4 stages, which order is correct?",
+"qK": "수치제어 자동화 시스템의 발달 과정을 4단계로 분류할 때 올바른 것은?",
+"o": [
+"NC → CNC → DNC → FMS",
+"DMC → NC → CNC → FMS",
+"FMS → NC → CNC → DNC",
+"NC → DNC → CNC → FMS"
+],
+"a": 0,
+"eE": "The historical evolution progressed from hardwired Numerical Control (NC) to Computerized NC (CNC), to Direct/Distributed NC (DNC), and finally to fully automated Flexible Manufacturing Systems (FMS).",
+"eK": "수치제어 자동화는 하드와이어드 NC에서 마이크로컴퓨터 내장 CNC, 네트워크 군관리 DNC, 유연 생산 시스템 FMS로 발전했습니다.",
+"mT": "🛠️ Maia's Memory Tool: No computer (NC) -> Computer (CNC) -> Distributed (DNC) -> Flexible (FMS)!"
+},
+{
+"qE": "Which of the following is NOT a feedback device that represents machine motion as an electrical signal in CNC machine tools?",
+"qK": "CNC 공작기계에서 기계의 움직임을 전기적 신호로 표시하는 피드백 장치가 아닌 것은?",
+"o": [
+"Resolver (리졸버)",
+"Encoder (엔코더)",
+"Tachogenerator (타코 제네레이터)",
+"Servo Motor (서보 모터)"
+],
+"a": 3,
+"eE": "A servo motor is an actuator (the machine's muscle) converting electrical power into mechanical torque. Resolvers, encoders, and tachogenerators are sensory feedback devices.",
+"eK": "서보 모터는 전기에너지를 기계적 운동으로 변환하는 구동장치(액추에이터/근육)이며, 피드백 검출 센서가 아닙니다.",
+"mT": "🛠️ Maia's Memory Tool: Motors Drive (Muscle); Encoders/Resolvers Detect (Eye)!"
+}
+]
+},
+"Week 10": {
+"Lesson 1": [
+{
+"qE": "Which machine tool is suitable for mass-producing a specific product, has a limited application scope, and features a simple structure?",
+"qK": "특정한 제품을 대량 생산할 때 적합하지만, 사용범위가 한정되며 구조가 간단한 공작기계는?",
+"o": [
+"General-purpose machine tool (범용 공작기계)",
+"Special-purpose / Dedicated machine tool (전용 공작기계)",
+"Single-purpose machine tool (단능 공작기계)",
+"Universal machine tool (만능 공작기계)"
+],
+"a": 1,
+"eE": "A dedicated special-purpose machine tool (전용 공작기계) is engineered specifically for mass-producing a single part with high efficiency, simple structure, and minimal cost.",
+"eK": "전용 공작기계는 특정 제품의 대량 생산에 특화되어 구조가 간단하고 경제성이 높지만 유연성은 제한됩니다.",
+"mT": "🛠️ Maia's Memory Tool: Special-purpose = Single-product mass production!"
+},
+{
+"qE": "In a CAM system, what is the process of converting calculated tool paths (CL Data) into machine-specific NC data tailored to the machine controller?",
+"qK": "CAM 시스템을 이용하여 NC 데이터 생성시 계산된 공구 경로를 각 기계 콘트롤러에 맞게 NC 데이터를 만들어 주는 작업은?",
+"o": [
+"CNC",
+"DNC",
+"Post-processing (후처리)",
+"Part program (파트 프로그램)"
+],
+"a": 2,
+"eE": "Post-processing translates universal Cutter Location (CL) Data into machine-specific G-code tailored to a specific controller (e.g., Fanuc, Siemens, Heidenhain).",
+"eK": "포스트 프로세싱(후처리)은 범용 CL 데이터를 특정 공작기계 제어기에 맞는 NC G-코드로 변환하는 과정입니다.",
+"mT": "🛠️ Maia's Memory Tool: Post-Processing translates CL math into physical CNC dialect!"
+},
+{
+"qE": "In a machining center program, what is the meaning of I and J during circular arc machining?",
+"qK": "머시닝센터 프로그램에서 원호 가공시 I, J의 의미는?",
+"o": [
+"Vector from arc start point to arc end point (원호의 시작점에서 원호의 끝점까지의 벡터량)",
+"Vector from circle center to arc start point (원호의 중심에서 원호의 시작점까지의 벡터량)",
+"Vector from arc end point to arc start point (원호의 끝점에서 원호의 시작점까지의 벡터량)",
+"Vector from arc start point to circle center point (원호의 시작점에서 원호의 중심점까지의 벡터량)"
+],
+"a": 3,
+"eE": "By NC international standards, vectors I (X) and J (Y) represent the incremental distance directed from the arc start point to the circle center.",
+"eK": "I와 J는 원호 가공 시 원호의 시작점으로부터 원호의 중심점까지의 증분 벡터량을 의미합니다.",
+"mT": "🛠️ Maia's Memory Tool: Start at the Tool, Aim for the Center!"
+},
+{
+"qE": "What is the meaning of G49 in block N10 of the following machining center program?\n[ N10 G40 G49 G80 ; ]",
+"qK": "머시닝센터 프로그램에서 N10블록 G49의 의미는?\n[ N10 G40 G49 G80 ; ]",
+"o": [
+"Tool radius compensation (공구경 보정)",
+"Tool radius compensation cancel (공구경 보정 취소)",
+"Tool length compensation (공구길이 보정)",
+"Tool length compensation cancel (공구길이 보정 취소)"
+],
+"a": 3,
+"eE": "In standard safety blocks, G49 cancels tool length compensation (G43/G44), G40 cancels cutter radius compensation, and G80 cancels canned cycles.",
+"eK": "초기화 안전 블록에서 G49는 공구길이 보정 취소, G40은 공구경 보정 취소, G80은 고정사이클 취소입니다.",
+"mT": "🛠️ Maia's Memory Tool: G43 gives Length (+); G49 frees Length (Cancel)!"
+}
+],
+"Lesson 2": [
+{
+"qE": "When programming a clockwise arc from point P1(80,100) to P2(60,60) in incremental mode with arc radius R50 and center (30,100), which block is correct?",
+"qK": "다음 그림의 점 P1(80,100)에서 P2(60,60) 원호 경로(중심 30,100)를 가공하기 위하여 증분방식으로 프로그램을 할 때 옳은 것은?",
+"o": [
+"G90 G02 X-20.0 Y-40.0 I50.0 F100 ;",
+"G91 G02 X-20.0 Y-20.0 J-50.0 F100 ;",
+"G90 G02 X20.0 Y-40.0 I-50.0 F100 ;",
+"G91 G02 X-20.0 Y-40.0 I-50.0 F100 ;"
+],
+"a": 3,
+"eE": "Incremental mode = G91. Clockwise = G02. dX = 60 - 80 = -20. dY = 60 - 100 = -40. Center vector I = Center_X (30) - Start_X (80) = -50. Result: G91 G02 X-20.0 Y-40.0 I-50.0 F100 ;",
+"eK": "증분 모드 G91, 시계방향 G02. dX = 60-80 = -20, dY = 60-100 = -40. 중심 벡터 I = 30-80 = -50. 따라서 G91 G02 X-20.0 Y-40.0 I-50.0 F100 ; 입니다.",
+"mT": "🛠️ Maia's Memory Tool: G91 = End minus Start; I = Center minus Start!"
+},
+{
+"qE": "Which of the following is LEAST valid as an advantage of NC milling machines?",
+"qK": "NC밀링 머신의 활용에서 장점을 열거하였다. 타당성이 없는 것은?",
+"o": [
+"Less dependent on operator skill/physical condition, ensuring stable production volume. (작업자의 신체상 또는 기능상 의존도가 적으므로 생산량의 안정을 기할 수 있다.)",
+"Operation does not require master artisans, and one operator can run multiple machines. (기계의 운전에는 고도의 숙련자를 요하지 않으며 한사람이 몇 대를 조작할 수 있다.)",
+"Increases actual machine utilization rate and boosts operational efficiency. (실제 가동률을 상승시켜 능률을 향상시킨다.)",
+"Wide cutting range with fewer tools, but tool life is shortened and tooling costs increase. (적은 공구로 광범위한 절삭을 할 수 있고 공구 수명이 단축되어 공구비가 증가한다.)"
+],
+"a": 3,
+"eE": "CNC machining stabilizes cutting parameters, which prolongs tool life and reduces tooling costs. Stating that tool life is shortened and tool costs increase is false.",
+"eK": "CNC 가공은 절삭 조건을 최적화하여 공구 수명을 연장하고 공구비를 절감시킵니다. 수명이 단축되어 공구비가 상승한다는 설명은 틀렸습니다.",
+"mT": "🛠️ Maia's Memory Tool: CNC Extends tool life, never shortens it!"
+},
+{
+"qE": "Which machine tool operates by rotating the cutting tool while the workpiece is clamped stationary and fed into the cut?",
+"qK": "공구가 회전하고 공작물은 고정되어 절삭하는 공작기계는?",
+"o": [
+"Lathe (선반)",
+"Milling Machine (밀링머신)",
+"Broaching Machine (브로칭 머신)",
+"Shaper (형삭기)"
+],
+"a": 1,
+"eE": "In a milling machine, the multi-tooth cutting tool rotates in the spindle while the workpiece is fixed to the table. In a lathe, the workpiece rotates.",
+"eK": "밀링머신은 회전하는 공구로 고정된 공작물을 절삭합니다. 선반은 공작물이 회전합니다.",
+"mT": "🛠️ Maia's Memory Tool: Lathes spin the workpiece; Mills spin the tool!"
+},
+{
+"qE": "In CNC machining, which term refers to the spatial coordinates of the tool center offset along a sculptured surface?",
+"qK": "CNC 가공의 곡면상에서 옵셋된 공구의 위치를 의미하는 것은?",
+"o": [
+"CC Point (CC 포인트)",
+"CL Data (CL 데이터)",
+"CM Point (CM 포인트)",
+"Tool path verification (공구 경로 검증)"
+],
+"a": 1,
+"eE": "CL (Cutter Location) Data represents the trajectory of the tool center/tip offset from the surface. CC (Cutter Contact) point is the physical touch point.",
+"eK": "CL 데이터는 가공 곡면으로부터 공구 반경만큼 옵셋된 공구 중심점의 위치 궤적을 의미합니다.",
+"mT": "🛠️ Maia's Memory Tool: CC = Contact Point; CL = Location of tool center!"
+}
+]
+},
+"Week 11": {
+"Lesson 1": [
+{
+"qE": "Which of the following statements regarding the IGES neutral file standard is INCORRECT?",
+"qK": "IGES(Initial Graphics Exchanges Specification)에 관한 설명으로 틀린 것은?",
+"o": [
+"Product data encompassing full lifecycle including design, manufacturing, QA, testing, and maintenance. (설계, 제조, 품질보증, 시험, 유지 보수를 포함하는 제품의 전체 주기와 관련된 제품 데이터이다.)",
+"Developed to transfer AutoCAD drawings to other CAD systems. (AutoCAD 도면을 다른 CAD 시스템에 전달하기 위해 개발되었다.)",
+"An IGES file generally consists of six sections. (IGES 파일은 일반적으로 여섯 개의 섹션으로 구성되어 있다.)",
+"Developed for product data exchange including process planning, NC programming, tool design, and robotics. (제품데이터의 교환으로 개발되었으며 공정계획, NC 프로그래밍, 공구설계, 로봇공학 등이 포함되어 있다.)"
+],
+"a": 2,
+"eE": "A standard ASCII IGES file consists of 5 sections: Start, Global, Directory Entry, Parameter Data, and Terminate. It does not generally consist of six sections.",
+"eK": "표준 IGES 파일은 Start, Global, Directory Entry, Parameter Data, Terminate의 5개 섹션으로 구성됩니다. 6개 섹션이라는 설명은 틀렸습니다.",
+"mT": "🛠️ Maia's Memory Tool: IGES has 5 sections (Start, Global, Directory, Parameter, Terminate) — NEVER 6!"
+},
+{
+"qE": "In a machining center program, which address is INCORRECTLY paired with its function?",
+"qK": "머시닝센터 프로그램에서 각 주소 (address)와 그 기능이 틀린 것은?",
+"o": [
+"G: Auxiliary function (G : 보조기능)",
+"L: Repetition count (L : 반복횟수)",
+"X, Y, Z: Coordinate words (X, Y, Z : 좌표어)",
+"N: Sequence number (N : 전개(sequence)번호)"
+],
+"a": 0,
+"eE": "Address G represents Preparatory Functions (준비기능). Auxiliary/Miscellaneous functions are designated by address M.",
+"eK": "어드레스 G는 준비기능(Preparatory Function)입니다. 보조기능은 M입니다.",
+"mT": "🛠️ Maia's Memory Tool: G Prepares (준비); M Assists/Auxiliary (보조)!"
+},
+{
+"qE": "In the following machining center program, what is the machining time of block N05 in minutes?\nN01 G80 G40 G49 G17 ;\nN02 T01 M06 ;\nN03 G00 G90 X100. Y100. ;\nN04 G01 X200. F150 ;\nN05 X300. Y200. ;",
+"qK": "다음 머시닝센터 프로그램에서 N05 블록의 가공시간(min)은 약 얼마인가?\nN01 G80 G40 G49 G17 ;\nN02 T01 M06 ;\nN03 G00 G90 X100. Y100. ;\nN04 G01 X200. F150 ;\nN05 X300. Y200. ;",
+"o": [
+"0.94 min",
+"1.49 min",
+"2.35 min",
+"3.72 min"
+],
+"a": 0,
+"eE": "N05 starts at (200, 100) and ends at (300, 200). dX = 100, dY = 100. Diagonal path distance L = sqrt(100^2 + 100^2) = 100*sqrt(2) ≈ 141.42 mm. Feed F = 150 mm/min. Time T = 141.42 / 150 ≈ 0.94 min.",
+"eK": "N05 시작점 (200, 100), 종점 (300, 200). 이동거리 L = 100√2 ≈ 141.42mm. 이송속도 F = 150mm/min. 가공시간 T = 141.42 / 150 ≈ 0.94분.",
+"mT": "🛠️ Maia's Memory Tool: Diagonal moves require Pythagoras: 100√2 / 150 ≈ 0.94 min!"
+},
+{
+"qE": "Which interpolation calculation method restricts motion to X and Y discrete steps, moving left and right sequentially to approach a curve?",
+"qK": "보간연산 방식 중 X방향, Y방향으로 움직임을 한정하여 단계적으로 곡선의 좌우를 차례차례 움직여 접근하는 방식은?",
+"o": [
+"MIT Method (MIT 방식)",
+"Algebraic Calculation Method (대수연산 방식)",
+"DDA Method (DDA 방식)",
+"Minimum Deviation Method (최소편차 방식)"
+],
+"a": 1,
+"eE": "The Algebraic Calculation Method (대수연산 방식) steps along the X and Y axes sequentially, evaluating algebraic function values to stay along the target curve.",
+"eK": "대수연산 방식은 X, Y 축 이동을 한정하여 대수적 함수값을 계산해 단계적으로 곡선에 접근하는 보간 방식입니다.",
+"mT": "🛠️ Maia's Memory Tool: Algebraic method evaluates equations step-by-step!"
+}
+],
+"Lesson 2": [
+{
+"qE": "Which of the following statements is CORRECT regarding up-milling and down-milling in milling operations?",
+"qK": "밀링에서 상향절삭과 하향절삭의 비교 설명으로 맞는 것은?",
+"o": [
+"In up-milling, upward cutting force makes workpiece clamping advantageous. (상향절삭은 절삭력이 상향으로 작용하여 가공물 고정이 유리하다.)",
+"In up-milling, machine rigidity is acceptable even if low. (상향절삭은 기계의 강성이 낮아도 무방하다.)",
+"Down-milling exhibits faster tool wear compared to up-milling. (하향절삭은 상향절삭에 비하여 공구 마모가 빠르다.)",
+"Down-milling eliminates the need to remove backlash. (하향절삭은 백래시(back lash)를 제거할 필요가 없다.)"
+],
+"a": 1,
+"eE": "In up-milling, cutting resistance opposes feed travel, naturally loading the lead screw drive flank and allowing machines with lower structural rigidity to operate safely.",
+"eK": "상향절삭은 절삭력이 이송 반대 방향으로 작용하여 백래시가 자연스럽게 흡수되므로 기계 강성이 다소 낮아도 무방합니다.",
+"mT": "🛠️ Maia's Memory Tool: Up-milling forces oppose table feed, so lower rigidity is acceptable!"
+},
+{
+"qE": "Which of the following address groups is NOT related to coordinate system addresses in CNC programming?",
+"qK": "CNC 프로그래밍에서 좌표계 주소(Address)와 관련이 없는 것은?",
+"o": [
+"X, Y, Z",
+"A, B, C",
+"I, J, K",
+"P, U, X"
+],
+"a": 3,
+"eE": "X, Y, Z are linear axes; A, B, C are rotary axes; and I, J, K are circular arc center coordinate vectors. Address P designates program numbers or dwell time, not a coordinate axis.",
+"eK": "X, Y, Z는 직교 좌표축, A, B, C는 회전축, I, J, K는 원호 중심 벡터입니다. P는 프로그램 번호 또는 휴지(dwell) 시간 어드레스로 좌표축과 무관합니다.",
+"mT": "🛠️ Maia's Memory Tool: P is for Pause/Program, not a Coordinate Axis!"
+},
+{
+"qE": "Milling machine sizes are generally designated by a nominal size number. What is the standard criterion for this rating?",
+"qK": "일반적으로 밀링머신의 크기는 호칭번호로 표시하는데 그 기준은 무엇인가?",
+"o": [
+"Machine weight (기계의 중량)",
+"Machine floor footprint area (기계의 설치면적)",
+"Table travel distance / stroke (테이블의 이동거리)",
+"Spindle motor power rating (주축모터의 크기)"
+],
+"a": 2,
+"eE": "Standard milling machine size numbers (e.g., No. 1, No. 2, No. 3) are determined strictly by table travel distance (stroke).",
+"eK": "밀링머신의 호칭번호(1호, 2호 등)는 테이블의 이동거리(행정거리)를 기준으로 결정됩니다.",
+"mT": "🛠️ Maia's Memory Tool: Size Number = Table Travel Stroke!"
+},
+{
+"qE": "Which function in a CNC program specifies the relative cutting velocity between the workpiece and the cutting tool?",
+"qK": "CNC 프로그램에서 가공물과 공구와의 상대 속도를 지정하는 기능은?",
+"o": [
+"Spindle function - S (주축기능(S))",
+"Preparatory function - G (준비기능(G))",
+"Feed function - F (이송기능(F))",
+"Tool function - T (공구기능(T))"
+],
+"a": 2,
+"eE": "The Feed Function (F) commands the relative linear speed between tool and workpiece in mm/min. Spindle function (S) commands rotational RPM.",
+"eK": "이송기능(F)은 공구와 가공물 사이의 상대적인 직선 절삭 이송속도(mm/min)를 지정합니다.",
+"mT": "🛠️ Maia's Memory Tool: Relative linear velocity = Feed (F)!"
+}
+]
+},
+"Week 12": {
+"Lesson 1": [
+{
+"qE": "When a milling cutter has 4 teeth, feed per tooth is 0.15 mm, diameter is 25 mm, and cutting speed is 40 m/min, what is the table feed rate in mm/min?",
+"qK": "밀링커터의 날수가 4개, 한날 당 이송량이 0.15 mm, 밀링 커터의 지름이 25mm 이고 절삭속도가 40m/min 일 때, 테이블의 이송속도는 약 몇 mm/min 인가?",
+"o": [
+"156 mm/min",
+"246 mm/min",
+"306 mm/min",
+"406 mm/min"
+],
+"a": 2,
+"eE": "Spindle RPM n = (1000 * 40) / (pi * 25) = 509.3 rpm. Table feed f = fz * Z * n = 0.15 * 4 * 509.3 = 305.6 ≈ 306 mm/min.",
+"eK": "주축 회전수 n = (1000 * 40) / (pi * 25) = 509.3 rpm. 테이블 이송속도 f = 0.15 * 4 * 509.3 = 305.58 ≈ 306 mm/min.",
+"mT": "🛠️ Maia's Memory Tool: RPM first, then multiply by teeth and feed per tooth = 306 mm/min!"
+},
+{
+"qE": "Which of the following is LEAST accurate regarding why serial ports rather than parallel ports are used in DNC communication for NC machines?",
+"qK": "NC 기계의 DNC 통신에서 병렬포트가 아니라 직렬포트를 쓰는 이유에 대한 설명 중 가장 거리가 먼 것은?",
+"o": [
+"Communication speed is fast. (통신속도가 빠르다.)",
+"Data loss is minimal. (데이터 손실이 적다.)",
+"Can transmit and receive data bidirectionally. (데이터를 주고받을 수 있다.)",
+"Noise immunity performance is superior. (잡음에 대한 성능이 우수하다.)"
+],
+"a": 0,
+"eE": "Serial transmission (RS-232C) is actually SLOWER than parallel transmission, but it is selected for industrial machine shops due to superior noise immunity and long cable distance stability.",
+"eK": "직렬 포트는 데이터를 1비트씩 전송하여 병렬보다 속도는 느리지만, 산업 현장의 전자기 노이즈에 강하고 장거리 전송 안정성이 우수하여 사용됩니다.",
+"mT": "🛠️ Maia's Memory Tool: Serial is Slower, but Strong against Shop Noise!"
+},
+{
+"qE": "Which NC machining method is suitable for machining complex parts such as marine propellers, turbine blades, and tire molds?",
+"qK": "선박의 프로펠러, 터빈 블레이드, 타이어 금형모델 등을 가공하는데 적합한 NC 가공방식은?",
+"o": [
+"2.5-Axis Machining (2.5축 가공)",
+"3-Axis Machining (3축 가공)",
+"4-Axis Machining (4축 가공)",
+"5-Axis Machining (5축 가공)"
+],
+"a": 3,
+"eE": "5-axis machining allows tilting and continuous orientation of the tool axis, essential for twisted surfaces, impellers, and undercut tire mold cavities.",
+"eK": "복잡한 3차원 비틀림 곡면과 언더컷 형상을 가진 프로펠러, 터빈 블레이드, 타이어 금형은 공구 축을 기울일 수 있는 5축 가공이 필수적입니다.",
+"mT": "🛠️ Maia's Memory Tool: Twisted Blades & Propellers = 5-Axis!"
+},
+{
+"qE": "In a machining center program, what is the meaning of I and J during circular arc machining?",
+"qK": "머시닝센터 프로그램에서 원호 가공시 I, J의 의미는?",
+"o": [
+"Vector from arc start point to arc end point (원호의 시작점에서 원호의 끝점까지의 벡터량)",
+"Vector from circle center to arc start point (원호의 중심에서 원호의 시작점까지의 벡터량)",
+"Vector from arc end point to arc start point (원호의 끝점에서 원호의 시작점까지의 벡터량)",
+"Vector from arc start point to circle center point (원호의 시작점에서 원호의 중심점까지의 벡터량)"
+],
+"a": 3,
+"eE": "I and J strictly define the incremental directional vector from the arc start point to the circle center.",
+"eK": "I와 J는 원호 보간 시 원호의 시작점으로부터 원호의 중심점까지의 증분 벡터량을 의미합니다.",
+"mT": "🛠️ Maia's Memory Tool: Start at Tool -> Point to Center!"
+}
+],
+"Lesson 2": [
+{
+"qE": "Which system improves productivity and workability by controlling multiple machine tools with a single central computer, systematizing them as an NC machine group?",
+"qK": "여러 대의 공작기계를 컴퓨터 1대로 제어하는 방식으로 CNC 공작기계의 작업성 및 생산성을 향상시키는 동시에 이것을 NC공작기계 군으로 시스템화하여 그 운용을 제어 및 관리하는 시스템은?",
+"o": [
+"NC",
+"CNC",
+"DNC",
+"FMS"
+],
+"a": 2,
+"eE": "DNC (Direct/Distributed Numerical Control) connects multiple CNC machine tools to one central host computer for centralized part program management and distribution.",
+"eK": "DNC는 1대의 중앙 컴퓨터로 여러 대의 NC/CNC 공작기계를 결합하여 군관리 제어 및 운용하는 시스템입니다.",
+"mT": "🛠️ Maia's Memory Tool: 1 Computer + Multiple CNCs = DNC!"
+},
+{
+"qE": "Which of the following does NOT belong to the standard classifications of servo mechanisms in CNC machine tools?",
+"qK": "CNC 공작기계의 서보기구의 종류에 속하지 않는 것은?",
+"o": [
+"Open loop system (개방회로 방식)",
+"Hybrid servo system (하이브리드 서보 방식)",
+"Closed loop system (폐쇄회로 방식)",
+"Single circuit system (단일회로 방식)"
+],
+"a": 3,
+"eE": "The four standardized servo classes are Open Loop, Semi-Closed Loop, Closed Loop, and Hybrid Servo. 'Single circuit' is a fabricated distractor.",
+"eK": "서보기구의 4대 분류는 개방회로, 반폐쇄회로, 폐쇄회로, 하이브리드 서보이며, '단일회로 방식'은 존재하지 않습니다.",
+"mT": "🛠️ Maia's Memory Tool: Open, Semi-Closed, Closed, Hybrid — NEVER Single!"
+},
+{
+"qE": "Which of the following is INCORRECT regarding safety precautions when operating a machining center?",
+"qK": "머시닝센터 작업 시 안전수칙에 대한 설명 중 틀린 것은?",
+"o": [
+"Operating the machine or clearing chips while wearing cotton gloves. (장갑(면장갑)을 끼고 기계를 조작하거나 칩을 제거한다.)",
+"Always stop the spindle and use a brush or pliers when clearing chips. (칩을 제거할 때는 반드시 주축을 정지시키고 브러시나 집게를 사용한다.)",
+"Check clamping condition of workpiece and cutting tool prior to machining. (가공 전 공작물과 공구의 고정 상태를 확인한다.)",
+"Immediately press the emergency stop button in case of an emergency. (비상 상황 발생 시 비상정지 버튼을 즉시 누른다.)"
+],
+"a": 0,
+"eE": "Wearing cotton gloves around rotating machine spindles or lead screws is strictly prohibited due to severe entanglement risks.",
+"eK": "회전하는 주축 부근에서 장갑을 착용하면 실밥이 말려들어가 심각한 협착 사고를 유발하므로 절대 착용해서는 안 됩니다.",
+"mT": "🛠️ Maia's Memory Tool: Gloves Get Grabbed — Never wear gloves near rotating spindles!"
+},
+{
+"qE": "Which of the following statements regarding the characteristics of a ball screw is INCORRECT?",
+"qK": "볼 나사(ball screw)의 특징에 대한 설명으로 옳지 않은 것은?",
+"o": [
+"Friction coefficient is small, resulting in high mechanical efficiency. (마찰계수가 작아 기계 효율이 높다.)",
+"Backlash can be eliminated by applying preload. (예압(pre-load)을 주어 백래시(backlash)를 제거할 수 있다.)",
+"Sliding friction occurs between the nut and screw shaft. (너트와 나사축 사이에 미끄럼 마찰이 일어난다.)",
+"Starting torque is low, ensuring smooth micro-feeding. (시동 토크가 작아 미세 이송이 원활하다.)"
+],
+"a": 2,
+"eE": "Ball screws operate on ROLLING friction (구름 마찰) via recirculating steel balls, achieving >90% efficiency. They do not operate on sliding friction.",
+"eK": "볼 나사는 강구가 구름 운동을 하므로 '구름 마찰'이 발생합니다. 미끄럼 마찰이 일어난다는 설명은 틀렸습니다.",
+"mT": "🛠️ Maia's Memory Tool: Balls Roll (구름), They Never Slide (미끄럼)!"
+}
+]
+},
+"Week 13": {
+"Lesson 1": [
+{
+"qE": "Which of the following is LEAST related to the benefits obtained through the implementation of a CAM system?",
+"qK": "CAM시스템 도입을 통해 얻어지는 효과와 가장 거리가 먼 것은?",
+"o": [
+"Capable of producing high-quality products (고품질 제품 생산 가능)",
+"Reduction of material and machining time (재료 및 가공 시간 단축)",
+"Simplification of machining shape (가공 형상 단순화)",
+"Reduction of NC programming errors (NC 프로그램 오류 감소)"
+],
+"a": 2,
+"eE": "Simplification of geometry is a CAD/design-phase activity. CAM is implemented specifically to manufacture complex, multi-curved shapes that cannot be coded by hand.",
+"eK": "가공 형상 단순화는 설계(CAD) 단계의 작업입니다. CAM 도입은 오히려 복잡한 3차원 형상을 정밀 가공하기 위해 이루어집니다.",
+"mT": "🛠️ Maia's Memory Tool: Designers simplify shapes; CAM machines complex shapes!"
+},
+{
+"qE": "The following shows the typical block structure of a CNC program. What are the meanings of N and F?\n[ N_ G_ X_ Z_ F_ S_ T_ M_ ; ]",
+"qK": "다음은 CNC 프로그램의 일반적인 블록의 구성 내용이다. 여기서 N과 F의 의미는?\n[ N_ G_ X_ Z_ F_ S_ T_ M_ ; ]",
+"o": [
+"N: Sequence Number, F: Feed Function (N : 전개번호, F : 이송기능)",
+"N: Auxiliary Function, F: Feed Function (N : 보조기능, F : 이송기능)",
+"N: Sequence Number, F: Spindle Function (N : 전개번호, F : 주축기능)",
+"N: Auxiliary Function, F: Spindle Function (N : 보조기능, F : 주축기능)"
+],
+"a": 0,
+"eE": "Address N labels the sequence number (전개번호) for block navigation. Address F commands linear feed rate (이송기능 in mm/min).",
+"eK": "N은 프로그램 지령절의 전개번호(시퀀스 번호)를 나타내며, F는 이송기능(이송속도 mm/min)을 나타냅니다.",
+"mT": "🛠️ Maia's Memory Tool: N Numbers the line; F Feeds the table!"
+},
+{
+"qE": "In CNC machine tools, which mechanism is suitable for converting the rotational torque of a servo motor into linear table motion?",
+"qK": "CNC 공작기계에서 서보 모터의 회전력을 테이블의 직선 운동으로 바꾸어 주는 기구로 적절한 것은?",
+"o": [
+"Lead Screw (리드 스크루)",
+"Square Thread Screw (사각 스크루)",
+"Triangular Thread Screw (삼각 스크루)",
+"Ball Screw (볼 스크루)"
+],
+"a": 3,
+"eE": "Ball screws convert servo rotational torque into smooth linear translation using rolling friction, achieving >90% efficiency and zero backlash under preload.",
+"eK": "볼 스크루는 강구의 구름 마찰을 이용하여 서보모터의 회전력을 고효율, 고정밀 직선 운동으로 변환합니다.",
+"mT": "🛠️ Maia's Memory Tool: Balls Roll Smoothly; Screw Threads Slide and Stick!"
+},
+{
+"qE": "In a machining center, when machining a single-start thread where thread pitch is P (mm) and tool speed is N (rpm), what is the formula to calculate feed rate F (mm/min)?",
+"qK": "머시닝센터에서 1줄 나사를 가공하고자 할 때 나사의 피치를 P(mm), 공구 회전수를 N(rpm)이라고 하면 이송 속도 F(mm/min)를 구하는 식은?",
+"o": [
+"F = P · N",
+"F = N / P",
+"F = P / N",
+"F = 60P / N"
+],
+"a": 0,
+"eE": "Feed rate equals travel per revolution (pitch P mm/rev) multiplied by spindle revolutions per minute (N rev/min), giving F = P · N.",
+"eK": "나사의 피치 P(mm/rev)와 주축 회전수 N(rev/min)을 곱하면 분당 이송속도 F = P · N (mm/min)이 됩니다.",
+"mT": "🛠️ Maia's Memory Tool: Tapping Feed = Pitch * Spindle RPM!"
+}
+],
+"Lesson 2": [
+{
+"qE": "Which device automatically exchanges pallets in a machining center?",
+"qK": "머시닝 센터에서 팔렛을 자동으로 교환하는 장치는?",
+"o": [
+"ATC",
+"MCU",
+"APC",
+"PLC"
+],
+"a": 2,
+"eE": "APC stands for Automatic Pallet Changer (자동 팔렛 교환장치). ATC changes tools, MCU is the Machine Control Unit, and PLC is the Programmable Logic Controller.",
+"eK": "APC는 Automatic Pallet Changer의 약자로, 가공 테이블(팔렛)을 자동으로 교환해 셋업 대기시간을 줄여줍니다.",
+"mT": "🛠️ Maia's Memory Tool: APC swaps Pallets; ATC swaps Tools!"
+},
+{
+"qE": "Which of the following is the most accurate explanation of the closed loop control method among CNC servo control systems?",
+"qK": "CNC 서보기구 제어시스템 특성 중 closed loop 제어 방식을 가장 올바르게 설명한 것은?",
+"o": [
+"Detects position from the motor side by measuring the ball screw rotation angle. (모터 측으로부터 위치검출을 행하여 볼나사의 회전각도를 검출하는 방식)",
+"A linear scale attached to the machine table detects position directly and feeds it back. (기계의 테이블에 부착된 직선 scale이 위치 검출을 행하여 피드백하는 방식)",
+"Controls by detecting position from the motor side using a resolver. (모터 측으로부터 위치검출을 리졸버에 의하여 제어하는 방식)",
+"Controls by detecting position from the motor side using a linear scale. (모터 측으로부터 위치검출을 직선 scale에 의하여 제어하는 방식)"
+],
+"a": 1,
+"eE": "Full closed loop control detects physical position directly using a linear optical scale mounted on the sliding machine table, eliminating screw backlash and thermal expansion errors.",
+"eK": "폐쇄회로(Closed loop)는 기계 테이블에 직접 부착된 리니어 스케일로 위치를 검출하여 제어기에 피드백합니다.",
+"mT": "🛠️ Maia's Memory Tool: Table-Mounted Linear Scale = Full Closed Loop!"
+},
+{
+"qE": "In a CNC program, which code is used when returning the tool to the second reference point for tool changing?",
+"qK": "CNC프로그램에서 공구 교환장소로 제2원점을 설정하여 사용하고자 한다. 공구를 제2원점으로 복귀하고자 할 경우에 사용하는 코드는?",
+"o": [
+"G27",
+"G28",
+"G29",
+"G30"
+],
+"a": 3,
+"eE": "G30 commands Second Reference Point Return (제2원점 복귀), used to stage the spindle at dedicated tool change coordinates. G27 checks reference return, G28 returns to the 1st reference point, and G29 returns from the reference point.",
+"eK": "G30은 공구 교환 위치 등으로 미리 설정된 제2원점으로 복귀하는 명령어입니다. G27은 원점 복귀 확인, G28은 제1원점 복귀, G29는 원점으로부터 복귀입니다.",
+"mT": "🛠️ Maia's Memory Tool: G28 = Machine Home 1; G30 = Tool Change Home 2!"
+},
+{
+"qE": "Which of the following statements is INCORRECT regarding tool compensation in a machining center?",
+"qK": "머시닝센터의 공구 보정에 대한 설명 중 틀린 것은?",
+"o": [
+"Input of compensation amount by program is G20 P_ R_ ;. (프로그램에 의한 보정량의 입력은 G20 P_ R_ ; 이다.)",
+"G40 function is tool diameter compensation cancel. (G40 기능은 공구지름 보정 취소이다.)",
+"Preparatory functions for tool length compensation are G43 and G44. (공구길이 보정 준비기능은 G43, G44이다.)",
+"G42 is tool diameter right compensation function. (G42는 공구지름 우측 보정 기능이다.)"
+],
+"a": 0,
+"eE": "Programmable offset setting is commanded by G10 L_ P_ R_ ;. G20 commands Inch unit input. Stating that G20 inputs tool offsets is completely false.",
+"eK": "프로그램에 의한 보정량 데이터 설정은 G10 명령어입니다. G20은 인치(Inch) 단위 지령 코드입니다.",
+"mT": "🛠️ Maia's Memory Tool: G10 enters Offsets; G20 enters Inches!"
+}
+]
+},
+"Week 14": {
+"Lesson 1": [
+{
+"qE": "Which of the following statements regarding circular arc interpolation in a machining center is INCORRECT?",
+"qK": "머시닝센터에서 원호 보간에 관한 설명으로 잘못된 것은?",
+"o": [
+"Clockwise circular arc interpolation is commanded with G02. (시계방향의 원호 보간은 G02로 명령한다.)",
+"When commanding an arc of 90° or greater, the radius is commanded with a '-' sign. (90°이상의 원호를 명령할 때 반지름은 '-'의 값으로 명령한다.)",
+"Signs and values of I, J, K are vector components of the circle center viewed from the arc start point. (원호의 I, J, K의 부호와 값은 원호의 시작점에서 본 원호 중심점의 벡터 성분이다.)",
+"When machining an arc in the G17 plane, vectors I and J are used. (G17 평면에서 원호를 가공할 때 벡터는 I와 J를 쓴다.)"
+],
+"a": 1,
+"eE": "In CNC controllers, negative radius (-R) is strictly required ONLY when the arc angle exceeds 180° (major arc). Arcs up to 180° (including 90°) use positive R (+R).",
+"eK": "원호 보간에서 음수 반경(-R)은 원호 중심각이 180°를 초과할 때만 사용합니다. 90° 이상 180° 이하는 양수(+R)로 지령합니다.",
+"mT": "🛠️ Maia's Memory Tool: Positive R up to 180°; Negative R strictly beyond 180°!"
+},
+{
+"qE": "Which cutting tool is most widely used for 3D sculptured surface (freeform surface) machining in CNC milling machines or machining centers?",
+"qK": "CNC 밀링 머신이나 머시닝 센터에서 3차원 자유 곡면가공에 가장 많이 사용되는 공구는?",
+"o": [
+"Ball endmill (볼 엔드밀)",
+"Flat endmill (평 엔드밀)",
+"Taper endmill (테이퍼 엔드밀)",
+"Hob (호브)"
+],
+"a": 0,
+"eE": "A ball endmill has a spherical hemispherical nose that maintains smooth tangent contact with 3D contoured surfaces without corner gouging.",
+"eK": "볼 엔드밀은 끝부분이 구형으로 되어 있어 3차원 자유 곡면 가공 시 과절삭(gouge) 없이 매끄러운 곡면을 가공할 수 있습니다.",
+"mT": "🛠️ Maia's Memory Tool: Balls roll over 3D curves; Flats sweep 2D planar floors!"
+},
+{
+"qE": "What is Pitch Error Compensation (피치 에러 보정) in CNC machine tools?",
+"qK": "피치 에러(Pitch error) 보정이란?",
+"o": [
+"Function inspecting ball screw pitch precision (볼 스크루 피치의 정밀도를 검사하는 기능)",
+"Compensating deviation when an axis reverses direction (축의 이동이 한 방향에서 반대 방향으로 이동할 때 발생하는 편차값을 보정하는 기능)",
+"Function precisely compensating thread cutting pitch (나사가공의 피치를 정밀하게 보정하는 기능)",
+"Compensating pitch deviations caused by localized ball screw wear (볼 스크루의 부분적인 마모 현상으로 발생된 피치간의 편차값을 보정하는 기능)"
+],
+"a": 3,
+"eE": "Pitch error compensation corrects cumulative and localized pitch lead deviations caused by wear along the ball screw shaft using parameter lookup tables. Direction-reversal deviation is Backlash Compensation.",
+"eK": "볼 스크루의 국부적인 마모 현상 및 리드 오차로 인해 발생한 피치 간의 편차값을 소프트웨어적으로 보정하는 기능입니다. 방향 전환 시 편차 보정은 백래시 보정입니다.",
+"mT": "🛠️ Maia's Memory Tool: Pitch Error = Localized Screw Wear; Backlash = Direction Reversal Play!"
+},
+{
+"qE": "Which of the following is NOT a required characteristic of a cutting fluid?",
+"qK": "절삭유로서 구비해야 할 조건이 아닌 것은?",
+"o": [
+"Should have large chemical change / reactivity (화학적 변화가 클 것)",
+"Should have a small friction coefficient (마찰계수가 작을 것)",
+"Should have high oil film load-carrying pressure capacity (유막의 내압력이 높을 것)",
+"Should have high stability against oxidation and heat (산화나 열에 대하여 안정성이 높을 것)"
+],
+"a": 0,
+"eE": "Cutting fluids must maintain high chemical stability. Large chemical changes lead to rancidity, acidity, and workpiece/machine corrosion.",
+"eK": "절삭유는 화학적 변화가 적고 안정성이 높아야 합니다. 화학적 변화가 크면 윤활 성능 저하 및 산화 부식을 초래합니다.",
+"mT": "🛠️ Maia's Memory Tool: Cutting fluids must stay chemically stable, NEVER reactive!"
+}
+],
+"Lesson 2": [
+{
+"qE": "The following shows blocks performing center drilling in a machining center. Which block explanation is INCORRECT?\n[ 나) G81 G90 Z-10. R3. F80 ; ]",
+"qK": "다음은 머시닝센터에서 센터드릴 작업을 하는 블록들이다. 각 블록의 설명으로 틀린 것은?\n[ 나) G81 G90 Z-10. R3. F80 ; ]",
+"o": [
+"가: Radius compensation cancel, length compensation cancel, canned cycle cancel (가: 지름보정 취소, 길이보정 취소, 고정 사이클 취소)",
+"나: Center drilling to 10 mm depth at a feed rate of 80 rpm (나: 가공 깊이 10mm, 이송속도 80rpm으로 센터 드릴링)",
+"다: Incremental move X15.0, repeating center drilling 4 times (다: 증분값 X15.0씩 이동하여 센터 드릴링 4회 반복)",
+"라: Z-axis return to tool change point / 2nd reference point (라: 공구 교환점(제2 원점)으로 Z축 복귀)"
+],
+"a": 1,
+"eE": "Address F80 commands a linear cutting feed rate of 80 mm/min. Claiming F80 is rotational speed in rpm is an elementary error; rotational speed is commanded strictly by address S.",
+"eK": "F80은 분당 이송속도 80mm/min입니다. 이송속도를 80rpm으로 설명한 것은 명백한 오류입니다. rpm은 주축기능(S)입니다.",
+"mT": "🛠️ Maia's Memory Tool: F = mm/min Feed; S = Spindle RPM!"
+},
+{
+"qE": "In the architecture of a CNC machine tool, which component corresponds to the human brain?",
+"qK": "CNC공작기계의 구성에서 사람의 두뇌에 해당되는 것은?",
+"o": [
+"Servo Mechanism (서보기구)",
+"Ball Screw (볼 나사)",
+"Control Unit / Controller (제어부)",
+"Position Detector (위치검출기)"
+],
+"a": 2,
+"eE": "The Controller / MCU (제어부) processes code, computes interpolation, and directs all operations, acting as the brain. Servos act as muscles, and encoders act as eyes.",
+"eK": "제어부(MCU)는 프로그램을 연산하고 명령을 내리는 중심 역할을 하므로 사람의 두뇌에 해당합니다.",
+"mT": "🛠️ Maia's Memory Tool: Brain = Controller (제어부); Muscles = Servo Motors (서보모터); Eyes = Encoders (검출기)!"
+},
+{
+"qE": "Which of the following is NOT a G-code used to set the Work Coordinate System in a machining center?",
+"qK": "머시닝 센터의 공작물 좌표계를 설정하는 G코드가 아닌 것은?",
+"o": [
+"G57",
+"G58",
+"G59",
+"G60"
+],
+"a": 3,
+"eE": "G60 commands Unidirectional Positioning (단일방향 위치결정) to eliminate backlash. The 6 standard Work Coordinate Systems are G54 through G59.",
+"eK": "G60은 백래시 오차를 제거하기 위한 단일방향 위치결정 코드입니다. 공작물 좌표계 코드는 G54~G59입니다.",
+"mT": "🛠️ Maia's Memory Tool: G54 to G59 are Work Datums; G60 kills Backlash!"
+},
+{
+"qE": "When using G84 to machine M25x2.0 thread at a spindle speed of 600 rpm, what is the feed rate in mm/min?",
+"qK": "머시닝센타 고정사이클 중 G84기능에서 M25x2.0의 탭가공을 회전수 600rpm으로 가공할 때 이송속도는 몇 mm/min 인가?",
+"o": [
+"600 mm/min",
+"1000 mm/min",
+"1200 mm/min",
+"1400 mm/min"
+],
+"a": 2,
+"eE": "Feed Rate F = Pitch * RPM = 2.0 mm/rev * 600 rev/min = 1200 mm/min.",
+"eK": "이송속도 F = 피치(P) * 회전수(N) = 2.0mm * 600rpm = 1200 mm/min 입니다.",
+"mT": "🛠️ Maia's Memory Tool: Tapping Feed = Pitch * RPM = 2.0 * 600 = 1200 mm/min!"
+}
+]
+}
+}
+}

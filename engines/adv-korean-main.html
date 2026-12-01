@@ -1,0 +1,661 @@
+<!-- Created by YJU_Mech_RAY for the Greater Glory and Honor to GOD!!! -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){
+  const LOCAL_MAP = {"urls": {"https://raw.githubusercontent.com/yjmechray/Advanced_Korean_2nd_sem/refs/heads/main/Advance_Korean_Midterms.json": "Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json", "https://raw.githubusercontent.com/yjmechray/Advanced_Korean_2nd_sem/main/Advance_Korean_Midterms.json": "Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json"}, "files": {"advance_korean_midterms.json": "Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json"}};
+  const origFetch = window.fetch.bind(window);
+  window.fetch = function(input, init) {
+    try {
+      const raw = typeof input === 'string' ? input : (input && input.url ? input.url : String(input));
+      const clean = raw.split('?')[0].split('#')[0];
+      if (window.parent && window.parent !== window && typeof window.parent.__OFFLINE_HUB_RESOLVE_FETCH__ === 'function') {
+        const synced = window.parent.__OFFLINE_HUB_RESOLVE_FETCH__(clean);
+        if (synced !== null) {
+          return Promise.resolve(new Response(synced, { status: 200, statusText: 'OK', headers: { 'Content-Type': 'application/json; charset=utf-8' } }));
+        }
+      }
+      let key = LOCAL_MAP.urls[clean] || LOCAL_MAP.files[clean.split('/').pop().toLowerCase()];
+      if (key) return origFetch('../data/' + key);
+    } catch (e) {}
+    return origFetch(input, init);
+  };
+})();</script>
+<script src="../vendor/tailwind-3.4.17.js"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MAIA Dynamic Learning Engine</title>
+    
+    <style>
+        /* Google Fonts removed for instant offline loading */
+        
+        #maia-widget {
+            font-family: 'Inter', 'Noto Sans KR', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        /* Navigation Styles */
+        #maia-widget .nav-btn.active { background-color: #2563eb; color: white; border-color: #2563eb; }
+        #maia-widget .lesson-btn.active { border-bottom: 2px solid #2563eb; color: #2563eb; font-weight: 600; }
+        
+        /* Quiz Option Styles */
+        #maia-widget .option-btn { transition: all 0.2s ease-in-out; }
+        #maia-widget .option-btn:not(:disabled):hover { border-color: #93c5fd; background-color: #eff6ff; }
+        #maia-widget .option-btn.correct-reveal { border-color: #22c55e; background-color: #f0fdf4; box-shadow: 0 0 0 1px #22c55e; }
+        #maia-widget .option-btn.selected-wrong { border-color: #ef4444; background-color: #fef2f2; }
+        
+        /* Animations */
+        #maia-widget .fade-in { animation: fadeIn 0.4s ease-in forwards; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Loading Spinner */
+        #maia-widget .loader {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #2563eb;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* 3D Flashcard Flip Styles */
+        .flip-container {
+            perspective: 1000px;
+            width: 100%;
+            height: 320px;
+        }
+        .flip-container.flipped .flipper {
+            transform: rotateY(180deg);
+        }
+        .flipper {
+            transition: 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+            transform-style: preserve-3d;
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+        .front, .back {
+            backface-visibility: hidden;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+        .front {
+            background-color: white;
+            z-index: 2;
+            transform: rotateY(0deg);
+            border: 2px solid #e2e8f0;
+        }
+        .back {
+            background-color: #f8fafc;
+            transform: rotateY(180deg);
+            border: 2px solid #cbd5e1;
+        }
+
+        /* Utilities */
+        #maia-widget .hide-scrollbar::-webkit-scrollbar { display: none; }
+        #maia-widget .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body>
+    <div id="maia-widget" class="min-h-screen flex flex-col">
+        
+        <!-- Header Section -->
+        <header class="bg-white border-b border-slate-200 sticky top-0 z-20 shadow-sm hidden" id="main-header">
+            <div class="max-w-4xl mx-auto px-4 py-3 sm:py-4">
+                
+                <!-- Static Subject Title -->
+                <div class="flex items-center gap-2 mb-4">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6 text-blue-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477-4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                    <h1 class="text-lg sm:text-xl font-bold text-slate-800 truncate w-full">Advanced Korean 2 Review</h1>
+                </div>
+
+                <!-- Mode Switcher (Quiz vs Flashcards) -->
+                <div class="flex rounded-lg bg-slate-100 p-1 mb-4 max-w-md mx-auto sm:mx-0">
+                    <button id="mode-quiz" class="flex-1 text-sm sm:text-base font-semibold py-2 rounded-md bg-white shadow-sm text-blue-600 transition-colors" onclick="switchMode('quiz')">
+                        📝 Practice Quiz
+                    </button>
+                    <button id="mode-flashcards" class="flex-1 text-sm sm:text-base font-semibold py-2 rounded-md text-slate-500 hover:text-slate-800 transition-colors" onclick="switchMode('flashcards')">
+                        📇 Flashcards
+                    </button>
+                </div>
+
+                <!-- Mobile Optimized Nav -->
+                <div class="flex overflow-x-auto hide-scrollbar gap-2 pb-2 -mx-4 px-4 sm:mx-0 sm:px-0" id="week-nav"></div>
+                <div class="flex overflow-x-auto hide-scrollbar gap-4 border-b border-slate-200 mt-1 sm:mt-2 pb-1 sm:pb-2 -mx-4 px-4 sm:mx-0 sm:px-0" id="lesson-nav"></div>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="flex-grow max-w-4xl mx-auto w-full px-3 sm:px-4 py-4 sm:py-8">
+            
+            <!-- Loading UI -->
+            <div id="loading-container" class="flex flex-col items-center justify-center h-64">
+                <div class="loader mb-4"></div>
+                <p class="text-slate-500 font-medium">Fetching live study data...</p>
+            </div>
+
+            <!-- Error UI -->
+            <div id="error-container" class="hidden bg-red-50 border border-red-200 rounded-xl p-6 text-center">
+                <svg class="w-12 h-12 text-red-500 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                <h2 class="text-lg font-bold text-slate-800 mb-2">Failed to load data</h2>
+                <p id="error-message-text" class="text-slate-600 mb-4 text-sm font-mono break-words"></p>
+                <button onclick="fetchQuizData()" class="bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-6 rounded-lg transition-transform active:scale-[0.98]">Retry</button>
+            </div>
+
+            <!-- Empty State -->
+            <div id="empty-state" class="hidden text-center py-12">
+                <p class="text-slate-500">No content available for this selection.</p>
+            </div>
+
+            <!-- Flashcard Container -->
+            <div id="flashcard-container" class="hidden">
+                <div class="flex justify-between items-center mb-4 px-2">
+                    <span id="flashcard-topic" class="font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full text-xs sm:text-sm"></span>
+                    <span class="text-sm font-medium text-slate-500">Card <span id="fc-current">1</span> of <span id="fc-total">10</span></span>
+                </div>
+
+                <!-- 3D Flip Card -->
+                <div class="flip-container cursor-pointer mx-auto max-w-lg mb-6" id="flashcard" onclick="flipCard()">
+                    <div class="flipper">
+                        <div class="front flex flex-col items-center justify-center p-6 text-center">
+                            <span id="fc-type-front" class="absolute top-4 left-4 text-xs font-bold px-2 py-1 rounded bg-slate-100 text-slate-500 uppercase tracking-wider">Vocab</span>
+                            <div class="mt-4">
+                                <h2 id="fc-term" class="text-2xl sm:text-4xl font-bold text-slate-900 leading-tight whitespace-pre-line"></h2>
+                            </div>
+                            <span class="absolute bottom-4 text-slate-400 text-xs sm:text-sm font-medium flex items-center gap-1">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                                Tap to flip
+                            </span>
+                        </div>
+                        <div class="back flex flex-col items-center justify-center p-6 text-center">
+                            <span id="fc-type-back" class="absolute top-4 left-4 text-xs font-bold px-2 py-1 rounded bg-slate-200 text-slate-600 uppercase tracking-wider">Meaning</span>
+                            <h3 id="fc-meaning" class="text-xl sm:text-2xl font-semibold text-slate-800 mb-2 whitespace-pre-line"></h3>
+                            <p id="fc-desc" class="text-sm sm:text-base text-slate-600 mt-4 leading-relaxed whitespace-pre-line"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flashcard Controls -->
+                <div class="flex justify-center items-center gap-4 max-w-lg mx-auto">
+                    <button onclick="prevFlashcard()" class="p-3 rounded-full bg-white border border-slate-200 shadow-sm text-slate-600 hover:bg-slate-50 hover:text-blue-600 transition-colors active:scale-95">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                    </button>
+                    <button onclick="flipCard()" class="px-8 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold shadow-sm transition-colors active:scale-95">
+                        Flip Card
+                    </button>
+                    <button onclick="nextFlashcard()" class="p-3 rounded-full bg-white border border-slate-200 shadow-sm text-slate-600 hover:bg-slate-50 hover:text-blue-600 transition-colors active:scale-95">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Quiz Container -->
+            <div id="quiz-container" class="hidden bg-white rounded-xl sm:rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-8">
+                <div class="flex justify-between items-center mb-5 sm:mb-6">
+                    <span id="quiz-title" class="font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full text-xs sm:text-sm"></span>
+                    <span class="text-xs sm:text-sm font-medium text-slate-500">Question <span id="current-q-num">1</span> of <span id="total-q-num">4</span></span>
+                </div>
+                
+                <div class="w-full bg-slate-100 rounded-full h-2 sm:h-2.5 mb-6 sm:mb-8">
+                    <div id="progress-bar" class="bg-blue-600 h-2 sm:h-2.5 rounded-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+                
+                <div class="mb-6 sm:mb-8">
+                    <h2 id="question-ko" class="text-lg sm:text-xl font-bold text-slate-900 mb-3 leading-relaxed whitespace-pre-line"></h2>
+                    <h3 id="question-en" class="hidden text-sm sm:text-base text-slate-500 font-normal leading-relaxed italic whitespace-pre-line"></h3>
+                </div>
+                
+                <div id="options-container" class="space-y-3 mb-6 sm:mb-8"></div>
+                
+                <div id="feedback-container" class="hidden rounded-xl p-4 sm:p-5 mb-6 sm:mb-8">
+                    <div class="flex items-start gap-2 sm:gap-3">
+                        <div id="feedback-icon" class="mt-0.5 shrink-0"></div>
+                        <div>
+                            <h4 id="feedback-title" class="font-bold mb-1 sm:mb-2 text-sm sm:text-base"></h4>
+                            <div class="space-y-1.5">
+                                <p id="feedback-ko" class="text-sm sm:text-base font-semibold text-slate-800 whitespace-pre-line"></p>
+                                <p id="feedback-en" class="text-xs sm:text-sm font-normal text-slate-600 whitespace-pre-line"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flex justify-end">
+                    <button id="next-btn" class="hidden w-full sm:w-auto bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white font-semibold py-3 px-8 rounded-xl transition-transform shadow-sm"></button>
+                </div>
+            </div>
+
+            <!-- Results UI -->
+            <div id="results-container" class="hidden bg-white rounded-xl sm:rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8 text-center fade-in">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4 sm:mb-6">
+                    <svg class="w-8 h-8 sm:w-10 sm:h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h2 class="text-xl sm:text-2xl font-bold text-slate-800 mb-2">Quiz Completed!</h2>
+                <p class="text-sm sm:text-base text-slate-600 mb-6">You have finished <span id="result-title" class="font-semibold"></span>.</p>
+                
+                <div class="bg-slate-50 border border-slate-100 rounded-xl p-4 sm:p-6 mb-6 sm:mb-8 inline-block min-w-[150px] sm:min-w-[200px]">
+                    <p class="text-xs sm:text-sm text-slate-500 mb-1">Your Score</p>
+                    <p class="text-3xl sm:text-4xl font-bold text-blue-600"><span id="final-score">0</span> / <span id="final-total">0</span></p>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4">
+                    <button id="restart-btn" class="w-full sm:w-auto bg-white border-2 border-slate-200 hover:border-slate-300 active:scale-[0.98] text-slate-700 font-semibold py-3 px-6 rounded-xl transition-transform">Retry Quiz</button>
+                    <button id="next-lesson-btn" class="hidden w-full sm:w-auto bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white font-semibold py-3 px-6 rounded-xl transition-transform shadow-sm"></button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // ==========================================
+        // REPOSITORY CONFIGURATION
+        // ==========================================
+        const JSON_URL = "https://raw.githubusercontent.com/yjmechray/Advanced_Korean_2nd_sem/refs/heads/main/Advance_Korean_Midterms.json";
+
+        let currentSubject = "Advanced Korean 2"; // Match the top-level key in your JSON
+        let quizData = {};
+        let currentWeek = null;
+        let currentLesson = null;
+        let currentMode = 'quiz'; // 'quiz' or 'flashcards'
+        
+        // Quiz State
+        let currentQuestions = [];
+        let currentQIndex = 0;
+        let score = 0;
+        let hasAnswered = false;
+
+        // Flashcard State
+        let currentFlashcards = [];
+        let fcIndex = 0;
+        let isFlipped = false;
+
+        // DOM Elements
+        const mainHeader = document.getElementById('main-header');
+        const loadingContainer = document.getElementById('loading-container');
+        const errorContainer = document.getElementById('error-container');
+        const emptyState = document.getElementById('empty-state');
+        const weekNav = document.getElementById('week-nav');
+        const lessonNav = document.getElementById('lesson-nav');
+        
+        // Containers
+        const quizContainer = document.getElementById('quiz-container');
+        const resultsContainer = document.getElementById('results-container');
+        const flashcardContainer = document.getElementById('flashcard-container');
+        const flashcardEl = document.getElementById('flashcard');
+        
+        // Dynamic Quiz Elements
+        const optionsContainer = document.getElementById('options-container');
+        const feedbackContainer = document.getElementById('feedback-container');
+        const nextBtn = document.getElementById('next-btn');
+
+        // Fetch JSON
+        async function fetchQuizData() {
+            loadingContainer.classList.remove('hidden');
+            errorContainer.classList.add('hidden');
+            quizContainer.classList.add('hidden');
+            resultsContainer.classList.add('hidden');
+            flashcardContainer.classList.add('hidden');
+            emptyState.classList.add('hidden');
+            mainHeader.classList.add('hidden');
+
+            try {
+                const urlWithCacheBust = `${JSON_URL}?t=${new Date().getTime()}`;
+                
+                const response = await fetch(urlWithCacheBust);
+                if (!response.ok) throw new Error(`HTTP Error ${response.status}: Cannot load data.`);
+                
+                const rawData = await response.json();
+                
+                if (rawData[currentSubject]) {
+                    quizData = rawData[currentSubject];
+                } else {
+                    quizData = rawData; // Fallback
+                }
+
+                loadingContainer.classList.add('hidden');
+                mainHeader.classList.remove('hidden');
+                initCourseFlow();
+                
+            } catch (error) {
+                console.error("Failed to load JSON:", error);
+                loadingContainer.classList.add('hidden');
+                errorContainer.classList.remove('hidden');
+                document.getElementById('error-message-text').innerText = `Error: ${error.message}`;
+            }
+        }
+
+        // Initialize Flow
+        function initCourseFlow() {
+            const weeks = Object.keys(quizData);
+            if (weeks.length === 0) {
+                errorContainer.classList.remove('hidden');
+                document.getElementById('error-message-text').innerText = `No weeks found.`;
+                return;
+            }
+            currentWeek = weeks[0];
+            const lessons = Object.keys(quizData[currentWeek]);
+            currentLesson = lessons[0];
+            
+            renderNav();
+            loadContent();
+        }
+
+        function renderNav() {
+            weekNav.innerHTML = '';
+            Object.keys(quizData).forEach(week => {
+                const btn = document.createElement('button');
+                btn.innerText = week;
+                btn.className = `nav-btn whitespace-nowrap px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-semibold rounded-full border border-slate-300 text-slate-600 hover:bg-slate-100 transition-colors ${week === currentWeek ? 'active' : ''}`;
+                btn.onclick = () => selectWeek(week);
+                weekNav.appendChild(btn);
+            });
+            
+            lessonNav.innerHTML = '';
+            if (quizData[currentWeek]) {
+                Object.keys(quizData[currentWeek]).forEach(lesson => {
+                    const btn = document.createElement('button');
+                    btn.innerText = lesson;
+                    btn.className = `lesson-btn whitespace-nowrap px-2 py-2 sm:py-3 text-xs sm:text-sm text-slate-500 hover:text-slate-800 transition-colors ${lesson === currentLesson ? 'active' : ''}`;
+                    btn.onclick = () => selectLesson(lesson);
+                    lessonNav.appendChild(btn);
+                });
+            }
+        }
+
+        function selectWeek(week) {
+            currentWeek = week;
+            currentLesson = Object.keys(quizData[week])[0];
+            renderNav();
+            loadContent();
+        }
+        
+        function selectLesson(lesson) {
+            currentLesson = lesson;
+            renderNav();
+            loadContent();
+        }
+
+        function switchMode(mode) {
+            currentMode = mode;
+            const btnQuiz = document.getElementById('mode-quiz');
+            const btnFc = document.getElementById('mode-flashcards');
+            
+            if (mode === 'quiz') {
+                btnQuiz.className = "flex-1 text-sm sm:text-base font-semibold py-2 rounded-md bg-white shadow-sm text-blue-600 transition-colors";
+                btnFc.className = "flex-1 text-sm sm:text-base font-semibold py-2 rounded-md text-slate-500 hover:text-slate-800 transition-colors";
+            } else {
+                btnFc.className = "flex-1 text-sm sm:text-base font-semibold py-2 rounded-md bg-white shadow-sm text-blue-600 transition-colors";
+                btnQuiz.className = "flex-1 text-sm sm:text-base font-semibold py-2 rounded-md text-slate-500 hover:text-slate-800 transition-colors";
+            }
+            loadContent();
+        }
+
+        function loadContent() {
+            quizContainer.classList.add('hidden');
+            resultsContainer.classList.add('hidden');
+            flashcardContainer.classList.add('hidden');
+            emptyState.classList.add('hidden');
+
+            const content = quizData[currentWeek]?.[currentLesson];
+            if (!content) {
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            if (currentMode === 'quiz') {
+                if (content.quiz && content.quiz.length > 0) {
+                    loadQuiz(content.quiz);
+                } else {
+                    emptyState.classList.remove('hidden');
+                }
+            } else {
+                if (content.flashcards && content.flashcards.length > 0) {
+                    loadFlashcards(content.flashcards);
+                } else {
+                    emptyState.classList.remove('hidden');
+                }
+            }
+        }
+
+        // ==========================================
+        // FLASHCARD LOGIC
+        // ==========================================
+        function loadFlashcards(cards) {
+            currentFlashcards = cards;
+            fcIndex = 0;
+            isFlipped = false;
+            flashcardEl.classList.remove('flipped');
+            
+            document.getElementById('flashcard-topic').innerText = `${currentWeek} | ${currentLesson}`;
+            document.getElementById('fc-total').innerText = currentFlashcards.length;
+            flashcardContainer.classList.remove('hidden');
+            
+            renderCurrentFlashcard();
+        }
+
+        function renderCurrentFlashcard() {
+            const card = currentFlashcards[fcIndex];
+            document.getElementById('fc-current').innerText = fcIndex + 1;
+            
+            if(isFlipped) {
+                flashcardEl.classList.remove('flipped');
+                isFlipped = false;
+                setTimeout(() => updateCardText(card), 300);
+            } else {
+                updateCardText(card);
+            }
+        }
+
+        function updateCardText(card) {
+            document.getElementById('fc-type-front').innerText = card.type || 'Term';
+            document.getElementById('fc-term').innerText = card.term;
+            document.getElementById('fc-meaning').innerText = card.meaning;
+            document.getElementById('fc-desc').innerText = card.desc || '';
+        }
+
+        function flipCard() {
+            isFlipped = !isFlipped;
+            if (isFlipped) flashcardEl.classList.add('flipped');
+            else flashcardEl.classList.remove('flipped');
+        }
+
+        function nextFlashcard() {
+            if (fcIndex < currentFlashcards.length - 1) fcIndex++;
+            else fcIndex = 0;
+            renderCurrentFlashcard();
+        }
+
+        function prevFlashcard() {
+            if (fcIndex > 0) fcIndex--;
+            else fcIndex = currentFlashcards.length - 1;
+            renderCurrentFlashcard();
+        }
+
+        // ==========================================
+        // QUIZ LOGIC (With Translation Hiding)
+        // ==========================================
+        function loadQuiz(questions) {
+            currentQuestions = questions;
+            currentQIndex = 0;
+            score = 0;
+            
+            document.getElementById('quiz-title').innerText = `${currentWeek} | ${currentLesson}`;
+            document.getElementById('total-q-num').innerText = currentQuestions.length;
+            
+            quizContainer.classList.remove('hidden');
+            resultsContainer.classList.add('hidden');
+            renderQuestion();
+        }
+
+        function renderQuestion() {
+            hasAnswered = false;
+            const q = currentQuestions[currentQIndex];
+            
+            document.getElementById('current-q-num').innerText = currentQIndex + 1;
+            
+            let progressPercent = 0;
+            if (currentQuestions.length > 1) {
+                progressPercent = ((currentQIndex) / currentQuestions.length) * 100;
+            } else {
+                progressPercent = currentQIndex === 0 ? 50 : 100;
+            }
+            document.getElementById('progress-bar').style.width = `${progressPercent}%`;
+            
+            // Set Question Text
+            document.getElementById('question-ko').innerText = q.qK || q.qE; // Fallback if no Korean
+            
+            const qEnEl = document.getElementById('question-en');
+            if(q.qE && q.qK && q.qE !== q.qK) {
+                qEnEl.innerText = q.qE;
+                qEnEl.classList.add('hidden'); // Hide English until answered
+                qEnEl.classList.remove('fade-in');
+            } else {
+                qEnEl.classList.add('hidden');
+            }
+            
+            // Render Options
+            optionsContainer.innerHTML = '';
+            q.o.forEach((optText, index) => {
+                const btn = document.createElement('button');
+                btn.className = "option-btn w-full text-left p-3 sm:p-4 rounded-xl border-2 border-slate-200 text-slate-700 bg-white shadow-sm flex items-start gap-2 sm:gap-3 active:scale-[0.98]";
+                
+                let formattedText = `<span class="block font-bold text-slate-900 text-sm sm:text-base">${optText}</span>`;
+                
+                // Parse "Korean Text (English Translation)" format
+                const match = optText.match(/^(.*?)\s*\((.*)\)$/);
+                if (match) {
+                    // Wrap translation in 'option-en hidden' class
+                    formattedText = `<span class="block font-bold text-slate-900 text-sm sm:text-base">${match[1]}</span><span class="option-en hidden block text-xs font-normal text-slate-500 mt-1">${match[2]}</span>`;
+                }
+                
+                const letter = String.fromCharCode(65 + index);
+                btn.innerHTML = `<span class="flex-shrink-0 w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-slate-100 text-slate-600 font-bold flex items-center justify-center border border-slate-200 text-xs sm:text-base mt-0.5">${letter}</span><div class="flex-grow mt-0.5">${formattedText}</div>`;
+                btn.onclick = () => handleAnswer(index);
+                optionsContainer.appendChild(btn);
+            });
+            
+            feedbackContainer.classList.add('hidden');
+            nextBtn.classList.add('hidden');
+        }
+
+        function handleAnswer(selectedIndex) {
+            if (hasAnswered) return;
+            hasAnswered = true;
+            
+            const q = currentQuestions[currentQIndex];
+            const isCorrect = selectedIndex === q.a;
+            
+            if (isCorrect) score++;
+
+            // Reveal English Question
+            const qEnEl = document.getElementById('question-en');
+            if (qEnEl.innerText.trim() !== '') {
+                qEnEl.classList.remove('hidden');
+                qEnEl.classList.add('fade-in');
+            }
+
+            // Reveal Option English Translations and Styles
+            const buttons = optionsContainer.querySelectorAll('button');
+            buttons.forEach((btn, idx) => {
+                btn.disabled = true;
+                
+                const enSpan = btn.querySelector('.option-en');
+                if (enSpan) {
+                    enSpan.classList.remove('hidden');
+                    enSpan.classList.add('fade-in');
+                }
+
+                if (idx === q.a) {
+                    btn.classList.add('correct-reveal');
+                    btn.querySelector('span:first-child').className = "flex-shrink-0 w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-green-500 text-white font-bold flex items-center justify-center text-xs sm:text-base";
+                } else if (idx === selectedIndex && !isCorrect) {
+                    btn.classList.add('selected-wrong');
+                    btn.querySelector('span:first-child').className = "flex-shrink-0 w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-red-500 text-white font-bold flex items-center justify-center text-xs sm:text-base";
+                } else {
+                    btn.classList.add('opacity-50');
+                }
+            });
+
+            // Show Feedback
+            const iconCorrect = `<svg class="w-5 h-5 sm:w-6 sm:h-6 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>`;
+            const iconWrong = `<svg class="w-5 h-5 sm:w-6 sm:h-6 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>`;
+
+            document.getElementById('feedback-icon').innerHTML = isCorrect ? iconCorrect : iconWrong;
+            document.getElementById('feedback-title').innerText = isCorrect ? 'Correct!' : 'Incorrect';
+            document.getElementById('feedback-title').className = isCorrect ? 'font-bold mb-1 sm:mb-2 text-sm sm:text-base text-green-700' : 'font-bold mb-1 sm:mb-2 text-sm sm:text-base text-red-700';
+            
+            feedbackContainer.className = isCorrect
+                ? 'fade-in rounded-xl p-4 sm:p-5 mb-6 sm:mb-8 bg-green-50 border border-green-100'
+                : 'fade-in rounded-xl p-4 sm:p-5 mb-6 sm:mb-8 bg-red-50 border border-red-100';
+                
+            document.getElementById('feedback-ko').innerText = q.eK || '';
+            document.getElementById('feedback-en').innerText = q.eE || '';
+            feedbackContainer.classList.remove('hidden');
+            feedbackContainer.classList.add('fade-in');
+            
+            nextBtn.innerText = (currentQIndex === currentQuestions.length - 1) ? 'View Results' : 'Next Question';
+            nextBtn.classList.remove('hidden');
+        }
+
+        nextBtn.onclick = () => {
+            if (currentQIndex < currentQuestions.length - 1) {
+                currentQIndex++;
+                renderQuestion();
+            } else {
+                showResults();
+            }
+        };
+
+        function showResults() {
+            quizContainer.classList.add('hidden');
+            resultsContainer.classList.remove('hidden');
+            
+            document.getElementById('result-title').innerText = `${currentWeek} - ${currentLesson}`;
+            document.getElementById('final-score').innerText = score;
+            document.getElementById('final-total').innerText = currentQuestions.length;
+
+            const weekKeys = Object.keys(quizData);
+            const lessonKeys = Object.keys(quizData[currentWeek]);
+            
+            let nextLessonIndex = lessonKeys.indexOf(currentLesson) + 1;
+            let nextWeekIndex = weekKeys.indexOf(currentWeek) + 1;
+            
+            const nextLessonBtn = document.getElementById('next-lesson-btn');
+            
+            if (nextLessonIndex < lessonKeys.length) {
+                nextLessonBtn.innerText = "Next Lesson";
+                nextLessonBtn.onclick = () => selectLesson(lessonKeys[nextLessonIndex]);
+                nextLessonBtn.classList.remove('hidden');
+            } else if (nextWeekIndex < weekKeys.length) {
+                nextLessonBtn.innerText = "Next Week";
+                nextLessonBtn.onclick = () => selectWeek(weekKeys[nextWeekIndex]);
+                nextLessonBtn.classList.remove('hidden');
+            } else {
+                nextLessonBtn.classList.add('hidden');
+            }
+        }
+
+        document.getElementById('restart-btn').onclick = () => loadQuiz(currentQuestions);
+        
+        // Start App
+        window.onload = () => {
+            fetchQuizData();
+        };
+    </script>
+</body>
+</html>

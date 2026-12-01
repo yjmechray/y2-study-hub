@@ -1,0 +1,471 @@
+<!-- Created by YJU_Mech_RAY for the Greater Glory and Honor to GOD!!! -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<script>(function(){
+  const LOCAL_MAP = {"urls": {"https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab1_quiz_ox.json": "topik2_Y2_2nd/tab1_quiz_ox.json", "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/main/tab1_quiz_ox.json": "topik2_Y2_2nd/tab1_quiz_ox.json", "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab2_quiz_vocab.json": "topik2_Y2_2nd/tab2_quiz_vocab.json", "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/main/tab2_quiz_vocab.json": "topik2_Y2_2nd/tab2_quiz_vocab.json", "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab3_lesson_vocab.json": "topik2_Y2_2nd/tab3_lesson_vocab.json", "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/main/tab3_lesson_vocab.json": "topik2_Y2_2nd/tab3_lesson_vocab.json", "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab4_lesson_questions.json": "topik2_Y2_2nd/tab4_lesson_questions.json", "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/main/tab4_lesson_questions.json": "topik2_Y2_2nd/tab4_lesson_questions.json", "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab5_writing_cards.json": "topik2_Y2_2nd/tab5_writing_cards.json", "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/main/tab5_writing_cards.json": "topik2_Y2_2nd/tab5_writing_cards.json"}, "files": {"tab1_quiz_ox.json": "topik2_Y2_2nd/tab1_quiz_ox.json", "tab2_quiz_vocab.json": "topik2_Y2_2nd/tab2_quiz_vocab.json", "tab3_lesson_vocab.json": "topik2_Y2_2nd/tab3_lesson_vocab.json", "tab4_lesson_questions.json": "topik2_Y2_2nd/tab4_lesson_questions.json", "tab5_writing_cards.json": "topik2_Y2_2nd/tab5_writing_cards.json"}};
+  const origFetch = window.fetch.bind(window);
+  window.fetch = function(input, init) {
+    try {
+      const raw = typeof input === 'string' ? input : (input && input.url ? input.url : String(input));
+      const clean = raw.split('?')[0].split('#')[0];
+      if (window.parent && window.parent !== window && typeof window.parent.__OFFLINE_HUB_RESOLVE_FETCH__ === 'function') {
+        const synced = window.parent.__OFFLINE_HUB_RESOLVE_FETCH__(clean);
+        if (synced !== null) {
+          return Promise.resolve(new Response(synced, { status: 200, statusText: 'OK', headers: { 'Content-Type': 'application/json; charset=utf-8' } }));
+        }
+      }
+      let key = LOCAL_MAP.urls[clean] || LOCAL_MAP.files[clean.split('/').pop().toLowerCase()];
+      if (key) return origFetch('../data/' + key);
+    } catch (e) {}
+    return origFetch(input, init);
+  };
+})();</script>
+<script src="../vendor/tailwind-3.4.17.js"></script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>MAIA TOPIK II Engine</title>
+
+<style>
+/* Google Fonts removed for instant offline loading */
+#maia-t2-app { font-family:'Noto Sans KR','Inter',sans-serif; background:#f8fafc; color:#0f172a; isolation:isolate; }
+#maia-t2-app .mt2-no-sb::-webkit-scrollbar { display:none; }
+#maia-t2-app .mt2-no-sb { -ms-overflow-style:none; scrollbar-width:none; }
+#maia-t2-app .mt2-mode.active { background:#0f172a; color:#fff; border-color:#0f172a; }
+#maia-t2-app .mt2-wk.active { background:#1d4ed8; color:#fff; border-color:#1d4ed8; }
+#maia-t2-app .mt2-ls.active { border-bottom:3px solid #1d4ed8; color:#1d4ed8; font-weight:800; }
+#maia-t2-app .mt2-opt { transition:all .18s ease; }
+#maia-t2-app .mt2-opt:not(:disabled):hover { border-color:#60a5fa; background:#eff6ff; }
+#maia-t2-app .mt2-opt.ok { border-color:#16a34a; background:#f0fdf4; box-shadow:0 0 0 1px #16a34a; }
+#maia-t2-app .mt2-opt.ng { border-color:#dc2626; background:#fef2f2; }
+#maia-t2-app .mt2-persp { perspective:1200px; }
+#maia-t2-app .mt2-card { position:relative; width:100%; min-height:310px; transition:transform .5s cubic-bezier(.4,0,.2,1); transform-style:preserve-3d; }
+#maia-t2-app .mt2-card.flipped { transform:rotateY(180deg); }
+#maia-t2-app .mt2-face { position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden; border-radius:1rem; }
+#maia-t2-app .mt2-back { transform:rotateY(180deg); }
+</style>
+</head>
+<body class="m-0 p-0 bg-slate-50">
+<div id="maia-t2-app" class="min-h-screen flex flex-col w-full">
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-20 shadow-sm">
+    <div class="max-w-4xl mx-auto px-3 sm:px-6 pt-3 pb-1.5">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center font-black text-sm">韓</div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h1 class="text-sm sm:text-base font-extrabold text-slate-900">전공한국어회화(Ⅱ) — TOPIK II 마스터</h1>
+              <span id="mt2-status" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200">로딩 중</span>
+            </div>
+            <p class="text-[11px] text-slate-500">오현진 교수님 강의 · 한국어 선제시 후 영문 자막/암기 팁 공개</p>
+          </div>
+        </div>
+        <button id="mt2-shuf" type="button" class="text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50">🔀 섞기 (Shuffle)</button>
+      </div>
+      <div id="mt2-modes" class="flex overflow-x-auto mt2-no-sb gap-1.5 pb-2 border-b border-slate-100"></div>
+      <div id="mt2-weeks" class="flex overflow-x-auto mt2-no-sb gap-1.5 py-2"></div>
+      <div id="mt2-lessons" class="flex overflow-x-auto mt2-no-sb gap-4 border-t border-slate-100 pt-1"></div>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-4xl mx-auto w-full px-3 sm:px-6 py-4 sm:py-6">
+    <div id="mt2-banner" class="hidden mb-3 rounded-xl bg-amber-50 border border-amber-200 px-3.5 py-2.5 text-xs text-amber-900 flex justify-between items-center">
+      <span id="mt2-banner-txt"></span>
+      <button id="mt2-banner-x" type="button" class="font-bold px-2">✕</button>
+    </div>
+
+    <!-- QUIZ VIEW (Tabs 1 & 4) -->
+    <section id="mt2-v-quiz" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-7">
+      <div class="flex justify-between items-center mb-3">
+        <span id="mt2-q-tag" class="font-bold text-blue-700 bg-blue-50 border border-blue-200 px-2.5 py-1 rounded-full text-xs"></span>
+        <div class="flex items-center gap-2 text-xs font-semibold text-slate-500">
+          <span>문항 <b id="mt2-q-idx" class="text-slate-900">1</b> / <span id="mt2-q-len">4</span></span>
+          <button id="mt2-q-retry" type="button" class="text-blue-600 underline">다시 풀기</button>
+        </div>
+      </div>
+      <div class="w-full bg-slate-100 rounded-full h-1.5 mb-5"><div id="mt2-q-bar" class="bg-blue-600 h-1.5 rounded-full transition-all" style="width:25%"></div></div>
+
+      <!-- ENLARGED READING PASSAGE AREA -->
+      <div id="mt2-p-box" class="hidden mb-6 rounded-2xl bg-slate-50 border-2 border-slate-300 p-6 sm:p-8 min-h-[160px] sm:min-h-[210px] shadow-inner flex flex-col justify-center">
+        <div class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-extrabold text-blue-800 bg-blue-100/80 border border-blue-200 px-3 py-1 rounded-lg mb-3.5 w-fit">📖 지문 (Reading Passage)</div>
+        <p id="mt2-p-ko" class="text-xl sm:text-2xl font-bold text-slate-900 leading-loose tracking-wide whitespace-pre-line"></p>
+        <p id="mt2-p-en" class="hidden mt-4 pt-4 border-t-2 border-slate-200 text-sm sm:text-lg font-medium text-blue-800 leading-relaxed whitespace-pre-line"></p>
+      </div>
+
+      <div class="mb-5">
+        <div id="mt2-q-inst" class="text-xs font-bold text-blue-600 mb-1"></div>
+        <h2 id="mt2-q-ko" class="text-lg sm:text-2xl font-extrabold text-slate-900 leading-snug"></h2>
+        <div id="mt2-q-en-box" class="hidden mt-2 p-2.5 rounded-lg bg-blue-50/80 border border-blue-100">
+          <p id="mt2-q-en" class="text-xs sm:text-sm font-semibold text-blue-950"></p>
+        </div>
+      </div>
+
+      <div id="mt2-opts" class="space-y-2.5 mb-5"></div>
+
+      <div id="mt2-fb" class="hidden rounded-xl p-4 mb-5 border">
+        <h4 id="mt2-fb-ttl" class="font-extrabold text-sm sm:text-base"></h4>
+        <p id="mt2-fb-ko" class="text-xs sm:text-sm font-bold text-slate-800 mt-1"></p>
+        <p id="mt2-fb-en" class="text-xs text-slate-600 mt-1 leading-relaxed"></p>
+        <div id="mt2-mem-box" class="hidden mt-3 rounded-lg bg-amber-50 border border-amber-200 p-3">
+          <div class="text-xs font-bold text-amber-900 mb-0.5">💡 MAIA 암기 팁 (Memory Tool)</div>
+          <p id="mt2-mem-txt" class="text-xs text-amber-950 leading-relaxed"></p>
+        </div>
+        <div id="mt2-voc-box" class="hidden mt-3 rounded-lg bg-white border border-slate-200 p-3">
+          <div class="text-xs font-bold text-slate-700 mb-1.5">📌 핵심 어휘 정리 (Vocabularies to Remember)</div>
+          <div id="mt2-voc-list" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs"></div>
+        </div>
+      </div>
+
+      <div class="flex justify-between items-center pt-2 border-t border-slate-100">
+        <button id="mt2-q-prev" type="button" class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-semibold text-slate-600 disabled:opacity-40">← 이전</button>
+        <button id="mt2-q-next" type="button" class="hidden bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-5 rounded-xl text-xs sm:text-sm">다음 문항 →</button>
+      </div>
+    </section>
+
+    <!-- FLASHCARD VIEW (Tabs 2, 3, 5) -->
+    <section id="mt2-v-fc" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-7">
+      <div class="flex justify-between items-center mb-3">
+        <span id="mt2-fc-tag" class="font-bold text-indigo-700 bg-indigo-50 border border-indigo-200 px-2.5 py-1 rounded-full text-xs"></span>
+        <span class="text-xs font-semibold text-slate-500">카드 <b id="mt2-fc-idx" class="text-slate-900">1</b> / <span id="mt2-fc-len">1</span></span>
+      </div>
+      <div class="w-full bg-slate-100 rounded-full h-1.5 mb-5"><div id="mt2-fc-bar" class="bg-indigo-600 h-1.5 rounded-full transition-all" style="width:25%"></div></div>
+
+      <div class="mt2-persp mb-5">
+        <div id="mt2-card" class="mt2-card cursor-pointer select-none">
+          <div id="mt2-fc-front" class="mt2-face bg-gradient-to-br from-slate-900 to-blue-950 text-white p-5 sm:p-7 flex flex-col justify-between shadow border border-slate-700">
+            <div class="flex justify-between items-center text-xs">
+              <span id="mt2-fc-ftag" class="font-bold px-2.5 py-0.5 rounded-full bg-white/10 text-blue-200"></span>
+              <span class="text-slate-300">클릭하여 뒤집기 ↻</span>
+            </div>
+            <div class="my-auto py-4 text-center">
+              <div id="mt2-fc-fmain" class="text-2xl sm:text-4xl font-black leading-snug whitespace-pre-line"></div>
+              <p id="mt2-fc-fsub" class="text-xs text-blue-200 mt-2.5 whitespace-pre-line"></p>
+            </div>
+            <div class="flex justify-between items-center pt-2 border-t border-white/10 text-xs">
+              <button id="mt2-hint-btn" type="button" class="hidden px-2.5 py-1 rounded bg-amber-400/20 text-amber-200 border border-amber-300/30">💡 작성 힌트</button>
+              <span id="mt2-hint-txt" class="hidden text-amber-200 ml-2"></span>
+            </div>
+          </div>
+          <div class="mt2-face mt2-back bg-white text-slate-900 p-5 sm:p-6 flex flex-col justify-between shadow border-2 border-indigo-500 overflow-y-auto">
+            <div>
+              <div class="pb-2 border-b border-slate-100">
+                <h3 id="mt2-fc-bko" class="text-lg sm:text-xl font-black text-slate-900 whitespace-pre-line"></h3>
+                <p id="mt2-fc-ben" class="text-xs sm:text-sm font-bold text-indigo-600 mt-0.5 whitespace-pre-line"></p>
+              </div>
+              <div class="mt-2.5 p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <div id="mt2-fc-plbl" class="text-[11px] font-bold text-slate-500 mb-0.5"></div>
+                <p id="mt2-fc-ptxt" class="text-xs sm:text-sm font-bold text-slate-900 whitespace-pre-line"></p>
+                <p id="mt2-fc-pexp" class="text-xs text-slate-600 mt-1 whitespace-pre-line"></p>
+              </div>
+              <div class="mt-2.5 p-3 rounded-xl bg-amber-50 border border-amber-200">
+                <div class="text-xs font-bold text-amber-900 mb-0.5">🧠 기억 팁 (Memory Tool)</div>
+                <p id="mt2-fc-mtxt" class="text-xs text-amber-950 whitespace-pre-line"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-between items-center gap-2">
+        <button id="mt2-fc-prev" type="button" class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-semibold text-slate-700 disabled:opacity-40">← 이전</button>
+        <button id="mt2-fc-flip" type="button" class="px-5 py-2 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-bold">뒤집기 (Flip) ↻</button>
+        <button id="mt2-fc-next" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold">다음 →</button>
+      </div>
+    </section>
+
+    <!-- RESULTS VIEW -->
+    <section id="mt2-v-res" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200 p-6 text-center">
+      <h2 class="text-xl font-black text-slate-900 mb-1">학습 완료! (Section Completed)</h2>
+      <p id="mt2-res-sub" class="text-xs text-slate-500 mb-4"></p>
+      <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 mb-5 inline-block min-w-[160px]">
+        <p class="text-xs text-slate-500">정답률 (Score)</p>
+        <p class="text-3xl font-black text-blue-600"><span id="mt2-res-sc">0</span> / <span id="mt2-res-tot">4</span></p>
+      </div>
+      <div class="flex justify-center gap-2">
+        <button id="mt2-res-re" type="button" class="px-5 py-2.5 rounded-xl border border-slate-300 text-xs font-bold text-slate-700">다시 풀기</button>
+        <button id="mt2-res-nx" type="button" class="px-5 py-2.5 rounded-xl bg-blue-600 text-white text-xs font-bold">다음 강의 →</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="max-w-4xl mx-auto w-full px-4 py-3 text-center text-[11px] text-slate-400 border-t border-slate-200/70">
+    MAIA Midterm Master · Powered for YJU Global U-Class with support from <b>Mobile World Pinoy Telecom (#AlagangSera)</b> & <b>E9pay</b>
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  const BASE = "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/";
+  const TAB_URLS = {
+    quizOX: BASE + "tab1_quiz_ox.json",
+    quizVocab: BASE + "tab2_quiz_vocab.json",
+    lessonVocab: BASE + "tab3_lesson_vocab.json",
+    lessonQuestions: BASE + "tab4_lesson_questions.json",
+    writingCards: BASE + "tab5_writing_cards.json"
+  };
+
+  const MODES = [
+    { id:"quizOX", label:"① 퀴즈 O/X", type:"quiz" },
+    { id:"quizVocab", label:"② 퀴즈 어휘 카드", type:"fc" },
+    { id:"lessonVocab", label:"③ 강의 어휘·관용어", type:"fc" },
+    { id:"lessonQuestions", label:"④ 강의 기출 모의고사", type:"quiz" },
+    { id:"writingCards", label:"⑤ 쓰기 51·52·53번", type:"fc" }
+  ];
+
+  const FALLBACK = {
+    quizOX: { "1주차 (제35회)": { "1강": [
+      { qKo:"1. 의심스럽다 = 신뢰하다", qEn:"doubtful/suspicious = to trust", o:["O (맞다)","X (틀리다)"], a:1, expKo:"정답: X — 반의어 관계입니다.", expEn:"Antonyms! True synonym in Week 6: 의심스럽다 = 수상하다 (O).", mem:"의심스럽다 = 수상하다(O) ≠ 신뢰하다(X)" }
+    ]}},
+    quizVocab: { "1주차 (제35회)": { "1강": [
+      { wordKo:"의심스럽다", pos:"1주차 1강 퀴즈 Q1 · 형용사", meaningEn:"to be doubtful / suspicious", partnerKo:"유의어: 수상하다 ↔ 반의어: 신뢰하다", explainEn:"Uncertain and hard to trust.", mem:"Think: '의심' (doubt) + '-스럽다' (-ful)" }
+    ]}},
+    lessonVocab: { "1주차 (제35회)": { "1강": [
+      { wordKo:"골치(가) 아프다", pos:"1주차 1강 읽기 21번 · 관용어", meaningEn:"to have a headache over a problem", partnerKo:"선택지: ① 골치만 아프고", explainEn:"Troubled by a hard problem.", mem:"'골치' means head/brain!" }
+    ]}},
+    lessonQuestions: { "1주차 (제35회)": { "1강": [
+      { passageKo:"보여 주기 식의 단기적인 정책만으로는 근본적인 문제를 해결하기 어렵다. 따라서 실질적으로 취업률을 높일 수 있는 현실적인 방안이 시급하다.", passageEn:"Short-term policies cannot solve the fundamental problem. Realistic measures to raise the employment rate are urgently needed.", qKo:"다음 글의 중심 생각으로 가장 알맞은 것을 고르십시오.", qEn:"Choose the central thought of the passage.", o:["① 정부는 대책을 이미 마련하고 있다.","② 단기 정책이 호응을 얻고 있다.","③ 취업 눈높이를 낮춰야 한다.","④ 취업률을 높일 수 있는 정부의 실현 가능한 대책이 요구된다."], oEn:["① Trap: already preparing vs needed","② Opposite","③ Unmentioned","④ Correct: 실현 가능한(현실적인) 대책이 요구된다(필요하다)"], a:3, expKo:"정답: ④ — 현실적인 방안 = 실현 가능한 대책, 시급하다 = 요구된다.", expEn:"Matches synonym paraphrase.", mem:"실현 가능한 = 현실적인 | 요구된다 = 필요하다", vocabList:["실현 가능한: feasible","대책: measure","요구되다: required"] }
+    ]}},
+    writingCards: { "1주차 (제35회)": { "1강": [
+      { frontTag:"쓰기 51번 연습", frontMain:"지난번에 가방을 ( ㉠ ) 고맙습니다.\n가방을 언제 ( ㉡ )?", frontSub:"격식체·높임말 표현을 완성하세요.", hintText:"㉠ 빌려주다+-시-+-어서 | ㉡ 돌려 드리다+-(으)면 좋겠습니까?", backKo:"㉠ 빌려 주셔서\n㉡ 돌려 드리면 좋겠습니까", backEn:"㉠ Thank you for lending me the bag.\n㉡ When should I return it?", partnerLabel:"문법 공식", partnerText:"51번 필수: -(스)ㅂ니다/습니까 + 높임말(-시-, 드리다)", partnerExplain:"-어요 체 사용 시 감점!", mem:"감사: -아/어 주셔서 | 질문: 언제 ~드리면 좋겠습니까?" }
+    ]}}
+  };
+
+  let cache = {}, curMode = "quizOX", curData = {}, curWk = "", curLs = "", items = [], idx = 0, sc = 0, answered = false, flipped = false;
+  const $ = (id) => document.getElementById(id);
+
+  async function selectMode(mId) {
+    curMode = mId;
+    $("mt2-status").innerText = "데이터 확인 중...";
+    if (!cache[mId]) {
+      try {
+        const res = await fetch(TAB_URLS[mId] + "?t=" + Date.now());
+        if (!res.ok) throw new Error(res.status);
+        cache[mId] = await res.json();
+        $("mt2-status").innerText = "GitHub 연동됨";
+        $("mt2-banner").classList.add("hidden");
+      } catch (e) {
+        cache[mId] = FALLBACK[mId];
+        $("mt2-status").innerText = "내장 임시 데이터";
+        $("mt2-banner-txt").innerText = `[${mId}] GitHub JSON 확인 필요 (${e.message})`;
+        $("mt2-banner").classList.remove("hidden");
+      }
+    } else {
+      $("mt2-status").innerText = cache[mId] === FALLBACK[mId] ? "내장 임시 데이터" : "GitHub 연동됨";
+    }
+    curData = cache[mId];
+    const wks = Object.keys(curData);
+    if (!curWk || !curData[curWk]) curWk = wks[0];
+    const lss = Object.keys(curData[curWk] || {});
+    if (!curLs || !curData[curWk][curLs]) curLs = lss[0];
+    renderNav();
+    loadItems(false);
+  }
+
+  function renderNav() {
+    $("mt2-modes").innerHTML = "";
+    MODES.forEach(m => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = `mt2-mode whitespace-nowrap px-3 py-1.5 rounded-xl text-xs font-bold border transition ${m.id===curMode?"active":"bg-slate-100 border-slate-200 text-slate-600"}`;
+      b.innerText = m.label;
+      b.onclick = () => selectMode(m.id);
+      $("mt2-modes").appendChild(b);
+    });
+
+    $("mt2-weeks").innerHTML = "";
+    Object.keys(curData).forEach(w => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = `mt2-wk whitespace-nowrap px-3 py-1 text-xs font-bold rounded-full border transition ${w===curWk?"active":"bg-white border-slate-300 text-slate-600"}`;
+      b.innerText = w;
+      b.onclick = () => { curWk = w; curLs = Object.keys(curData[w])[0]; renderNav(); loadItems(false); };
+      $("mt2-weeks").appendChild(b);
+    });
+
+    $("mt2-lessons").innerHTML = "";
+    Object.keys(curData[curWk] || {}).forEach(l => {
+      const arr = curData[curWk][l] || [];
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = `mt2-ls whitespace-nowrap px-2 py-1.5 text-xs transition ${l===curLs?"active":"text-slate-500"}`;
+      b.innerText = `${l} (${arr.length})`;
+      b.onclick = () => { curLs = l; renderNav(); loadItems(false); };
+      $("mt2-lessons").appendChild(b);
+    });
+  }
+
+  function loadItems(shuf) {
+    const raw = (curData[curWk] && curData[curWk][curLs]) || [];
+    items = raw.slice();
+    if (shuf && items.length > 1) items.sort(() => Math.random() - 0.5);
+    idx = 0; sc = 0;
+    $("mt2-v-res").classList.add("hidden");
+    const m = MODES.find(x => x.id === curMode);
+    if (m.type === "quiz") {
+      $("mt2-v-fc").classList.add("hidden");
+      $("mt2-v-quiz").classList.remove("hidden");
+      renderQuiz();
+    } else {
+      $("mt2-v-quiz").classList.add("hidden");
+      $("mt2-v-fc").classList.remove("hidden");
+      renderFc();
+    }
+  }
+
+  function renderQuiz() {
+    answered = false;
+    const it = items[idx];
+    $("mt2-q-tag").innerText = `${curWk} · ${curLs}`;
+    $("mt2-q-idx").innerText = idx + 1;
+    $("mt2-q-len").innerText = items.length;
+    $("mt2-q-bar").style.width = `${((idx+1)/items.length)*100}%`;
+
+    if (it.passageKo) {
+      $("mt2-p-box").classList.remove("hidden");
+      $("mt2-p-ko").innerText = it.passageKo;
+      $("mt2-p-en").innerText = it.passageEn || "";
+      $("mt2-p-en").classList.add("hidden");
+    } else $("mt2-p-box").classList.add("hidden");
+
+    $("mt2-q-inst").innerText = curMode==="quizOX" ? "다음 어휘 관계(= 유의어, <-> 반의어)가 맞으면 O, 틀리면 X를 고르십시오." : "지문을 읽고 가장 알맞은 정답을 고르십시오.";
+    $("mt2-q-ko").innerText = it.qKo;
+    $("mt2-q-en").innerText = it.qEn || "";
+    $("mt2-q-en-box").classList.add("hidden");
+
+    $("mt2-opts").innerHTML = "";
+    (it.o || ["O (맞다)","X (틀리다)"]).forEach((opt, i) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "mt2-opt w-full text-left p-3.5 sm:p-4 rounded-xl border-2 border-slate-200 bg-white flex items-start gap-2.5";
+      const sub = (it.oEn && it.oEn[i]) ? `<span class="mt2-sub hidden block text-xs sm:text-sm text-blue-700 mt-1.5 pt-1.5 border-t border-slate-100">${it.oEn[i]}</span>` : "";
+      b.innerHTML = `<span class="w-6 h-6 rounded-full bg-slate-100 text-slate-700 font-bold flex items-center justify-center text-xs shrink-0 mt-0.5">${curMode==="quizOX"?(i===0?"O":"X"):i+1}</span><div class="flex-grow"><span class="font-bold text-slate-900 text-sm sm:text-lg">${opt}</span>${sub}</div>`;
+      b.onclick = () => answerQuiz(i);
+      $("mt2-opts").appendChild(b);
+    });
+    $("mt2-fb").classList.add("hidden");
+    $("mt2-q-next").classList.add("hidden");
+    $("mt2-q-prev").disabled = idx === 0;
+  }
+
+  function answerQuiz(sel) {
+    if (answered) return;
+    answered = true;
+    const it = items[idx], ok = sel === it.a;
+    if (ok) sc++;
+    if (it.qEn) $("mt2-q-en-box").classList.remove("hidden");
+    if (it.passageKo && it.passageEn) $("mt2-p-en").classList.remove("hidden");
+
+    $("mt2-opts").querySelectorAll("button").forEach((b, i) => {
+      b.disabled = true;
+      const s = b.querySelector(".mt2-sub");
+      if (s) s.classList.remove("hidden");
+      if (i === it.a) b.classList.add("ok");
+      else if (i === sel) b.classList.add("ng");
+      else b.classList.add("opacity-60");
+    });
+
+    const fb = $("mt2-fb");
+    fb.className = `rounded-xl p-4 mb-5 border ${ok?"bg-emerald-50/70 border-emerald-200":"bg-red-50/70 border-red-200"}`;
+    $("mt2-fb-ttl").innerText = ok ? "정답입니다! (Correct!)" : "오답입니다 — 영문 해석과 해설을 확인하세요!";
+    $("mt2-fb-ttl").className = `font-extrabold text-sm sm:text-base ${ok?"text-emerald-800":"text-red-800"}`;
+    $("mt2-fb-ko").innerText = it.expKo || "";
+    $("mt2-fb-en").innerText = it.expEn || "";
+
+    if (it.mem) { $("mt2-mem-box").classList.remove("hidden"); $("mt2-mem-txt").innerText = it.mem; }
+    else $("mt2-mem-box").classList.add("hidden");
+
+    if (it.vocabList && it.vocabList.length) {
+      $("mt2-voc-box").classList.remove("hidden");
+      $("mt2-voc-list").innerHTML = it.vocabList.map(v => `<div class="p-1.5 rounded bg-slate-50 border border-slate-200">• ${v}</div>`).join("");
+    } else $("mt2-voc-box").classList.add("hidden");
+
+    fb.classList.remove("hidden");
+    $("mt2-q-next").innerText = idx === items.length - 1 ? "결과 보기" : "다음 문항 →";
+    $("mt2-q-next").classList.remove("hidden");
+  }
+
+  function renderFc() {
+    flipped = false;
+    $("mt2-card").classList.remove("flipped");
+    const c = items[idx];
+    const modeLabel = curMode === "quizVocab" ? "퀴즈 어휘 카드" : (curMode === "lessonVocab" ? "강의 어휘·관용어" : "쓰기 51·52·53번");
+    $("mt2-fc-tag").innerText = `[${modeLabel}] ${curWk} · ${curLs}`;
+    $("mt2-fc-idx").innerText = idx + 1;
+    $("mt2-fc-len").innerText = items.length;
+    $("mt2-fc-bar").style.width = `${((idx+1)/items.length)*100}%`;
+    $("mt2-hint-txt").classList.add("hidden");
+
+    const frontFace = $("mt2-fc-front");
+    if (curMode === "quizVocab") {
+      frontFace.className = "mt2-face bg-gradient-to-br from-slate-900 to-blue-950 text-white p-5 sm:p-7 flex flex-col justify-between shadow border border-slate-700";
+    } else if (curMode === "lessonVocab") {
+      frontFace.className = "mt2-face bg-gradient-to-br from-indigo-950 to-purple-950 text-white p-5 sm:p-7 flex flex-col justify-between shadow border border-indigo-700";
+    } else {
+      frontFace.className = "mt2-face bg-gradient-to-br from-slate-900 to-emerald-950 text-white p-5 sm:p-7 flex flex-col justify-between shadow border border-emerald-700";
+    }
+
+    if (curMode === "writingCards") {
+      $("mt2-fc-ftag").innerText = c.frontTag || "쓰기 카드";
+      $("mt2-fc-fmain").className = "text-base sm:text-xl font-bold leading-relaxed text-left whitespace-pre-line bg-white/5 p-4 rounded-xl";
+      $("mt2-fc-fmain").innerText = c.frontMain;
+      $("mt2-fc-fsub").innerText = c.frontSub || "";
+      if (c.hintText) { $("mt2-hint-btn").classList.remove("hidden"); $("mt2-hint-txt").innerText = c.hintText; }
+      else $("mt2-hint-btn").classList.add("hidden");
+      $("mt2-fc-bko").innerText = c.backKo;
+      $("mt2-fc-ben").innerText = c.backEn;
+      $("mt2-fc-plbl").innerText = c.partnerLabel || "채점 공식";
+      $("mt2-fc-ptxt").innerText = c.partnerText || "";
+      $("mt2-fc-pexp").innerText = c.partnerExplain || "";
+      $("mt2-fc-mtxt").innerText = c.mem || "";
+    } else {
+      $("mt2-hint-btn").classList.add("hidden");
+      $("mt2-fc-ftag").innerText = c.pos || (curMode === "quizVocab" ? "퀴즈 시험 어휘" : "강의 독해·관용어");
+      $("mt2-fc-fmain").className = "text-2xl sm:text-4xl font-black text-center";
+      $("mt2-fc-fmain").innerText = c.wordKo;
+      $("mt2-fc-fsub").innerText = curMode === "quizVocab" ? "주간 O/X 퀴즈 출제 어휘 — 클릭하여 뜻·짝꿍 어휘 확인!" : "강의 지문·관용어·신문기사 어휘 — 클릭하여 뜻·암기 팁 확인!";
+      $("mt2-fc-bko").innerText = c.wordKo;
+      $("mt2-fc-ben").innerText = c.meaningEn;
+      $("mt2-fc-plbl").innerText = curMode === "quizVocab" ? "퀴즈 유의어(=) · 반의어(<->) 파트너" : "강의 문맥 · 기출 패러프레이징";
+      $("mt2-fc-ptxt").innerText = c.partnerKo || "";
+      $("mt2-fc-pexp").innerText = c.explainEn || "";
+      $("mt2-fc-mtxt").innerText = c.mem || "";
+    }
+    $("mt2-fc-prev").disabled = idx === 0;
+  }
+
+  $("mt2-q-next").onclick = () => {
+    if (idx < items.length - 1) { idx++; renderQuiz(); }
+    else {
+      $("mt2-v-quiz").classList.add("hidden");
+      $("mt2-v-res").classList.remove("hidden");
+      $("mt2-res-sub").innerText = `${curWk} ${curLs}`;
+      $("mt2-res-sc").innerText = sc;
+      $("mt2-res-tot").innerText = items.length;
+    }
+  };
+  $("mt2-q-prev").onclick = () => { if (idx > 0) { idx--; renderQuiz(); } };
+  $("mt2-q-retry").onclick = () => renderQuiz();
+  $("mt2-card").onclick = () => { flipped = !flipped; $("mt2-card").classList.toggle("flipped", flipped); };
+  $("mt2-fc-flip").onclick = () => $("mt2-card").click();
+  $("mt2-hint-btn").onclick = (e) => { e.stopPropagation(); $("mt2-hint-txt").classList.toggle("hidden"); };
+  $("mt2-fc-prev").onclick = () => { if (idx > 0) { idx--; renderFc(); } };
+  $("mt2-fc-next").onclick = () => { idx = (idx < items.length - 1) ? idx + 1 : 0; renderFc(); };
+  $("mt2-shuf").onclick = () => loadItems(true);
+  $("mt2-res-re").onclick = () => loadItems(false);
+  $("mt2-res-nx").onclick = () => {
+    const wks = Object.keys(curData), lss = Object.keys(curData[curWk]);
+    const nl = lss.indexOf(curLs) + 1, nw = wks.indexOf(curWk) + 1;
+    if (nl < lss.length) curLs = lss[nl];
+    else if (nw < wks.length) { curWk = wks[nw]; curLs = Object.keys(curData[curWk])[0]; }
+    else { curWk = wks[0]; curLs = Object.keys(curData[curWk])[0]; }
+    renderNav(); loadItems(false);
+  };
+  $("mt2-banner-x").onclick = () => $("mt2-banner").classList.add("hidden");
+
+  selectMode("quizOX");
+})();
+</script>
+</body>
+</html>

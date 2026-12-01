@@ -1,0 +1,1058 @@
+{
+"1주차 (제35회)": {
+"1강": [
+{
+"wordKo": "의심스럽다",
+"pos": "1주차 1강 퀴즈 Q1 · 형용사",
+"meaningEn": "to be doubtful / suspicious / questionable",
+"partnerKo": "유의어(O): 수상하다 (6주차 2강)\n반의어(X): 신뢰하다 (1주차 1강)",
+"explainEn": "Describes something uncertain or questionable that cannot be easily believed.",
+"mem": "Think: '의심' (doubt) + '-스럽다' (-ful) = doubtful/suspicious! In Week 1, '의심스럽다 = 신뢰하다' is FALSE (X), whereas in Week 6, '의심스럽다 = 수상하다' is TRUE (O)!"
+},
+{
+"wordKo": "신뢰하다",
+"pos": "1주차 1강 퀴즈 Q1 · 동사",
+"meaningEn": "to trust / have faith in / rely on",
+"partnerKo": "유의어(O): 믿다\n반의어(X): 의심하다 / 의심스럽다",
+"explainEn": "To firmly believe in and rely on someone or something ('독자에게 신뢰를 주는').",
+"mem": "'신뢰' means trust/credibility (= 믿다, to believe). Trust (신뢰하다) is the exact opposite of doubt (의심스럽다)!"
+},
+{
+"wordKo": "붐비다",
+"pos": "1주차 1강 퀴즈 Q2 · 동사",
+"meaningEn": "to be crowded / congested / packed with people",
+"partnerKo": "퀴즈 유의어: 인파가 많다 (=)\n반의어: 한산하다 (quiet/uncrowded)",
+"explainEn": "Native Korean verb describing a space packed with many people moving around.",
+"mem": "Picture a subway station or market packed with people bumping into each other: '붐비다' (crowded) = '인파가 많다' (large crowd)!"
+},
+{
+"wordKo": "인파가 많다",
+"pos": "1주차 1강 퀴즈 Q2 · 구(Phrase)",
+"meaningEn": "to have a large crowd of people",
+"partnerKo": "퀴즈 유의어: 붐비다 (=)",
+"explainEn": "'인파' literally means 'human waves' (a large crowd of people).",
+"mem": "Break down '인파': '인' (person) + '파' (wave) = waves of people! When there are many waves of people (인파가 많다), the place is crowded (붐비다)!"
+},
+{
+"wordKo": "비록",
+"pos": "1주차 1강 퀴즈 Q3 · 부사",
+"meaningEn": "even though / although / even if",
+"partnerKo": "퀴즈 유의어: 아무리 그렇게 해도 (=)\n짝꿍 어미: -더라도, -지만, -(으)나",
+"explainEn": "Concessive adverb used before '-더라도' or '-지만' to mean 'no matter how much it is so'.",
+"mem": "Whenever you see '비록' (even though) at the start of a clause, translate it as '아무리 그렇게 해도' (no matter how much it is so)!"
+},
+{
+"wordKo": "아무리 그렇게 해도",
+"pos": "1주차 1강 퀴즈 Q3 · 관용구",
+"meaningEn": "no matter how much one does so / even if it is so",
+"partnerKo": "퀴즈 유의어: 비록 (=)",
+"explainEn": "Expanded Korean definition explaining the concessive adverb '비록'.",
+"mem": "'아무리' (no matter how much) + '그렇게 해도' (even if you do so) = the exact definition of the adverb '비록' (even though)!"
+},
+{
+"wordKo": "유연하다",
+"pos": "1주차 1강 퀴즈 Q4 · 형용사",
+"meaningEn": "to be flexible / supple / adaptable",
+"partnerKo": "퀴즈 반의어: 뻣뻣하다 (<->)\n유의어: 부드럽다",
+"explainEn": "Describes a body/material that bends smoothly or thinking that adapts flexibly.",
+"mem": "Think of a yoga gymnast: their body and thinking are flexible and bendable (유연하다), which is the opposite (<->) of stiff/rigid (뻣뻣하다)!"
+},
+{
+"wordKo": "뻣뻣하다",
+"pos": "1주차 1강 퀴즈 Q4 · 형용사",
+"meaningEn": "to be stiff / rigid / unbending",
+"partnerKo": "퀴즈 반의어: 유연하다 (<->)",
+"explainEn": "Describes something physically stiff and hard to bend, or an unyielding attitude.",
+"mem": "Think of a stiff neck or frozen board that refuses to bend: '뻣뻣하다' (stiff/rigid) ↔ '유연하다' (flexible)!"
+}
+],
+"2강": [
+{
+"wordKo": "참신하다",
+"pos": "1주차 2강 퀴즈 Q1 · 형용사",
+"meaningEn": "to be fresh / novel / original",
+"partnerKo": "퀴즈 유의어: 새롭다 (=)\n반의어: 진부하다 / 식상하다 (2주차 1강)",
+"explainEn": "Used when an idea, design, or method is refreshingly new and original.",
+"mem": "A '참신한 아이디어' (novel/original idea) is a brand-new (새롭다) idea! (Opposite in Week 2: 진부하다 = 식상하다 [stale/cliché])."
+},
+{
+"wordKo": "새롭다",
+"pos": "1주차 2강 퀴즈 Q1 · 형용사",
+"meaningEn": "to be new / fresh",
+"partnerKo": "퀴즈 유의어: 참신하다 (=)",
+"explainEn": "Native Korean adjective meaning new or fresh.",
+"mem": "Everyday word '새롭다' (new) pairs with academic word '참신하다' (novel/fresh)!"
+},
+{
+"wordKo": "애매하다",
+"pos": "1주차 2강 퀴즈 Q2 · 형용사",
+"meaningEn": "to be vague / ambiguous / unclear",
+"partnerKo": "퀴즈 유의어: 모호하다 (=)\n반의어: 분명하다 / 명확하다",
+"explainEn": "Describes a boundary, standard, or attitude that is not clear or definite.",
+"mem": "Koreans combine '애매하다' and '모호하다' into one single 4-syllable word: '애매모호하다' (vague and ambiguous)!"
+},
+{
+"wordKo": "모호하다",
+"pos": "1주차 2강 퀴즈 Q2 · 형용사",
+"meaningEn": "to be obscure / ambiguous / indistinct",
+"partnerKo": "퀴즈 유의어: 애매하다 (=)\n반의어: 뚜렷하다 / 명확하다",
+"explainEn": "Means indistinct and hard to define clearly; pairs directly with '애매하다'.",
+"mem": "Remember the twin pair: '애매하다 = 모호하다' (both mean blurry, vague, and not clear)!"
+},
+{
+"wordKo": "견고하다",
+"pos": "1주차 2강 퀴즈 Q3 · 형용사",
+"meaningEn": "to be solid / firm / sturdy / strong",
+"partnerKo": "퀴즈 유의어: 튼튼하다 (=)",
+"explainEn": "Describes structures, buildings, or organizations that are strongly built and do not collapse easily.",
+"mem": "Picture a fortress wall or steel bridge: '견고하다' (solidly built) = '튼튼하다' (strong and sturdy so it won't collapse)!"
+},
+{
+"wordKo": "튼튼하다",
+"pos": "1주차 2강 퀴즈 Q3 · 형용사",
+"meaningEn": "to be strong / sturdy / durable",
+"partnerKo": "퀴즈 유의어: 견고하다 (=)\n반의어: 약하다 / 부실하다",
+"explainEn": "Everyday Korean adjective meaning strong, sturdy, and durable.",
+"mem": "Strong bones, strong bridges, strong buildings: '튼튼하다' (native word) = '견고하다' (Sino-Korean word)!"
+},
+{
+"wordKo": "단단하다",
+"pos": "1주차 2강 퀴즈 Q4 · 형용사",
+"meaningEn": "to be hard / solid / firm",
+"partnerKo": "퀴즈 유의어: 딱딱하다 (=)\n반의어: 부드럽다 / 말랑말랑하다",
+"explainEn": "Describes an object whose texture or substance is hard and compact (like a hard eraser or rock).",
+"mem": "Appears in both Week 1 Quiz and Week 5 Eraser passage! A hard ink-eraser is '단단하다 = 딱딱하다' (hard/firm), opposite of '부드럽다' (soft)!"
+},
+{
+"wordKo": "딱딱하다",
+"pos": "1주차 2강 퀴즈 Q4 · 형용사",
+"meaningEn": "to be hard / stiff / rigid",
+"partnerKo": "퀴즈 유의어: 단단하다 (=)\n반의어: 부드럽다",
+"explainEn": "Describes physical hardness on the surface or an overly formal/stiff atmosphere.",
+"mem": "Hard like a rock or ice to the touch: '딱딱하다' = '단단하다' (hard/solid)!"
+}
+]
+},
+"2주차 (제36회)": {
+"1강": [
+{
+"wordKo": "진부하다",
+"pos": "2주차 1강 퀴즈 Q1 · 형용사",
+"meaningEn": "to be trite / hackneyed / cliché / stale",
+"partnerKo": "퀴즈 유의어: 식상하다 (=)\n반의어: 참신하다 / 새롭다 (1주차 2강)",
+"explainEn": "Describes stories, expressions, or ideas that are old, overused, and unoriginal.",
+"mem": "An overused movie plot is '진부하다' (trite/cliché) = '식상하다' (stale/fed up with). Exact opposite of Week 1's '참신하다 = 새롭다'!"
+},
+{
+"wordKo": "식상하다",
+"pos": "2주차 1강 퀴즈 Q1 · 형용사/동사",
+"meaningEn": "to be fed up with / stale / tired of",
+"partnerKo": "퀴즈 유의어: 진부하다 (=)\n반의어: 참신하다",
+"explainEn": "Originally means tired of eating the same food repeatedly; used for overused, boring ideas.",
+"mem": "'식' (eat) + '상' (spoiled/hurt): getting sick of eating the same old dish over and over = stale and trite ('진부하다')!"
+},
+{
+"wordKo": "합리적이다",
+"pos": "2주차 1강 퀴즈 Q2 · 형용사",
+"meaningEn": "to be rational / reasonable / logical",
+"partnerKo": "퀴즈 유의어: 이치에 맞다 (=)\n반의어: 비합리적이다 / 불합리하다",
+"explainEn": "Conforming to logic, reason, and common sense ('합리적인 소비').",
+"mem": "Break down the syllables: '합' (fit/match = 맞다) + '리' (reason/logic = 이치) → '합리적이다' literally translates to '이치에 맞다'!"
+},
+{
+"wordKo": "이치에 맞다",
+"pos": "2주차 1강 퀴즈 Q2 · 구(Phrase)",
+"meaningEn": "to conform to reason / make logical sense",
+"partnerKo": "퀴즈 유의어: 합리적이다 (=)",
+"explainEn": "'이치' means reason or logic; '이치에 맞다' is the literal Korean definition of '합리적이다'.",
+"mem": "'이치' means logic/reason. When an argument conforms to logic ('이치에 맞다'), it is rational ('합리적이다')!"
+},
+{
+"wordKo": "비합리적이다",
+"pos": "2주차 1강 퀴즈 Q3 · 형용사",
+"meaningEn": "to be irrational / illogical",
+"partnerKo": "퀴즈 유의어: 불합리하다 (=)\n반의어: 합리적이다",
+"explainEn": "Prefix '비(非 - not)' + '합리적' = not conforming to reason or logic.",
+"mem": "Both '비-' (non-) and '불-' (un-/irr-) are negative prefixes attached to '합리' (rational). So '비합리적이다 = 불합리하다'!"
+},
+{
+"wordKo": "불합리하다",
+"pos": "2주차 1강 퀴즈 Q3 · 형용사",
+"meaningEn": "to be unreasonable / irrational / absurd",
+"partnerKo": "퀴즈 유의어: 비합리적이다 (=)",
+"explainEn": "Prefix '불(不 - not)' + '합리하다' = unreasonable or illogical.",
+"mem": "Unreasonable rules or decisions that don't make sense: '불합리하다 = 비합리적이다'!"
+},
+{
+"wordKo": "부당하다",
+"pos": "2주차 1강 퀴즈 Q4 · 형용사",
+"meaningEn": "to be unjust / unfair / wrongful",
+"partnerKo": "퀴즈 유의어: 옳지 않다 (=)\n반의어: 정당하다 (just/fair)",
+"explainEn": "Going against fairness, justice, or moral principles ('부당한 해고/대우').",
+"mem": "'부' (not) + '당' (proper/fair): unfair treatment or wrongful dismissal is '부당하다' = '옳지 않다' (not right)!"
+},
+{
+"wordKo": "옳지 않다",
+"pos": "2주차 1강 퀴즈 Q4 · 구(Phrase)",
+"meaningEn": "to not be right / to be wrong or unfair",
+"partnerKo": "퀴즈 유의어: 부당하다 (=)",
+"explainEn": "Plain Korean expression meaning not right or improper, matching '부당하다'.",
+"mem": "'옳다' means right/proper, so '옳지 않다' means not right = unjust/unfair ('부당하다')!"
+}
+],
+"2강": [
+{
+"wordKo": "정교하다",
+"pos": "2주차 2강 퀴즈 Q1 · 형용사",
+"meaningEn": "to be elaborate / delicate / finely crafted",
+"partnerKo": "퀴즈 유의어: 세밀하다 (=)",
+"explainEn": "Describes machinery, craftsmanship, or plans that are intricate and finely detailed.",
+"mem": "Think of a precision CNC-machined gear or Swiss watch: '정교하다' (elaborately crafted) = '세밀하다' (finely detailed)!"
+},
+{
+"wordKo": "세밀하다",
+"pos": "2주차 2강 퀴즈 Q1 · 형용사",
+"meaningEn": "to be detailed / meticulous / fine",
+"partnerKo": "퀴즈 유의어: 정교하다 (=)",
+"explainEn": "Very small and detailed ('세밀한 관찰', '정교하고 세밀한 작업').",
+"mem": "'세' (fine/thin) + '밀' (dense/close) = paying attention to tiny details ('세밀하다' = '정교하다')!"
+},
+{
+"wordKo": "타당하다",
+"pos": "2주차 2강 퀴즈 Q2 · 형용사",
+"meaningEn": "to be valid / sound / reasonable",
+"partnerKo": "퀴즈 유의어: 근거가 있다 (=)",
+"explainEn": "Describes an argument, claim, or opinion that is logically sound and well-founded.",
+"mem": "When is a claim or opinion valid ('타당하다')? When it is backed by solid evidence/grounds ('근거가 있다')!"
+},
+{
+"wordKo": "근거가 있다",
+"pos": "2주차 2강 퀴즈 Q2 · 구(Phrase)",
+"meaningEn": "to have a basis / to be well-grounded",
+"partnerKo": "퀴즈 유의어: 타당하다 (=)\n반의어: 근거가 없다 / 터무니없다",
+"explainEn": "Having logical evidence or a foundation supporting a claim ('타당하다').",
+"mem": "'근거' means basis/evidence/grounds. Having a solid basis ('근거가 있다') makes an argument valid ('타당하다')!"
+},
+{
+"wordKo": "성립하다",
+"pos": "2주차 2강 퀴즈 Q3 · 동사",
+"meaningEn": "to be established / formed / concluded",
+"partnerKo": "퀴즈 유의어: 성사되다 (=)\n반의어: 무산되다 (Q4)",
+"explainEn": "For a contract, deal, theory, or organization to be successfully formed and established.",
+"mem": "Both '성립하다' and '성사되다' start with '성' (achieve/succeed, like 성공)! A contract or deal is successfully established!"
+},
+{
+"wordKo": "성사되다",
+"pos": "2주차 2강 퀴즈 Q3 · 동사",
+"meaningEn": "to be accomplished / successfully concluded",
+"partnerKo": "퀴즈 유의어: 성립하다 (=)\n반의어: 무산되다 / 실패하다 (Q4)",
+"explainEn": "Literally 'the matter(사) is achieved(성)'; a meeting, deal, or negotiation succeeds.",
+"mem": "When a business negotiation or meeting comes through successfully: '성사되다 = 성립하다' (opposite of '무산되다' [fall through])!"
+},
+{
+"wordKo": "무산되다",
+"pos": "2주차 2강 퀴즈 Q4 · 동사",
+"meaningEn": "to fall through / come to nothing / be aborted",
+"partnerKo": "퀴즈 유의어: 실패하다 (=)\n반의어: 성립하다 / 성사되다 (Q3)",
+"explainEn": "Literally 'scatter like mist(무산)'; a planned negotiation or project falls through completely.",
+"mem": "'무산' literally means vanishing like fog/mist on a mountain. When a plan vanishes into thin air ('무산되다'), it fails ('실패하다')!"
+},
+{
+"wordKo": "실패하다",
+"pos": "2주차 2강 퀴즈 Q4 · 동사",
+"meaningEn": "to fail",
+"partnerKo": "퀴즈 유의어: 무산되다 (=)\n반의어: 성공하다 / 성사되다",
+"explainEn": "To fail to achieve a planned goal or negotiation ('무산되다').",
+"mem": "When a project or negotiation falls through ('무산되다'), it fails ('실패하다')!"
+}
+]
+},
+"3주차 (제37회)": {
+"1강": [
+{
+"wordKo": "단절하다",
+"pos": "3주차 1강 퀴즈 Q1 · 동사",
+"meaningEn": "to sever / cut off / disconnect",
+"partnerKo": "퀴즈 유의어: 끊다 (=)",
+"explainEn": "To completely cut off relationships, dialogue ('대화가 단절되다'), or exchange.",
+"mem": "Both syllables in '단절' mean 'to cut.' Severing ties or dialogue ('단절하다') = cutting it off ('끊다')!"
+},
+{
+"wordKo": "끊다",
+"pos": "3주차 1강 퀴즈 Q1 · 동사",
+"meaningEn": "to cut off / sever / stop",
+"partnerKo": "퀴즈 유의어: 단절하다 (=)\n반의어: 잇다 / 연결하다",
+"explainEn": "Native Korean verb meaning to cut or sever a connection, habit, or relationship.",
+"mem": "Cutting off contact or a relationship ('연락을 끊다') = '단절하다' (to sever/disconnect)!"
+},
+{
+"wordKo": "출간하다",
+"pos": "3주차 1강 퀴즈 Q2 · 동사",
+"meaningEn": "to publish (a book or magazine)",
+"partnerKo": "퀴즈 유의어: 발행하다 (=) / 출판하다",
+"explainEn": "To print and release a book or periodical to the public.",
+"mem": "Publishing a new book or magazine: '출간하다' = '발행하다' (both mean to publish/issue print media)!"
+},
+{
+"wordKo": "발행하다",
+"pos": "3주차 1강 퀴즈 Q2 · 동사",
+"meaningEn": "to issue / publish (books, newspapers, currency, vouchers)",
+"partnerKo": "퀴즈 유의어: 출간하다 (=)",
+"explainEn": "To print and distribute publications, newspapers, or official tickets/vouchers.",
+"mem": "Issuing/publishing a magazine, newspaper, or book: '발행하다' = '출간하다'!"
+},
+{
+"wordKo": "개정하다",
+"pos": "3주차 1강 퀴즈 Q3 · 동사",
+"meaningEn": "to revise / amend (a law, rule, or textbook)",
+"partnerKo": "퀴즈 유의어: 고치다 (=)\n비교: 제정하다(만들다) / 폐지하다(없애다)",
+"explainEn": "To officially correct and update the contents of a law, constitution, or regulation.",
+"mem": "When the government fixes/amends a LAW or RULE ('법을 고치다'), the formal verb is '개정하다'!"
+},
+{
+"wordKo": "고치다",
+"pos": "3주차 1강 Q3 & 6주차 2강 Q3 · 동사",
+"meaningEn": "to fix / revise / amend / repair",
+"partnerKo": "법·규칙을 고치다 = 개정하다 (3주차 1강)\n기계·물건을 고치다 = 수리하다 (6주차 2강)",
+"explainEn": "Crucial native verb tested TWICE in quizzes: '개정하다' (amend laws) and '수리하다' (repair objects)!",
+"mem": "Tested TWICE! Fixing a LAW/RULE = '개정하다' (Week 3). Fixing a BROKEN MACHINE = '수리하다' (Week 6)!"
+},
+{
+"wordKo": "폐지하다",
+"pos": "3주차 1강 퀴즈 Q4 · 동사",
+"meaningEn": "to abolish / repeal / do away with",
+"partnerKo": "퀴즈 유의어: 없애다 (=)",
+"explainEn": "To completely cancel and eliminate an existing law, system, or regulation.",
+"mem": "Compare Q3 & Q4: Amending/fixing a law = '개정하다 (고치다)'. Abolishing/eliminating a law completely = '폐지하다 (없애다)'!"
+},
+{
+"wordKo": "없애다",
+"pos": "3주차 1강 퀴즈 Q4 · 동사",
+"meaningEn": "to eliminate / get rid of / remove",
+"partnerKo": "퀴즈 유의어: 폐지하다 (=)",
+"explainEn": "Native Korean verb meaning to eliminate or remove completely.",
+"mem": "Getting rid of an old rule or system completely ('없애다') = abolishing it ('폐지하다')!"
+}
+],
+"2강": [
+{
+"wordKo": "채택하다",
+"pos": "3주차 2강 퀴즈 Q1 · 동사",
+"meaningEn": "to adopt / select (an opinion, proposal, or policy)",
+"partnerKo": "퀴즈 유의어: 받아들이다 (=)\n반의어: 일축하다 = 받아들이지 않다 (6주차 1강)",
+"explainEn": "To choose and accept an idea, recommendation, or policy for implementation.",
+"mem": "Adopting a proposal or idea ('채택하다') = accepting it ('받아들이다'). Opposite in Week 6: '일축하다 = 받아들이지 않다' (reject flatly)!"
+},
+{
+"wordKo": "받아들이다",
+"pos": "3주차 2강 퀴즈 Q1 · 동사",
+"meaningEn": "to accept / take in / adopt",
+"partnerKo": "퀴즈 유의어: 채택하다 (=) / 수용하다",
+"explainEn": "Native compound verb meaning to accept or adopt someone's opinion or proposal.",
+"mem": "'받다' (receive) + '들이다' (bring in) = to accept/adopt ('채택하다')!"
+},
+{
+"wordKo": "폐기하다",
+"pos": "3주차 2강 퀴즈 Q2 · 동사",
+"meaningEn": "to discard / scrap / dispose of",
+"partnerKo": "퀴즈 유의어: 버리다 (=)",
+"explainEn": "To throw away or destroy unusable items, confidential documents, or expired food.",
+"mem": "Trash/waste is called '폐기물'. So '폐기하다' (scrap/dispose of waste or old documents) = '버리다' (throw away)!"
+},
+{
+"wordKo": "버리다",
+"pos": "3주차 2강 퀴즈 Q2 · 동사",
+"meaningEn": "to throw away / discard",
+"partnerKo": "퀴즈 유의어: 폐기하다 (=)",
+"explainEn": "Native Korean verb meaning to throw away or dispose of.",
+"mem": "Throwing away unusable items or documents ('버리다') = disposing of/scrapping them ('폐기하다')!"
+},
+{
+"wordKo": "대체하다",
+"pos": "3주차 2강 퀴즈 Q3 · 동사",
+"meaningEn": "to substitute / replace with another",
+"partnerKo": "퀴즈 유의어: 대신하다 (=)",
+"explainEn": "To replace an existing item, resource, or person with another ('대체 에너지', '대체 휴일').",
+"mem": "Both start with '대' (in place of)! '대체 에너지' (alternative/replacement energy) replaces ('대신하다') fossil fuels!"
+},
+{
+"wordKo": "대신하다",
+"pos": "3주차 2강 퀴즈 Q3 · 동사",
+"meaningEn": "to replace / take the place of",
+"partnerKo": "퀴즈 유의어: 대체하다 (=)",
+"explainEn": "To act in place of or replace something else.",
+"mem": "Taking the place of something else ('대신하다') = substituting/replacing it ('대체하다')!"
+},
+{
+"wordKo": "유지하다",
+"pos": "3주차 2강 퀴즈 Q4 · 동사",
+"meaningEn": "to maintain / keep in its current state",
+"partnerKo": "퀴즈 유의어: 보존하다 (=)\n강의 설명: 그대로 계속 똑같이 하다 (2주차 가위바위보)",
+"explainEn": "To keep a state, order, or choice unchanged over time.",
+"mem": "In the rock-paper-scissors passage, the winner keeps their choice as is ('유지하다') = preserves/maintains it ('보존하다')!"
+},
+{
+"wordKo": "보존하다",
+"pos": "3주차 2강 퀴즈 Q4 · 동사",
+"meaningEn": "to preserve / conserve",
+"partnerKo": "퀴즈 유의어: 유지하다 (=)",
+"explainEn": "To protect and keep nature, cultural heritage, or a state intact.",
+"mem": "Preserving nature or maintaining an existing state without losing it: '보존하다 = 유지하다'!"
+}
+]
+},
+"4주차 (제41회)": {
+"1강": [
+{
+"wordKo": "전환하다",
+"pos": "4주차 1강 퀴즈 Q1 · 동사",
+"meaningEn": "to convert / switch / shift (direction, mood, or policy)",
+"partnerKo": "퀴즈 유의어: 바꾸다 (=)\n반의어: 고수하다 = 지키다 (Q2)",
+"explainEn": "To shift or change a direction, atmosphere ('기분 전환'), or system into another.",
+"mem": "Think of '기분 전환' (changing/refreshing your mood): '전환하다' (switch/convert) = '바꾸다' (change)!"
+},
+{
+"wordKo": "바꾸다",
+"pos": "4주차 1강 퀴즈 Q1 · 동사",
+"meaningEn": "to change / switch / turn into",
+"partnerKo": "퀴즈 유의어: 전환하다 (=)",
+"explainEn": "Native Korean verb meaning to change or switch.",
+"mem": "Switching direction, mood, or policy ('바꾸다') = '전환하다'!"
+},
+{
+"wordKo": "고수하다",
+"pos": "4주차 1강 퀴즈 Q2 · 동사",
+"meaningEn": "to adhere to / stick fast to / hold on to",
+"partnerKo": "퀴즈 유의어: 지키다 (=)\n반의어: 전환하다 = 바꾸다 (Q1)",
+"explainEn": "To firmly keep an existing principle, traditional method, or stance without changing it.",
+"mem": "Contrast Q1 & Q2: '전환하다 = 바꾸다' (switch/change) vs. '고수하다 = 지키다' (stubbornly stick to and keep the traditional way)!"
+},
+{
+"wordKo": "지키다",
+"pos": "4주차 1강 퀴즈 Q2 · 동사",
+"meaningEn": "to keep / protect / abide by",
+"partnerKo": "퀴즈 유의어: 고수하다 (=)",
+"explainEn": "Native Korean verb meaning to keep or protect a rule, promise, or traditional way.",
+"mem": "Keeping and protecting a principle or traditional method without changing it ('지키다') = '고수하다'!"
+},
+{
+"wordKo": "확산하다",
+"pos": "4주차 1강 퀴즈 Q3 · 동사",
+"meaningEn": "to spread / diffuse / proliferate",
+"partnerKo": "퀴즈 유의어: 퍼지다 (=)\n반의어: 수렴하다 = 모이다 (Q4)",
+"explainEn": "For news, trends, culture, or viruses to spread out widely.",
+"mem": "When rumors, K-pop, or viruses spread OUTWARD everywhere: '확산하다' = '퍼지다' (spread out)!"
+},
+{
+"wordKo": "퍼지다",
+"pos": "4주차 1강 퀴즈 Q3 · 동사",
+"meaningEn": "to spread out",
+"partnerKo": "퀴즈 유의어: 확산하다 (=)",
+"explainEn": "Native Korean verb meaning to spread widely across an area or society.",
+"mem": "Spreading out widely across society ('퍼지다') = '확산하다'!"
+},
+{
+"wordKo": "수렴하다",
+"pos": "4주차 1강 퀴즈 Q4 · 동사",
+"meaningEn": "to converge / collect / gather (opinions or lines)",
+"partnerKo": "퀴즈 유의어: 모이다 (=) / 모으다\n반의어: 확산하다 = 퍼지다 (Q3)",
+"explainEn": "For various opinions or rays/lines to come together to one point ('여론/의견을 수렴하다').",
+"mem": "Contrast Q3 & Q4 directions: '확산하다 = 퍼지다' (spread OUTWARD) vs. '수렴하다 = 모이다' (opinions gather/converge INWARD to one point)!"
+},
+{
+"wordKo": "모이다",
+"pos": "4주차 1강 퀴즈 Q4 · 동사",
+"meaningEn": "to gather / come together",
+"partnerKo": "퀴즈 유의어: 수렴하다 (=)",
+"explainEn": "Native Korean verb meaning to come together in one place.",
+"mem": "When many people's opinions come together in one place ('모이다'), they converge ('수렴하다')!"
+}
+],
+"2강": [
+{
+"wordKo": "촉진하다",
+"pos": "4주차 2강 퀴즈 Q1 · 동사",
+"meaningEn": "to promote / accelerate / spur / hasten",
+"partnerKo": "퀴즈 유의어: 앞당기다 (=)\n반의어: 억제하다 = 막다 (Q2) / 보류하다 = 미루다 (Q4)",
+"explainEn": "To urge and speed up a process, growth, or development so it happens faster.",
+"mem": "Accelerating/speeding up a process ('촉진하다') = pulling the schedule forward so it happens sooner ('앞당기다')!"
+},
+{
+"wordKo": "앞당기다",
+"pos": "4주차 2강 퀴즈 Q1 · 동사",
+"meaningEn": "to move up (a date/time) / hasten / bring forward",
+"partnerKo": "퀴즈 유의어: 촉진하다 (=)\n반의어: 미루다 / 보류하다 (Q4)",
+"explainEn": "Native compound verb meaning to pull a scheduled time or completion forward.",
+"mem": "Literally '앞' (front) + '당기다' (pull) = pull a date forward so it happens faster ('촉진하다')!"
+},
+{
+"wordKo": "억제하다",
+"pos": "4주차 2강 퀴즈 Q2 · 동사",
+"meaningEn": "to suppress / curb / restrain / hold back",
+"partnerKo": "퀴즈 유의어: 막다 (=)\n반의어: 촉진하다 (Q1)",
+"explainEn": "To press down and prevent emotions, inflation, or growth from rising excessively.",
+"mem": "Contrast Q1 & Q2: '촉진하다 = 앞당기다' (accelerate/speed up) vs. '억제하다 = 막다' (suppress/block from rising)!"
+},
+{
+"wordKo": "막다",
+"pos": "4주차 2강 퀴즈 Q2 · 동사",
+"meaningEn": "to block / prevent / stop / hold back",
+"partnerKo": "퀴즈 유의어: 억제하다 (=)",
+"explainEn": "Native Korean verb meaning to block, stop, or hold back an undesirable phenomenon.",
+"mem": "Holding back or blocking anger, disease, or price increases ('막다') = suppressing/curbing it ('억제하다')!"
+},
+{
+"wordKo": "권장하다",
+"pos": "4주차 2강 퀴즈 Q3 · 동사",
+"meaningEn": "to encourage / recommend (a good practice)",
+"partnerKo": "퀴즈 유의어: 권고하다 (=)",
+"explainEn": "To encourage and promote a positive activity such as reading or energy saving ('권장 도서').",
+"mem": "Both '권장하다' and '권고하다' start with '권-' (to recommend/encourage)! Encouraging a good practice = officially recommending it!"
+},
+{
+"wordKo": "권고하다",
+"pos": "4주차 2강 퀴즈 Q3 · 동사",
+"meaningEn": "to advise / recommend officially",
+"partnerKo": "퀴즈 유의어: 권장하다 (=)",
+"explainEn": "To officially advise or recommend someone or an institution to take a certain action.",
+"mem": "Twin '권-' verbs in Week 4 Lecture 2 Q3: '권장하다 = 권고하다' (both mean to recommend/encourage)!"
+},
+{
+"wordKo": "보류하다",
+"pos": "4주차 2강 퀴즈 Q4 · 동사",
+"meaningEn": "to put on hold / defer / withhold / postpone",
+"partnerKo": "퀴즈 유의어: 미루다 (=) / 연기하다\n반의어: 앞당기다 (Q1)",
+"explainEn": "To hold off on making a decision or executing a plan until later.",
+"mem": "Putting a decision on hold for later ('보류하다') = postponing/putting it off ('미루다')! (Opposite of Q1 '앞당기다' [move up])."
+},
+{
+"wordKo": "미루다",
+"pos": "4주차 2강 퀴즈 Q4 · 동사",
+"meaningEn": "to postpone / put off / delay",
+"partnerKo": "퀴즈 유의어: 보류하다 (=) / 연기하다\n반의어: 앞당기다 (Q1)",
+"explainEn": "Native Korean verb meaning to push a schedule, task, or decision to a later time.",
+"mem": "Pushing a task or decision to tomorrow ('미루다') = deferring/putting it on hold ('보류하다')!"
+}
+]
+},
+"5주차 (제47회)": {
+"1강": [
+{
+"wordKo": "보장하다",
+"pos": "5주차 1강 퀴즈 Q1 · 동사",
+"meaningEn": "to guarantee / ensure / secure",
+"partnerKo": "퀴즈 유의어: 책임을 지다 (=)",
+"explainEn": "To ensure and bear responsibility so that rights, safety, or product quality is protected.",
+"mem": "When a company guarantees ('보장하다') product quality or worker safety, they take full responsibility for it ('책임을 지다')!"
+},
+{
+"wordKo": "책임을 지다",
+"pos": "5주차 1강 퀴즈 Q1 · 구(Phrase)",
+"meaningEn": "to take responsibility for / guarantee",
+"partnerKo": "퀴즈 유의어: 보장하다 (=) / 맡다 (8주차 1강)",
+"explainEn": "To bear responsibility for ensuring an outcome or duty.",
+"mem": "Tested in TWO weeks: Week 5 '보장하다 = 책임을 지다' (guarantee) and Week 8 '책임지다 = 맡다' (take charge of)!"
+},
+{
+"wordKo": "금지하다",
+"pos": "5주차 1강 퀴즈 Q2 · 동사",
+"meaningEn": "to prohibit / ban / forbid",
+"partnerKo": "퀴즈 유의어: 못 하게 하다 (=)\n반의어: 허용하다 / 허락하다",
+"explainEn": "To forbid an action by law or rule ('주차 금지', '출입 금지').",
+"mem": "'금지하다' (prohibit/ban, like 주차 금지 = No Parking) literally means 'not allowing people to do it' ('못 하게 하다')!"
+},
+{
+"wordKo": "못 하게 하다",
+"pos": "5주차 1강 퀴즈 Q2 · 구(Phrase)",
+"meaningEn": "to not allow to do / stop from doing",
+"partnerKo": "퀴즈 유의어: 금지하다 (=)",
+"explainEn": "Plain Korean causative negation explaining '금지하다'.",
+"mem": "'못 하게 하다' (make someone unable to do it / forbid doing it) = '금지하다' (prohibit/ban)!"
+},
+{
+"wordKo": "안도하다",
+"pos": "5주차 1강 퀴즈 Q3 · 동사",
+"meaningEn": "to feel relieved (after escaping worry or danger)",
+"partnerKo": "퀴즈 유의어: 안심하다 (=)\n반의어: 불안해하다 / 걱정하다",
+"explainEn": "Frequently used in Reading Q21-22 character feeling questions ('안도의 한숨을 쉬다').",
+"mem": "Both '안도하다' and '안심하다' start with '안' (peaceful/safe)! Breathing a sigh of relief ('안도하다') = feeling relieved at heart ('안심하다')!"
+},
+{
+"wordKo": "안심하다",
+"pos": "5주차 1강 퀴즈 Q3 · 동사",
+"meaningEn": "to feel relieved / rest assured / feel at ease",
+"partnerKo": "퀴즈 유의어: 안도하다 (=)",
+"explainEn": "Literally 'peaceful(안) heart(심)'; letting go of worry.",
+"mem": "'안' (peaceful) + '심' (heart/mind) = feeling at ease and relieved ('안도하다') after a crisis passes!"
+},
+{
+"wordKo": "상징하다",
+"pos": "5주차 1강 퀴즈 Q4 · 동사",
+"meaningEn": "to symbolize",
+"partnerKo": "퀴즈 유의어: 대표하다 (=)",
+"explainEn": "To represent an abstract concept or group through a concrete symbol.",
+"mem": "A dove symbolizes ('상징하다') peace = it represents/stands for ('대표하다') peace!"
+},
+{
+"wordKo": "대표하다",
+"pos": "5주차 1강 퀴즈 Q4 · 동사",
+"meaningEn": "to represent / stand for",
+"partnerKo": "퀴즈 유의어: 상징하다 (=)",
+"explainEn": "To stand for or represent an entire group, nation, or characteristic.",
+"mem": "Representing a country or idea ('대표하다') = symbolizing it ('상징하다')!"
+}
+],
+"2강": [
+{
+"wordKo": "강조하다",
+"pos": "5주차 2강 퀴즈 Q1 · 동사",
+"meaningEn": "to emphasize / stress",
+"partnerKo": "퀴즈 유의어: 부각하다 (=)",
+"explainEn": "To stress or highlight the importance of a point strongly.",
+"mem": "Emphasizing a key point strongly ('강조하다') = highlighting it so it stands out prominently ('부각하다')!"
+},
+{
+"wordKo": "부각하다",
+"pos": "5주차 2강 퀴즈 Q1 · 동사",
+"meaningEn": "to highlight / bring into relief / make stand out",
+"partnerKo": "퀴즈 유의어: 강조하다 (=)",
+"explainEn": "To make a specific feature or issue stand out prominently to the audience.",
+"mem": "Making a strength or issue stand out sharply like a 3D carving ('부각하다') = emphasizing it ('강조하다')!"
+},
+{
+"wordKo": "간접적이다",
+"pos": "5주차 2강 퀴즈 Q2 · 형용사",
+"meaningEn": "to be indirect",
+"partnerKo": "퀴즈 유의어: 직접적이지 않다 (=)\n반의어: 직접적이다",
+"explainEn": "Happening or communicated through an intermediate step rather than directly.",
+"mem": "Simple logic equation: '간접적이다' (indirect) = NOT ('-이지 않다') + direct ('직접적')!"
+},
+{
+"wordKo": "직접적이지 않다",
+"pos": "5주차 2강 퀴즈 Q2 · 구(Phrase)",
+"meaningEn": "to not be direct (= indirect)",
+"partnerKo": "퀴즈 유의어: 간접적이다 (=)",
+"explainEn": "Negating '직접적이다' with '-지 않다' produces the exact meaning of '간접적이다'.",
+"mem": "Remember Week 3 Lecture 1: a coach should NOT say direct ('직접적인') words about mistakes—Instead, be indirect ('직접적이지 않다 = 간접적이다')!"
+},
+{
+"wordKo": "보편적이다",
+"pos": "5주차 2강 퀴즈 Q3 · 형용사",
+"meaningEn": "to be universal / common to all",
+"partnerKo": "퀴즈 유의어: 일반적이다 (=)\n반의어: 특수하다 / 특별하다 (Q4)",
+"explainEn": "Applicable broadly across all people or society rather than limited exceptions.",
+"mem": "Something universal that applies to everyone across society ('보편적이다') = something general/common ('일반적이다')!"
+},
+{
+"wordKo": "일반적이다",
+"pos": "5주차 2강 퀴즈 Q3 · 형용사",
+"meaningEn": "to be general / common / widespread",
+"partnerKo": "퀴즈 유의어: 보편적이다 (=)\n반의어: 특수하다 / 특별하다 (Q4)",
+"explainEn": "Commonly seen and generally accepted across a whole group.",
+"mem": "Contrast Q3 & Q4: '보편적이다 = 일반적이다' (universal/general) ↔ '특수하다 = 특별하다' (special/particular)!"
+},
+{
+"wordKo": "특수하다",
+"pos": "5주차 2강 퀴즈 Q4 · 형용사",
+"meaningEn": "to be special / particular / distinct",
+"partnerKo": "퀴즈 유의어: 특별하다 (=)\n반의어: 보편적이다 / 일반적이다 (Q3)",
+"explainEn": "Distinct from ordinary things ('특수한 물질을 넣어 단단하게 만든 지우개' in Week 5 Lecture 2).",
+"mem": "Both start with '특-' (special)! In the Week 5 Eraser passage, '특수한 물질' (special substance added to hard erasers) = '특별한 물질'!"
+},
+{
+"wordKo": "특별하다",
+"pos": "5주차 2강 퀴즈 Q4 · 형용사",
+"meaningEn": "to be special / extraordinary",
+"partnerKo": "퀴즈 유의어: 특수하다 (=)",
+"explainEn": "Not ordinary; special and distinct.",
+"mem": "Twin '특-' adjectives in Week 5 Lecture 2 Q4: '특수하다 = 특별하다' (special/particular)!"
+}
+]
+},
+"6주차 (제52회)": {
+"1강": [
+{
+"wordKo": "유사하다",
+"pos": "6주차 1강 퀴즈 Q1 · 형용사",
+"meaningEn": "to be similar / alike",
+"partnerKo": "퀴즈 유의어: 비슷하다 (=)\n반의어: 상이하다 = 다르다 (Q2)",
+"explainEn": "Sino-Korean adjective used in academic passages to mean similar or alike.",
+"mem": "'유사하다' is the formal academic word for '비슷하다' (similar/alike)! Opposite of Q2 '상이하다' (different)."
+},
+{
+"wordKo": "비슷하다",
+"pos": "6주차 1강 퀴즈 Q1 · 형용사",
+"meaningEn": "to be similar",
+"partnerKo": "퀴즈 유의어: 유사하다 (=)",
+"explainEn": "Everyday adjective meaning similar or nearly the same.",
+"mem": "Everyday word '비슷하다' (similar) = academic word '유사하다'!"
+},
+{
+"wordKo": "상이하다",
+"pos": "6주차 1강 퀴즈 Q2 · 형용사",
+"meaningEn": "to be different / disparate",
+"partnerKo": "퀴즈 유의어: 다르다 (=)\n반의어: 유사하다 = 비슷하다 (Q1)",
+"explainEn": "Formal Sino-Korean word ('서로 상 相' + '다를 이 異') meaning mutually different.",
+"mem": "Watch out for Q1 vs. Q2! '유사하다 = 비슷하다' (similar) ↔ '상이하다 = 다르다' (different). Don't confuse '유사' and '상이'!"
+},
+{
+"wordKo": "다르다",
+"pos": "6주차 1강 퀴즈 Q2 · 형용사",
+"meaningEn": "to be different",
+"partnerKo": "퀴즈 유의어: 상이하다 (=)",
+"explainEn": "Native Korean adjective meaning different.",
+"mem": "Everyday word '다르다' (different) = formal academic word '상이하다'!"
+},
+{
+"wordKo": "모순되다",
+"pos": "6주차 1강 퀴즈 Q3 · 동사",
+"meaningEn": "to be contradictory / paradoxical / inconsistent",
+"partnerKo": "퀴즈 유의어: 앞뒤가 맞지 않다 (=)",
+"explainEn": "Originates from the Chinese story of an all-piercing spear ('모') and all-blocking shield ('순').",
+"mem": "'모순' comes from the tale of an unstoppable spear (모) vs. an unbreakable shield (순)—a logical contradiction where front and back don't match ('앞뒤가 맞지 않다')!"
+},
+{
+"wordKo": "앞뒤가 맞지 않다",
+"pos": "6주차 1강 퀴즈 Q3 · 관용구",
+"meaningEn": "front and back do not match / to be logically inconsistent",
+"partnerKo": "퀴즈 유의어: 모순되다 (=)",
+"explainEn": "Idiomatic Korean phrase meaning two statements contradict each other.",
+"mem": "Literally 'front (앞) and back (뒤) do not match (맞지 않다)' = to be logically contradictory ('모순되다')!"
+},
+{
+"wordKo": "일축하다",
+"pos": "6주차 1강 퀴즈 Q4 · 동사",
+"meaningEn": "to reject flatly / dismiss out of hand",
+"partnerKo": "퀴즈 유의어: 받아들이지 않다 (=) / 거절하다\n반의어: 채택하다 = 받아들이다 (3주차 2강)",
+"explainEn": "To flatly dismiss a rumor, demand, or proposal with a single stroke.",
+"mem": "Exact opposite of Week 3 '채택하다 = 받아들이다' (adopt/accept)! '일축하다' means to flatly dismiss and NOT accept ('받아들이지 않다')!"
+},
+{
+"wordKo": "받아들이지 않다",
+"pos": "6주차 1강 퀴즈 Q4 · 구(Phrase)",
+"meaningEn": "to not accept / to reject",
+"partnerKo": "퀴즈 유의어: 일축하다 (=)",
+"explainEn": "Refusing to accept an offer, claim, or demand.",
+"mem": "Accept ('받아들이다') = '채택하다' (Week 3). NOT accept ('받아들이지 않다') = '일축하다' (Week 6)!"
+}
+],
+"2강": [
+{
+"wordKo": "수상하다",
+"pos": "6주차 2강 퀴즈 Q1 · 형용사",
+"meaningEn": "to be suspicious / fishy / questionable",
+"partnerKo": "퀴즈 유의어: 의심스럽다 (=)",
+"explainEn": "Describes strange behavior or a situation that arouses suspicion.",
+"mem": "A '수상한 사람' is a suspicious/fishy person whose behavior makes you doubtful ('의심스럽다')!"
+},
+{
+"wordKo": "의심스럽다 (6주차 재등장)",
+"pos": "6주차 2강 퀴즈 Q1 · 형용사",
+"meaningEn": "to be doubtful / suspicious",
+"partnerKo": "6주차 2강: 의심스럽다 = 수상하다 (O)\n1주차 1강: 의심스럽다 = 신뢰하다 (X)",
+"explainEn": "Appeared twice in quizzes! False with '신뢰하다' in Week 1, True with '수상하다' in Week 6.",
+"mem": "The #1 Midterm Cross-Week Pair! Week 1 '의심스럽다 = 신뢰하다' is FALSE (X), whereas Week 6 '의심스럽다 = 수상하다' is TRUE (O)!"
+},
+{
+"wordKo": "불평하다",
+"pos": "6주차 2강 퀴즈 Q2 · 동사",
+"meaningEn": "to complain / express dissatisfaction",
+"partnerKo": "퀴즈 유의어: 투덜거리다 (=)",
+"explainEn": "To speak out about dissatisfaction or unfairness.",
+"mem": "Complaining out loud when dissatisfied ('불평하다') = grumbling/muttering complaints ('투덜거리다')!"
+},
+{
+"wordKo": "투덜거리다",
+"pos": "6주차 2강 퀴즈 Q2 · 동사",
+"meaningEn": "to grumble / mutter complaints",
+"partnerKo": "퀴즈 유의어: 불평하다 (=)",
+"explainEn": "Native Korean verb meaning to grumble or mutter in a dissatisfied voice.",
+"mem": "Muttering and grumbling under your breath because you're unhappy ('투덜거리다') = complaining ('불평하다')!"
+},
+{
+"wordKo": "수리하다",
+"pos": "6주차 2강 퀴즈 Q3 · 동사",
+"meaningEn": "to repair / mend (broken machinery, vehicles, or facilities)",
+"partnerKo": "퀴즈 유의어: 고치다 (=)",
+"explainEn": "To fix broken equipment, cars, computers, or buildings.",
+"mem": "Remember the 2 meanings of '고치다' (to fix): Fix a broken machine/facility = '수리하다' (Week 6). Fix/amend a law = '개정하다' (Week 3)!"
+},
+{
+"wordKo": "고치다 (물건·기계)",
+"pos": "6주차 2강 퀴즈 Q3 · 동사",
+"meaningEn": "to fix / repair",
+"partnerKo": "퀴즈 유의어: 수리하다 (=)",
+"explainEn": "Native Korean verb matching '수리하다' when the object is a broken item.",
+"mem": "Native verb '고치다' (fix) = '수리하다' (repair a machine, Week 6) AND '개정하다' (amend a law, Week 3)!"
+},
+{
+"wordKo": "대답하다",
+"pos": "6주차 2강 퀴즈 Q4 · 동사",
+"meaningEn": "to answer / reply",
+"partnerKo": "퀴즈 유의어: 답변하다 (=)",
+"explainEn": "To reply when called or asked a question.",
+"mem": "Both contain '답' (answer)! Everyday '대답하다' (answer/reply) = formal '답변하다' (respond to a question)!"
+},
+{
+"wordKo": "답변하다",
+"pos": "6주차 2강 퀴즈 Q4 · 동사",
+"meaningEn": "to answer / respond (formally to an inquiry)",
+"partnerKo": "퀴즈 유의어: 대답하다 (=)",
+"explainEn": "Formal Sino-Korean synonym of '대답하다', often used in Q&A, customer service, or interviews.",
+"mem": "Used in formal Q&A and notices ('답변해 주십시오'): '답변하다' = '대답하다' (to answer/reply)!"
+}
+]
+},
+"7주차 (제60회)": {
+"1강": [
+{
+"wordKo": "이해하다",
+"pos": "7주차 1강 퀴즈 Q1 · 동사",
+"meaningEn": "to understand / comprehend",
+"partnerKo": "퀴즈 유의어: 알아듣다 (=)",
+"explainEn": "To grasp the meaning of words, a situation, or someone's feelings.",
+"mem": "Understanding what the professor or speaker says ('이해하다') = '알아듣다' (hear and understand)!"
+},
+{
+"wordKo": "알아듣다",
+"pos": "7주차 1강 퀴즈 Q1 · 동사",
+"meaningEn": "to understand (what is said) / comprehend",
+"partnerKo": "퀴즈 유의어: 이해하다 (=)",
+"explainEn": "Native compound verb ('알다' + '듣다') meaning to hear and understand.",
+"mem": "Literally combines '알다' (know) + '듣다' (hear) = to hear and understand ('이해하다')!"
+},
+{
+"wordKo": "예측하다",
+"pos": "7주차 1강 퀴즈 Q2 · 동사",
+"meaningEn": "to predict / forecast",
+"partnerKo": "퀴즈 유의어: 예상하다 (=)",
+"explainEn": "To forecast or estimate a future event or trend based on data.",
+"mem": "Both '예측하다' and '예상하다' start with '예-' (beforehand/in advance)! Predicting the future = expecting/anticipating it!"
+},
+{
+"wordKo": "예상하다",
+"pos": "7주차 1강 퀴즈 Q2 · 동사",
+"meaningEn": "to expect / anticipate / forecast",
+"partnerKo": "퀴즈 유의어: 예측하다 (=)",
+"explainEn": "To anticipate or expect what will happen ahead of time.",
+"mem": "Twin '예-' verbs in Week 7 Lecture 1 Q2: '예측하다 = 예상하다' (predict = expect/forecast)!"
+},
+{
+"wordKo": "증가하다",
+"pos": "7주차 1강 퀴즈 Q3 · 동사",
+"meaningEn": "to increase / grow in number or quantity",
+"partnerKo": "퀴즈 유의어: 늘어나다 (=)\n반의어: 감소하다 = 줄어들다",
+"explainEn": "Core verb for TOPIK II Writing Q53 (Graph Analysis) and Reading data passages.",
+"mem": "Must-know for Writing Q53 Graphs: Arrow UP (↑) is '증가하다 = 늘어나다' (increase). Arrow DOWN (↓) is '감소하다 = 줄어들다' (decrease)!"
+},
+{
+"wordKo": "늘어나다",
+"pos": "7주차 1강 퀴즈 Q3 · 동사",
+"meaningEn": "to increase / grow / lengthen",
+"partnerKo": "퀴즈 유의어: 증가하다 (=)",
+"explainEn": "Native Korean verb meaning to grow in number, amount, or length.",
+"mem": "When the number of students or survey respondents goes UP: native verb '늘어나다' = Sino-Korean verb '증가하다'!"
+},
+{
+"wordKo": "배제하다",
+"pos": "7주차 1강 퀴즈 Q4 · 동사",
+"meaningEn": "to exclude / rule out",
+"partnerKo": "퀴즈 유의어: 제외하다 (=)\n반의어: 포함하다 (to include)",
+"explainEn": "To push aside and rule out an option, person, or bias.",
+"mem": "Both '배제하다' and '제외하다' contain the syllable '제' (remove/exclude)! Ruling out a possibility = excluding it from the list!"
+},
+{
+"wordKo": "제외하다",
+"pos": "7주차 1강 퀴즈 Q4 · 동사",
+"meaningEn": "to exclude / leave out / except",
+"partnerKo": "퀴즈 유의어: 배제하다 (=)",
+"explainEn": "To leave out or except from a group or calculation ('주말을 제외하고').",
+"mem": "Leaving something out of a group ('제외하다') = excluding/ruling it out ('배제하다')! (Opposite: '포함하다' [include])."
+}
+],
+"2강": [
+{
+"wordKo": "참가하다",
+"pos": "7주차 2강 퀴즈 Q1 · 동사",
+"meaningEn": "to participate / enter (an event, contest, or meeting)",
+"partnerKo": "퀴즈 유의어: 참여하다 (=)",
+"explainEn": "To join or enter a competition, festival, or official event.",
+"mem": "Both start with '참-' (join/take part)! Entering an event ('참가하다') = participating in class activities ('참여하다')!"
+},
+{
+"wordKo": "참여하다",
+"pos": "7주차 2강 퀴즈 Q1 · 동사",
+"meaningEn": "to participate / take part in",
+"partnerKo": "퀴즈 유의어: 참가하다 (=)",
+"explainEn": "Appears in Week 7 Lecture 2 reading passage: '열의를 갖고 참여하는 학생들이 많아진다'.",
+"mem": "From the Week 7 Game Class passage: students participate ('참여하다 = 참가하다') with enthusiasm ('열의')!"
+},
+{
+"wordKo": "끝나다",
+"pos": "7주차 2강 퀴즈 Q2 · 동사",
+"meaningEn": "to end / finish",
+"partnerKo": "퀴즈 유의어: 마치다 (=)\n반의어: 시작하다",
+"explainEn": "Native Korean verb meaning an event, work, or class comes to an end.",
+"mem": "When a semester or class comes to an end ('끝나다') = you finish/conclude it ('마치다')!"
+},
+{
+"wordKo": "마치다",
+"pos": "7주차 2강 퀴즈 Q2 · 동사",
+"meaningEn": "to finish / conclude / complete",
+"partnerKo": "퀴즈 유의어: 끝나다 (=) / 끝내다",
+"explainEn": "Used in 1주차 1강 Writing 51번 ('이번에 공부를 마치고 다음 주에 고향으로 돌아갑니다').",
+"mem": "Remember Writing Q51 in Week 1: '이번에 공부를 마치고' (After finishing my studies this time) → '마치다 = 끝나다'!"
+},
+{
+"wordKo": "거절하다",
+"pos": "7주차 2강 퀴즈 Q3 · 동사",
+"meaningEn": "to refuse / turn down / reject",
+"partnerKo": "퀴즈 유의어: 사양하다 (=) / 일축하다(단호히 거절)",
+"explainEn": "To refuse a request, proposal, or invitation.",
+"mem": "Turning down a request ('거절하다') = politely declining an offer or favor ('사양하다')!"
+},
+{
+"wordKo": "사양하다",
+"pos": "7주차 2강 퀴즈 Q3 · 동사",
+"meaningEn": "to decline politely / modestly refuse",
+"partnerKo": "퀴즈 유의어: 거절하다 (=)",
+"explainEn": "To politely decline an offer, gift, or compliment out of modesty.",
+"mem": "'사양하다' means to politely say 'No thank you' and decline an offer = '거절하다' (refuse/turn down)!"
+},
+{
+"wordKo": "관리하다",
+"pos": "7주차 2강 퀴즈 Q4 · 동사",
+"meaningEn": "to manage / look after / administer",
+"partnerKo": "퀴즈 유의어: 감독하다 (=)",
+"explainEn": "To take charge of facilities, affairs, or personnel and maintain them properly.",
+"mem": "Managing a facility or team ('관리하다') = supervising and overseeing the site like a director/coach ('감독하다')!"
+},
+{
+"wordKo": "감독하다",
+"pos": "7주차 2강 퀴즈 Q4 · 동사",
+"meaningEn": "to supervise / oversee / direct",
+"partnerKo": "퀴즈 유의어: 관리하다 (=)",
+"explainEn": "To oversee and direct work or people so that rules and goals are met.",
+"mem": "A coach or movie director is called a '감독'. So '감독하다' (supervise/direct) = '관리하다' (manage)!"
+}
+]
+},
+"8주차 (중간고사 총정리)": {
+"1강": [
+{
+"wordKo": "공지하다",
+"pos": "8주차 1강 퀴즈 Q1 · 동사",
+"meaningEn": "to announce publicly / post a notice",
+"partnerKo": "퀴즈 유의어: 알리다 (=)",
+"explainEn": "To officially inform all members or the public ('공지 사항').",
+"mem": "Think of the '공지사항' (Notice/Announcement) board on your university portal: '공지하다' (announce publicly) = '알리다' (inform everyone)!"
+},
+{
+"wordKo": "알리다",
+"pos": "8주차 1강 퀴즈 Q1 · 동사",
+"meaningEn": "to inform / notify / make known",
+"partnerKo": "퀴즈 유의어: 공지하다 (=)",
+"explainEn": "Causative of '알다' (to know) → to make others know ('알리다').",
+"mem": "From '알다' (to know) → '알리다' (to let others know / inform) = '공지하다' (announce publicly)!"
+},
+{
+"wordKo": "책임지다",
+"pos": "8주차 1강 퀴즈 Q2 · 동사",
+"meaningEn": "to take responsibility for / take charge of",
+"partnerKo": "퀴즈 유의어: 맡다 (=) / 보장하다 (5주차 1강)",
+"explainEn": "To take full responsibility for a task or role.",
+"mem": "Taking responsibility for a role ('책임지다') = taking charge of the duty ('맡다')! (Also paired with '보장하다' in Week 5)."
+},
+{
+"wordKo": "맡다",
+"pos": "8주차 1강 퀴즈 Q2 · 동사",
+"meaningEn": "to take charge of / undertake (a role or duty)",
+"partnerKo": "퀴즈 유의어: 책임지다 (=) / 담당하다",
+"explainEn": "Native Korean verb meaning to take on a duty, job, or responsibility.",
+"mem": "When you undertake/take charge of an important project ('맡다'), you take responsibility for it ('책임지다')!"
+},
+{
+"wordKo": "알맞다",
+"pos": "8주차 1강 퀴즈 Q3 · 형용사",
+"meaningEn": "to be suitable / fitting / proper",
+"partnerKo": "퀴즈 유의어: 적당하다 (=) / 적절하다",
+"explainEn": "Appears in almost every TOPIK II question prompt ('가장 알맞은 것을 고르십시오').",
+"mem": "Every TOPIK question prompt says '가장 알맞은 것을 고르십시오' (Choose the most suitable one) → '알맞다 = 적당하다' (suitable/appropriate)!"
+},
+{
+"wordKo": "적당하다",
+"pos": "8주차 1강 퀴즈 Q3 · 형용사",
+"meaningEn": "to be appropriate / suitable / moderate",
+"partnerKo": "퀴즈 유의어: 알맞다 (=) / 적절하다",
+"explainEn": "Neither too much nor too little; fitting the standard well.",
+"mem": "Just the right amount or fit—neither too much nor too little: '적당하다' (appropriate/suitable) = '알맞다'!"
+},
+{
+"wordKo": "가깝다",
+"pos": "8주차 1강 퀴즈 Q4 · 형용사",
+"meaningEn": "to be close / near",
+"partnerKo": "퀴즈 유의어: 인접하다 (=)\n반의어: 멀다",
+"explainEn": "Native Korean adjective describing short distance or close proximity.",
+"mem": "Everyday word '가깝다' (close/near) = formal geographical word '인접하다' (adjacent/neighboring)!"
+},
+{
+"wordKo": "인접하다",
+"pos": "8주차 1강 퀴즈 Q4 · 동사/형용사",
+"meaningEn": "to be adjacent to / border on / be close to",
+"partnerKo": "퀴즈 유의어: 가깝다 (=)",
+"explainEn": "Formal Sino-Korean word ('이웃 인 隣' + '닿을 접 接') meaning neighboring and touching closely.",
+"mem": "'인' (neighbor) + '접' (touch/border) = bordering right next door ('인접하다'), which means '가깝다' (close/near)!"
+}
+],
+"2강": [
+{
+"wordKo": "[퀴즈 함정 1] 의심스럽다 = 신뢰하다(X) / 수상하다(O)",
+"pos": "1주차 1강 vs 6주차 2강 퀴즈 핵심 비교",
+"meaningEn": "doubtful ≠ trust (X) | doubtful = suspicious (O)",
+"partnerKo": "• 1주차 1강 Q1: 의심스럽다 = 신뢰하다 → X (반의어!)\n• 6주차 2강 Q1: 의심스럽다 = 수상하다 → O (유의어!)",
+"explainEn": "The ONLY 'X' item across all 15 weekly quizzes is '의심스럽다 = 신뢰하다' in Week 1!",
+"mem": "Exam Trap #1: If '의심스럽다' is paired with '신뢰하다' (trust), mark X! If it is paired with '수상하다' (suspicious), mark O!"
+},
+{
+"wordKo": "[퀴즈 함정 2] 유연하다 <-> 뻣뻣하다 (반의어 기호!)",
+"pos": "1주차 1강 퀴즈 Q4 기호 주의",
+"meaningEn": "flexible ↔ stiff/rigid (Antonym arrow <->)",
+"partnerKo": "• 유연하다 <-> 뻣뻣하다 → O (반의어 기호이므로 맞음!)\n• 만약 '유연하다 = 뻣뻣하다'로 나오면 → X!",
+"explainEn": "Always check whether the connector symbol is '=' (synonym) or '<->' (antonym)!",
+"mem": "Exam Trap #2: '유연하다' (flexible) and '뻣뻣하다' (stiff) are opposites. With '<->', it's O. With '=', it becomes X!"
+},
+{
+"wordKo": "[퀴즈 함정 3] 개정하다 = 고치다 vs 수리하다 = 고치다",
+"pos": "3주차 1강 vs 6주차 2강 '고치다' 2대 짝꿍",
+"meaningEn": "amend (a law) = 고치다 | repair (a machine) = 고치다",
+"partnerKo": "• 법·규칙을 고치다 = 개정하다 (3주차 1강)\n• 고장 난 기계·시설을 고치다 = 수리하다 (6주차 2강)",
+"explainEn": "The native verb '고치다' was tested twice with two different Sino-Korean verbs.",
+"mem": "Exam Trap #3: Both '개정하다' (amend laws) and '수리하다' (repair machines) equal '고치다' (to fix)!"
+},
+{
+"wordKo": "[퀴즈 함정 4] 채택하다(받아들이다) ↔ 일축하다(받아들이지 않다)",
+"pos": "3주차 2강 vs 6주차 1강 반의어 대조",
+"meaningEn": "adopt (accept) ↔ reject flatly (not accept)",
+"partnerKo": "• 채택하다 = 받아들이다 (3주차 2강 Q1)\n• 일축하다 = 받아들이지 않다 (6주차 1강 Q4)",
+"explainEn": "Do not confuse '채택하다' (accept/adopt) with '일축하다' (dismiss/not accept).",
+"mem": "Exam Trap #4: '채택하다' = accept ('받아들이다'), whereas '일축하다' = NOT accept ('받아들이지 않다')!"
+},
+{
+"wordKo": "[퀴즈 함정 5] 확산하다(퍼지다) ↔ 수렴하다(모이다)",
+"pos": "4주차 1강 Q3 vs Q4 방향 대조",
+"meaningEn": "spread outward (퍼지다) ↔ converge/gather inward (모이다)",
+"partnerKo": "• 확산하다 = 퍼지다 (밖으로 넓게 퍼짐)\n• 수렴하다 = 모이다 (의견이 한곳으로 모임)",
+"explainEn": "Tested side by side in Week 4 Lecture 1 Q3 and Q4.",
+"mem": "Exam Trap #5: '확산하다' = spread OUTWARD ('퍼지다') vs. '수렴하다' = gather INWARD ('모이다')!"
+},
+{
+"wordKo": "[퀴즈 함정 6] 촉진하다(앞당기다) ↔ 보류하다(미루다) / 억제하다(막다)",
+"pos": "4주차 2강 Q1·Q2·Q4 대조",
+"meaningEn": "accelerate (move up) ↔ defer (postpone) / suppress (block)",
+"partnerKo": "• 촉진하다 = 앞당기다 (빨리 진행함)\n• 보류하다 = 미루다 (나중으로 연기함)\n• 억제하다 = 막다 (못 일어나게 누름)",
+"explainEn": "Three key policy/action verbs from Week 4 Lecture 2.",
+"mem": "Exam Trap #6: Pull schedule forward = '촉진하다 (앞당기다)'; push schedule back = '보류하다 (미루다)'; block/suppress = '억제하다 (막다)'!"
+}
+]
+}
+}

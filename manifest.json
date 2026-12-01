@@ -1,0 +1,82 @@
+{
+  "id": "./",
+  "name": "Y2 2nd Semester \u2014 Offline Study Hub",
+  "short_name": "Y2 Study Hub",
+  "description": "Offline review & quiz hub for Y2 2nd Semester Global Mechanical Engineering.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Mechatronics",
+      "short_name": "Mechatronics",
+      "url": "./index.html#mechatronics-main",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "CNC Programming",
+      "short_name": "CNC Prog",
+      "url": "./index.html#cnc-quiz",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "TOPIK II Master",
+      "short_name": "TOPIK II",
+      "url": "./index.html#topik2-master",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Precision Measurement",
+      "short_name": "Precision",
+      "url": "./index.html#precision-main",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
