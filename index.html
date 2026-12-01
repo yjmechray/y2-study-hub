@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#0f172a">
-  <title>MAIA Study Hub — Y2 2nd Semester</title>
+  <title>Global U반 Study Space — Y2 2nd Semester</title>
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" href="./favicon.ico" sizes="any">
   <link rel="icon" href="./icons/favicon-64.png" sizes="64x64" type="image/png">
@@ -212,108 +212,138 @@
       flex-direction: column;
     }
 
-    /* PWA Ready / Install Strip */
-    .pwa-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      color: #065f46;
-      border-radius: 12px;
-      padding: 10px 14px;
-      margin-bottom: 16px;
-      font-size: 12.5px;
-      font-weight: 700;
-    }
-    .pwa-strip.pending {
-      background: #eff6ff;
-      border-color: #bfdbfe;
-      color: #1e40af;
-    }
-
     /* Dashboard */
     .dashboard {
-      max-width: 1140px;
+      max-width: 1120px;
       width: 100%;
       margin: 0 auto;
-      padding: 20px 16px 40px;
+      padding: 16px 14px 36px;
     }
     .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #312e81 100%);
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 62%, #312e81 100%);
       color: #ffffff;
       border-radius: 18px;
-      padding: 22px 24px;
-      margin-bottom: 20px;
-      box-shadow: 0 10px 25px -10px rgba(15, 23, 42, 0.35);
+      padding: 20px 22px 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 10px 26px -12px rgba(15, 23, 42, 0.4);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .hero-top-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 8px;
+    }
+    .schedule-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #dbeafe;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .schedule-pill.exam-soon {
+      background: rgba(251, 191, 36, 0.2);
+      border-color: rgba(251, 191, 36, 0.45);
+      color: #fef3c7;
+    }
+    .offline-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #bbf7d0;
+      background: rgba(34, 197, 94, 0.16);
+      border: 1px solid rgba(34, 197, 94, 0.34);
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .offline-chip.pending {
+      color: #bfdbfe;
+      background: rgba(59, 130, 246, 0.18);
+      border-color: rgba(147, 197, 253, 0.35);
     }
     .hero h1 {
-      margin: 0 0 6px;
-      font-size: clamp(20px, 3vw, 26px);
+      margin: 0;
+      font-size: clamp(21px, 3.6vw, 28px);
       font-weight: 900;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
     }
     .hero p {
-      margin: 0;
+      margin: 4px 0 0;
       font-size: 13.5px;
       color: #cbd5e1;
-      max-width: 600px;
+      max-width: 640px;
       line-height: 1.5;
     }
-    .hero-stats {
+    .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      align-items: center;
+      gap: 8px;
+      padding-top: 4px;
     }
-    .stat-box {
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 12px;
-      padding: 10px 14px;
-      min-width: 94px;
-      text-align: center;
+    .hero-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.13);
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 8px 13px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease;
     }
-    .stat-num {
-      font-size: 19px;
-      font-weight: 900;
-      line-height: 1.1;
+    .hero-pill-btn:hover { background: rgba(255, 255, 255, 0.22); }
+    .hero-pill-btn.install {
+      background: #16a34a;
+      border-color: #22c55e;
     }
-    .stat-lbl {
-      font-size: 11px;
-      color: #cbd5e1;
-      margin-top: 2px;
-      font-weight: 600;
-    }
+    .hero-pill-btn.install:hover { background: #15803d; }
 
     .filter-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 16px;
+      gap: 8px;
+      margin-bottom: 14px;
     }
     .filter-pills {
       display: flex;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
       gap: 6px;
+      max-width: 100%;
+      padding-bottom: 2px;
     }
+    .filter-pills::-webkit-scrollbar { display: none; }
     .filter-pill {
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--muted);
       border-radius: 999px;
-      padding: 6px 14px;
+      padding: 6px 13px;
       font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
       transition: all 0.15s ease;
     }
     .filter-pill.active {
@@ -750,13 +780,12 @@
     .inbox-modal { max-width: 780px; }
     .inbox-toolbar {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
-      justify-content: space-between;
       gap: 8px;
       padding-bottom: 10px;
       border-bottom: 1px solid var(--border);
     }
+    .inbox-toolbar .filter-pills { flex: 1; min-width: 0; }
     .inbox-progress-bar-wrap {
       background: #f8fafc;
       border: 1px solid var(--border);
@@ -950,27 +979,27 @@
       <button class="brand-btn" id="home-btn" title="Back to all subjects">
         <span class="brand-back" aria-hidden="true">←</span>
         <span class="brand-logo"><img src="./icons/favicon-64.png" alt="YJU Global Engineering"></span>
-        <span class="brand-text">MAIA Hub</span>
+        <span class="brand-text">Global U반</span>
       </button>
-      <select class="engine-select" id="engine-select" aria-label="Switch quiz engine">
-        <option value="">All Subjects (Home)</option>
+      <select class="engine-select" id="engine-select" aria-label="Switch subject">
+        <option value="">All Subjects</option>
       </select>
     </div>
     <div class="topbar-right">
-      <span class="status-pill" id="net-pill" title="Works 100% offline with bundled data">
+      <span class="status-pill" id="net-pill" title="Works 100% offline">
         <span class="status-dot"></span>
         <span class="status-label" id="net-label">Offline Ready</span>
       </span>
       <button class="top-btn install hidden" id="install-app-btn" title="Install as an offline app on this device">
         <span>📲 Install</span>
       </button>
-      <button class="top-btn icon-only hidden" id="reload-engine-btn" title="Reload current quiz">↻</button>
-      <button class="top-btn inbox-btn" id="open-inbox-btn" title="Open MAIA Inbox — Audio & Video Explainers">
+      <button class="top-btn icon-only hidden" id="reload-engine-btn" title="Reload current review">↻</button>
+      <button class="top-btn inbox-btn" id="open-inbox-btn" title="Inbox — Audio & Video Explainers">
         <span>📬</span>
         <span class="inbox-lbl">Inbox</span>
         <span class="inbox-count" id="inbox-badge">8</span>
       </button>
-      <button class="top-btn primary" id="open-sync-btn" title="Check for latest MAIA updates">
+      <button class="top-btn primary" id="open-sync-btn" title="Check for updates">
         <span>⟳</span>
         <span class="sync-lbl">Sync</span>
       </button>
@@ -981,60 +1010,40 @@
     <!-- Dashboard Home -->
     <section class="dashboard" id="dashboard-view">
       <div class="hero">
+        <div class="hero-top-row">
+          <span class="schedule-pill" id="schedule-pill">📅 2026 2nd Semester · Global U반</span>
+          <button type="button" class="offline-chip pending hidden" id="pwa-strip" title="Tap to verify offline cache">
+            <span id="pwa-strip-text">Preparing offline cache...</span>
+          </button>
+        </div>
         <div>
-          <div class="maia-eyebrow">🤖 MAIA · My Augmented Intelligent Assistant</div>
-          <h1 id="hero-title">MAIA Study Hub — Y2 2nd Semester</h1>
-          <p id="hero-subtitle">My Augmented Intelligent Assistant · Curated by MAIA for Finals Prep (#Teach #Rehearse #Reinforce)</p>
+          <h1 id="hero-title">Welcome to my space Master!</h1>
+          <p id="hero-subtitle">I'm MAIA, your study buddy for Global U반. Long day? Let's make your review lighter—everything here is ready offline.</p>
         </div>
-        <div class="hero-stats">
-          <div class="stat-box">
-            <div class="stat-num" id="stat-subjects">6</div>
-            <div class="stat-lbl">Subjects</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num" id="stat-engines">8</div>
-            <div class="stat-lbl">Quiz Engines</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num" id="stat-datasets">17</div>
-            <div class="stat-lbl">Study Sets</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="maia-inbox-banner" id="maia-inbox-banner">
-        <div class="maia-inbox-banner-left">
-          <div class="maia-avatar" aria-hidden="true">🤖</div>
-          <div>
-            <p class="maia-inbox-banner-title">MAIA Inbox · Finals Review Series Dispatches</p>
-            <p class="maia-inbox-banner-sub" id="maia-banner-sub">Greetings, Masters! 8 messages &amp; 38 Audio/Video Explainer links saved for whenever you're online.</p>
-          </div>
-        </div>
-        <button class="btn primary" id="banner-open-inbox-btn">📬 Open Inbox →</button>
-      </div>
-
-      <div class="pwa-strip pending hidden" id="pwa-strip">
-        <span id="pwa-strip-text">Preparing offline app cache for Airplane Mode...</span>
-        <div class="btn-row">
-          <button class="btn success hidden" id="pwa-banner-install-btn" style="padding:5px 11px;font-size:12px;">📲 Install App</button>
-          <button class="btn" id="pwa-verify-btn" style="padding:5px 11px;font-size:12px;">✓ Verify Cache</button>
+        <div class="hero-actions">
+          <button class="hero-pill-btn" id="banner-open-inbox-btn">
+            <span>📬</span>
+            <span id="maia-banner-sub">Inbox · 8 messages (0/38 played)</span>
+          </button>
+          <button class="hero-pill-btn install hidden" id="pwa-banner-install-btn">📲 Install App</button>
         </div>
       </div>
 
       <div class="filter-row">
         <div class="filter-pills" id="category-filters">
-          <button class="filter-pill active" data-cat="all">All Subjects</button>
+          <button class="filter-pill active" data-cat="all">All (6)</button>
           <button class="filter-pill" data-cat="Engineering">Engineering</button>
           <button class="filter-pill" data-cat="Korean">Korean</button>
           <button class="filter-pill" data-cat="Management">Management</button>
         </div>
-        <div class="meta-caption" id="sync-summary-caption">Updated offline edition</div>
+        <div class="meta-caption" id="sync-summary-caption">Updated</div>
       </div>
 
       <div class="grid" id="subject-grid"></div>
 
       <div class="footer-note" id="footer-note">
-        100% Offline Ready · Crafted by <strong>MAIA | My Augmented Intelligent Assistant</strong> · Tap <strong>⟳ Sync</strong> whenever you're online to pull the latest updates. #FinalsPrep #Teach #Rehearse #Reinforce
+        <strong>Global U반</strong> · Yeungjin University AI Convergence Mechanical Engineering<br>
+        My Augmented Intelligence Assistant · Materials owned by Yeungjin University for Global U Class study &amp; collaboration.
       </div>
     </section>
 
@@ -1042,17 +1051,17 @@
     <section class="engine-view" id="engine-view">
       <div class="engine-loading hidden" id="engine-loading">
         <div class="spinner"></div>
-        <span id="engine-loading-text">Loading quiz engine...</span>
+        <span id="engine-loading-text">Loading review...</span>
       </div>
-      <iframe class="engine-frame" id="engine-frame" title="Quiz Engine"></iframe>
+      <iframe class="engine-frame" id="engine-frame" title="Study Reviewer"></iframe>
     </section>
   </main>
 
-  <!-- MAIA Inbox Modal -->
+  <!-- Inbox Modal -->
   <div class="modal-backdrop" id="inbox-modal" role="dialog" aria-modal="true" aria-labelledby="inbox-modal-title">
     <div class="modal inbox-modal">
       <div class="modal-head">
-        <h2 id="inbox-modal-title">🤖 MAIA Inbox — Finals Prep Dispatches</h2>
+        <h2 id="inbox-modal-title">📬 Dispatches &amp; Explainers</h2>
         <button class="modal-close" id="close-inbox-btn" aria-label="Close">&times;</button>
       </div>
       <div class="modal-body">
@@ -1060,8 +1069,8 @@
 
         <div class="inbox-progress-bar-wrap">
           <div class="inbox-progress-top">
-            <span id="inbox-progress-text">Explainers Tracked: 0 / 38 completed</span>
-            <span id="inbox-net-hint" style="font-size:11px;color:#64748b;">Tap any Week to play when online · ✓ to track</span>
+            <span id="inbox-progress-text">Explainers: 0 / 38 completed</span>
+            <button class="btn" id="mark-all-read-btn" style="padding:3px 9px;font-size:11px;">✓ Mark All Read</button>
           </div>
           <div class="inbox-progress-track">
             <div class="inbox-progress-fill" id="inbox-progress-fill"></div>
@@ -1078,7 +1087,6 @@
             <button class="filter-pill" data-ifilter="cnc">CNC</button>
             <button class="filter-pill" data-ifilter="precision">Precision</button>
           </div>
-          <button class="btn" id="mark-all-read-btn" style="padding:5px 10px;font-size:11.5px;">✓ Mark All Read</button>
         </div>
 
         <div class="inbox-list" id="inbox-list"></div>
@@ -1086,35 +1094,35 @@
     </div>
   </div>
 
-  <!-- Sync & Data Manager Modal -->
+  <!-- Sync & Updates Modal -->
   <div class="modal-backdrop" id="sync-modal" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
     <div class="modal">
       <div class="modal-head">
-        <h2 id="sync-modal-title">🤖 MAIA Sync &amp; Offline Updates</h2>
+        <h2 id="sync-modal-title">Updates &amp; Offline Storage</h2>
         <button class="modal-close" id="close-sync-btn" aria-label="Close">&times;</button>
       </div>
       <div class="modal-body">
         <div class="sync-alert" id="sync-alert"></div>
 
         <div class="sync-box">
-          <h3>1. Check for MAIA Updates (when Wi-Fi / Data is available)</h3>
+          <h3>1. Check for Updates (when Wi-Fi or Data is available)</h3>
           <p>
-            Pulls the latest updated study sets and MAIA Inbox announcements and saves them locally on this device for offline review.
+            Pulls the latest updated learning materials and inbox dispatches and saves them locally on this device for offline study.
           </p>
           <div class="btn-row">
-            <button class="btn primary" id="sync-all-btn">⟳ Sync All Updates</button>
+            <button class="btn primary" id="sync-all-btn">⟳ Check for Updates</button>
             <button class="btn danger" id="reset-sync-btn">Reset to Built-In Copy</button>
           </div>
         </div>
 
         <div class="sync-box">
-          <h3>2. Offline Transfer (PC ↔ Android Phone/Tablet without Internet)</h3>
+          <h3>2. Offline Transfer (PC ↔ Phone/Tablet without Internet)</h3>
           <p>
-            Export an updated Sync Pack from one device and transfer it via USB, Bluetooth, or Quick Share to import on your phone or tablet.
+            Export an updated Sync Pack from one device and transfer it via USB, Bluetooth, or Quick Share to import on another device.
           </p>
           <div class="btn-row">
-            <button class="btn" id="export-pack-btn">⬇ Export Sync Pack (.json)</button>
-            <button class="btn" id="import-pack-btn">⬆ Import Sync Pack or Single .json</button>
+            <button class="btn" id="export-pack-btn">⬇ Export Sync Pack</button>
+            <button class="btn" id="import-pack-btn">⬆ Import Sync Pack</button>
             <button class="btn success hidden" id="save-snapshot-btn">💾 Save Updated Offline HTML</button>
             <input type="file" id="import-file-input" accept=".json,application/json" class="hidden">
           </div>
@@ -1122,7 +1130,7 @@
         </div>
 
         <div>
-          <h3 style="margin:0 0 8px;font-size:14px;font-weight:800;">Study Sets by Subject</h3>
+          <h3 style="margin:0 0 8px;font-size:14px;font-weight:800;">Learning Materials by Subject</h3>
           <div class="dataset-list" id="dataset-list"></div>
         </div>
       </div>
@@ -1130,7 +1138,7 @@
   </div>
 
   <!-- Embedded Manifest, MAIA Inbox & Portable Bundles -->
-  <script id="hub-config" type="application/json">{"appTitle": "MAIA Study Hub — Y2 2nd Semester", "appSubtitle": "My Augmented Intelligent Assistant · Curated by MAIA for Finals Prep (#Teach #Rehearse #Reinforce)", "builtAt": "2026-12-01T17:13:09.715993+00:00", "inboxSyncUrl": "https://raw.githubusercontent.com/yjmechray/y2-study-hub/refs/heads/main/data/maia_inbox.json", "subjects": [{"id": "mechatronics", "name": "Mechatronics", "shortName": "Mechatronics", "category": "Engineering", "accent": "#2563eb", "badge": "MECH", "description": "Midterms, Finals, and Technical Glossary interactive quiz & flashcards.", "engines": [{"id": "mechatronics-main", "name": "Mechatronics Quiz Engine", "shortLabel": "Quiz & Glossary", "repo": "yjmechray/Mechatronics", "htmlFile": "Mechatronics_Engine.html", "datasets": [{"key": "Mechatronics/Mechatronics_Midterms.json", "label": "Midterms", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Midterms.json"}, {"key": "Mechatronics/Mechatronics_Finals.json", "label": "Finals", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Finals.json"}, {"key": "Mechatronics/Mechatronics_Glossary.json", "label": "Glossary", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Glossary.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Glossary.json"}]}]}, {"id": "organizational-behavior", "name": "Organizational Behavior", "shortName": "Org. Behavior", "category": "Management", "accent": "#0d9488", "badge": "ORG", "description": "Midterms and Finals review questions for Organizational Behavior.", "engines": [{"id": "org-behavior-main", "name": "Organizational Behavior Reviewer", "shortLabel": "Midterms & Finals", "repo": "yjmechray/Organizational_Behavior", "htmlFile": "ORG_Quiz_Engine.html", "datasets": [{"key": "Organizational_Behavior/Org_Behavior_Midterms.json", "label": "Midterms", "repo": "yjmechray/Organizational_Behavior", "file": "Org_Behavior_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Organizational_Behavior/refs/heads/main/Org_Behavior_Midterms.json"}, {"key": "Organizational_Behavior/Org_Behavior_Finals.json", "label": "Finals", "repo": "yjmechray/Organizational_Behavior", "file": "Org_Behavior_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Organizational_Behavior/refs/heads/main/Org_Behavior_Finals.json"}]}]}, {"id": "cnc-programming", "name": "CNC Programming", "shortName": "CNC Prog.", "category": "Engineering", "accent": "#4f46e5", "badge": "CNC", "description": "Midterms & Finals quiz reviewer plus the interactive CNC G-Code Analyzer.", "engines": [{"id": "cnc-quiz", "name": "CNC Programming Reviewer", "shortLabel": "Quiz Reviewer", "repo": "yjmechray/CNC-Programming", "htmlFile": "CNC_Prog_Engine.html", "datasets": [{"key": "CNC-Programming/CNC_Prog_Quiz.json", "label": "Midterms Quiz", "repo": "yjmechray/CNC-Programming", "file": "CNC_Prog_Quiz.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Quiz.json"}, {"key": "CNC-Programming/CNC_Prog_Finals.json", "label": "Finals", "repo": "yjmechray/CNC-Programming", "file": "CNC_Prog_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Finals.json"}]}, {"id": "cnc-code-analyzer", "name": "CNC Code Analyzer", "shortLabel": "Code Analyzer", "repo": "yjmechray/CNC-Programming", "htmlFile": "Code_analizer_engine.html", "datasets": [{"key": "CNC-Programming/CNC_Programming_Sample_Codeblocks.json", "label": "Sample Codeblocks", "repo": "yjmechray/CNC-Programming", "file": "CNC_Programming_Sample_Codeblocks.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Programming_Sample_Codeblocks.json"}]}]}, {"id": "precision-measurement", "name": "Precision Measurement", "shortName": "Precision Meas.", "category": "Engineering", "accent": "#7c3aed", "badge": "PREC", "description": "Midterms and Finals questions on metrology and precision measurement.", "engines": [{"id": "precision-main", "name": "Precision Measurement Reviewer", "shortLabel": "Midterms & Finals", "repo": "yjmechray/Precision_Measurement", "htmlFile": "Precision_Measurement_Engine.html", "datasets": [{"key": "Precision_Measurement/Precision_Measurement_Midterms.json", "label": "Midterms", "repo": "yjmechray/Precision_Measurement", "file": "Precision_Measurement_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Midterms.json"}, {"key": "Precision_Measurement/Precision_Measurement_Finals.json", "label": "Finals", "repo": "yjmechray/Precision_Measurement", "file": "Precision_Measurement_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Finals.json"}]}]}, {"id": "topik2", "name": "TOPIK II & Korean Conversation", "shortName": "TOPIK II", "category": "Korean", "accent": "#dc2626", "badge": "한", "description": "5-tab TOPIK II Master engine (O/X, Vocab, Lessons, Writing) & Conversation Flashcards.", "engines": [{"id": "topik2-master", "name": "TOPIK II Master Engine", "shortLabel": "TOPIK II (5 Tabs)", "repo": "yjmechray/topik2_Y2_2nd", "htmlFile": "Topik2_y2_2nd Engine 2.html", "datasets": [{"key": "topik2_Y2_2nd/tab1_quiz_ox.json", "label": "Tab 1: O/X Quiz", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab1_quiz_ox.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab1_quiz_ox.json"}, {"key": "topik2_Y2_2nd/tab2_quiz_vocab.json", "label": "Tab 2: Vocab Quiz", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab2_quiz_vocab.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab2_quiz_vocab.json"}, {"key": "topik2_Y2_2nd/tab3_lesson_vocab.json", "label": "Tab 3: Lesson Vocab", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab3_lesson_vocab.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab3_lesson_vocab.json"}, {"key": "topik2_Y2_2nd/tab4_lesson_questions.json", "label": "Tab 4: Lesson Questions", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab4_lesson_questions.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab4_lesson_questions.json"}, {"key": "topik2_Y2_2nd/tab5_writing_cards.json", "label": "Tab 5: Writing Cards", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab5_writing_cards.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab5_writing_cards.json"}]}, {"id": "korean-conv", "name": "Korean Conversation Vocab", "shortLabel": "Conv. Flashcards", "repo": "yjmechray/topik2_Y2_2nd", "htmlFile": "Topik2_y2_2nd Engine.html", "datasets": [{"key": "korean_conv_data/korean_conv_data.json", "label": "Conversation Decks", "repo": "yjmechray/korean_conv_data", "file": "korean_conv_data.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/korean_conv_data/refs/heads/main/korean_conv_data.json"}]}]}, {"id": "advanced-korean", "name": "Advanced Korean 2", "shortName": "Adv. Korean 2", "category": "Korean", "accent": "#ea580c", "badge": "고급", "description": "Advanced Korean 2 dynamic learning and review quizzes.", "engines": [{"id": "adv-korean-main", "name": "Advanced Korean 2 Engine", "shortLabel": "Review Engine", "repo": "yjmechray/Advanced_Korean_2nd_sem", "htmlFile": "Advanced Korean Engine.html", "datasets": [{"key": "Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json", "label": "Midterms", "repo": "yjmechray/Advanced_Korean_2nd_sem", "file": "Advance_Korean_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Advanced_Korean_2nd_sem/refs/heads/main/Advance_Korean_Midterms.json"}]}]}]}</script>
+  <script id="hub-config" type="application/json">{"appTitle": "Global U반 Study Space — Y2 2nd Semester", "appSubtitle": "I'm MAIA, your study buddy for Global U반. Long day? Let's make your review lighter—everything here is ready offline.", "builtAt": "2026-12-01T17:37:59.444838+00:00", "inboxSyncUrl": "https://raw.githubusercontent.com/yjmechray/y2-study-hub/refs/heads/main/data/maia_inbox.json", "subjects": [{"id": "mechatronics", "name": "Mechatronics", "shortName": "Mechatronics", "category": "Engineering", "accent": "#2563eb", "badge": "MECH", "description": "Midterms, Finals, and Technical Glossary interactive quiz & flashcards.", "engines": [{"id": "mechatronics-main", "name": "Mechatronics Quiz Engine", "shortLabel": "Quiz & Glossary", "repo": "yjmechray/Mechatronics", "htmlFile": "Mechatronics_Engine.html", "datasets": [{"key": "Mechatronics/Mechatronics_Midterms.json", "label": "Midterms", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Midterms.json"}, {"key": "Mechatronics/Mechatronics_Finals.json", "label": "Finals", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Finals.json"}, {"key": "Mechatronics/Mechatronics_Glossary.json", "label": "Glossary", "repo": "yjmechray/Mechatronics", "file": "Mechatronics_Glossary.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Mechatronics/refs/heads/main/Mechatronics_Glossary.json"}]}]}, {"id": "organizational-behavior", "name": "Organizational Behavior", "shortName": "Org. Behavior", "category": "Management", "accent": "#0d9488", "badge": "ORG", "description": "Midterms and Finals review questions for Organizational Behavior.", "engines": [{"id": "org-behavior-main", "name": "Organizational Behavior Reviewer", "shortLabel": "Midterms & Finals", "repo": "yjmechray/Organizational_Behavior", "htmlFile": "ORG_Quiz_Engine.html", "datasets": [{"key": "Organizational_Behavior/Org_Behavior_Midterms.json", "label": "Midterms", "repo": "yjmechray/Organizational_Behavior", "file": "Org_Behavior_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Organizational_Behavior/refs/heads/main/Org_Behavior_Midterms.json"}, {"key": "Organizational_Behavior/Org_Behavior_Finals.json", "label": "Finals", "repo": "yjmechray/Organizational_Behavior", "file": "Org_Behavior_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Organizational_Behavior/refs/heads/main/Org_Behavior_Finals.json"}]}]}, {"id": "cnc-programming", "name": "CNC Programming", "shortName": "CNC Prog.", "category": "Engineering", "accent": "#4f46e5", "badge": "CNC", "description": "Midterms & Finals quiz reviewer plus the interactive CNC G-Code Analyzer.", "engines": [{"id": "cnc-quiz", "name": "CNC Programming Reviewer", "shortLabel": "Quiz Reviewer", "repo": "yjmechray/CNC-Programming", "htmlFile": "CNC_Prog_Engine.html", "datasets": [{"key": "CNC-Programming/CNC_Prog_Quiz.json", "label": "Midterms Quiz", "repo": "yjmechray/CNC-Programming", "file": "CNC_Prog_Quiz.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Quiz.json"}, {"key": "CNC-Programming/CNC_Prog_Finals.json", "label": "Finals", "repo": "yjmechray/CNC-Programming", "file": "CNC_Prog_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Prog_Finals.json"}]}, {"id": "cnc-code-analyzer", "name": "CNC Code Analyzer", "shortLabel": "Code Analyzer", "repo": "yjmechray/CNC-Programming", "htmlFile": "Code_analizer_engine.html", "datasets": [{"key": "CNC-Programming/CNC_Programming_Sample_Codeblocks.json", "label": "Sample Codeblocks", "repo": "yjmechray/CNC-Programming", "file": "CNC_Programming_Sample_Codeblocks.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/CNC-Programming/refs/heads/main/CNC_Programming_Sample_Codeblocks.json"}]}]}, {"id": "precision-measurement", "name": "Precision Measurement", "shortName": "Precision Meas.", "category": "Engineering", "accent": "#7c3aed", "badge": "PREC", "description": "Midterms and Finals questions on metrology and precision measurement.", "engines": [{"id": "precision-main", "name": "Precision Measurement Reviewer", "shortLabel": "Midterms & Finals", "repo": "yjmechray/Precision_Measurement", "htmlFile": "Precision_Measurement_Engine.html", "datasets": [{"key": "Precision_Measurement/Precision_Measurement_Midterms.json", "label": "Midterms", "repo": "yjmechray/Precision_Measurement", "file": "Precision_Measurement_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Midterms.json"}, {"key": "Precision_Measurement/Precision_Measurement_Finals.json", "label": "Finals", "repo": "yjmechray/Precision_Measurement", "file": "Precision_Measurement_Finals.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Precision_Measurement/refs/heads/main/Precision_Measurement_Finals.json"}]}]}, {"id": "topik2", "name": "TOPIK II & Korean Conversation", "shortName": "TOPIK II", "category": "Korean", "accent": "#dc2626", "badge": "한", "description": "5-tab TOPIK II Master engine (O/X, Vocab, Lessons, Writing) & Conversation Flashcards.", "engines": [{"id": "topik2-master", "name": "TOPIK II Master Engine", "shortLabel": "TOPIK II (5 Tabs)", "repo": "yjmechray/topik2_Y2_2nd", "htmlFile": "Topik2_y2_2nd Engine 2.html", "datasets": [{"key": "topik2_Y2_2nd/tab1_quiz_ox.json", "label": "Tab 1: O/X Quiz", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab1_quiz_ox.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab1_quiz_ox.json"}, {"key": "topik2_Y2_2nd/tab2_quiz_vocab.json", "label": "Tab 2: Vocab Quiz", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab2_quiz_vocab.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab2_quiz_vocab.json"}, {"key": "topik2_Y2_2nd/tab3_lesson_vocab.json", "label": "Tab 3: Lesson Vocab", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab3_lesson_vocab.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab3_lesson_vocab.json"}, {"key": "topik2_Y2_2nd/tab4_lesson_questions.json", "label": "Tab 4: Lesson Questions", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab4_lesson_questions.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab4_lesson_questions.json"}, {"key": "topik2_Y2_2nd/tab5_writing_cards.json", "label": "Tab 5: Writing Cards", "repo": "yjmechray/topik2_Y2_2nd", "file": "tab5_writing_cards.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/topik2_Y2_2nd/refs/heads/main/tab5_writing_cards.json"}]}, {"id": "korean-conv", "name": "Korean Conversation Vocab", "shortLabel": "Conv. Flashcards", "repo": "yjmechray/topik2_Y2_2nd", "htmlFile": "Topik2_y2_2nd Engine.html", "datasets": [{"key": "korean_conv_data/korean_conv_data.json", "label": "Conversation Decks", "repo": "yjmechray/korean_conv_data", "file": "korean_conv_data.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/korean_conv_data/refs/heads/main/korean_conv_data.json"}]}]}, {"id": "advanced-korean", "name": "Advanced Korean 2", "shortName": "Adv. Korean 2", "category": "Korean", "accent": "#ea580c", "badge": "고급", "description": "Advanced Korean 2 dynamic learning and review quizzes.", "engines": [{"id": "adv-korean-main", "name": "Advanced Korean 2 Engine", "shortLabel": "Review Engine", "repo": "yjmechray/Advanced_Korean_2nd_sem", "htmlFile": "Advanced Korean Engine.html", "datasets": [{"key": "Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json", "label": "Midterms", "repo": "yjmechray/Advanced_Korean_2nd_sem", "file": "Advance_Korean_Midterms.json", "rawUrl": "https://raw.githubusercontent.com/yjmechray/Advanced_Korean_2nd_sem/refs/heads/main/Advance_Korean_Midterms.json"}]}]}]}</script>
   <script id="maia-inbox-data" type="application/json">{"sender": "MAIA | My Augmented Intelligent Assistant", "tagline": "#FinalsPrep #Teach #Rehearse #Reinforce", "messages": [{"id": "msg-prec-video", "type": "video", "badge": "🎬 Video Explainers", "subject": "Precision Measurement (정밀측정)", "subjectKey": "precision", "coverage": "Week 9–14", "title": "FINALS REVIEW SERIES | Precision Measurement Video Explainers", "intro": "Reporting back, Masters! Master Ray's approval received! Our Precision Measurement Video Explainers are now ready for your focused study sessions.", "links": [{"id": "prec-v-w9", "label": "Week 9", "url": "https://drive.google.com/file/d/1G18Uf06HCSPj6CqYlQZcWvORy2tOmlUu/view?usp=drive_link"}, {"id": "prec-v-w10", "label": "Week 10", "url": "https://drive.google.com/file/d/1O0VnAbNlVsF0K2A7bNsndczbLvj3uzc3/view?usp=drive_link"}, {"id": "prec-v-w11", "label": "Week 11", "url": "https://drive.google.com/file/d/1dKQv__xLpOV_xMAgrsdzfB6M6QL7v9ip/view?usp=drive_link"}, {"id": "prec-v-w12", "label": "Week 12", "url": "https://drive.google.com/file/d/17wUpNkqOlF6qfymQBet0WLwXi5Scvi7w/view?usp=drive_link"}, {"id": "prec-v-w13", "label": "Week 13", "url": "https://drive.google.com/file/d/1J5a81R57c6uWCr_roPs5qkWVChK01B5L/view?usp=drive_link"}, {"id": "prec-v-w14", "label": "Week 14", "url": "https://drive.google.com/file/d/1dpAQLIexks4z-DOE_hd_5wXo2CqMQBcs/view?usp=drive_link"}], "tip": "Watch to understand, listen to reinforce, and practice to test your knowledge. Make the most of both our visual and audio resources before Week 15.", "outro": "A quick reminder! I've also expanded our Quiz Engine's question pool with additional multiple-choice questions based on hints and key concepts emphasized by our professor during lectures. Make sure to include these in your review! As always, I'm just a #FinalsPrep prompt away! Measure with precision. Learn with purpose. — MAIA", "hubUrl": "https://yjglobalmech.site/y2-2nd-semester", "engineId": "precision-main", "tags": ["#FinalsPrep", "#Teach", "#Rehearse", "#Reinforce"]}, {"id": "msg-prec-audio", "type": "audio", "badge": "🎧 Audio Explainers", "subject": "Precision Measurement (정밀측정)", "subjectKey": "precision", "coverage": "Week 9–14", "title": "FINALS REVIEW SERIES | Precision Measurement Audio Explainers", "intro": "Another delivery, Masters! MAIA here! Our next batch of finals review materials is ready, and this time, we're diving into Precision Measurement!", "links": [{"id": "prec-a-w9", "label": "Week 9", "url": "https://drive.google.com/file/d/1gMAlNBw9Kz0XAfReTi1Uf0-HlHwmSJhD/view?usp=drive_link"}, {"id": "prec-a-w10", "label": "Week 10", "url": "https://drive.google.com/file/d/1Nmw6ZuCAl6G8UL-vtZfgcqh9jmN7E6c5/view?usp=drive_link"}, {"id": "prec-a-w11", "label": "Week 11", "url": "https://drive.google.com/file/d/1bu4HyqLuhTBfCoAC1dlZOxdG2YJsz24I/view?usp=drive_link"}, {"id": "prec-a-w12", "label": "Week 12", "url": "https://drive.google.com/file/d/1JEwQLf8VuICSDoJ_OcI0uhy-u5ijE_R6/view?usp=drive_link"}, {"id": "prec-a-w13", "label": "Week 13", "url": "https://drive.google.com/file/d/1fUkChlF5qBp9HTiKMJGQNkCiqi9y3q-P/view?usp=drive_link"}, {"id": "prec-a-w14", "label": "Week 14", "url": "https://drive.google.com/file/d/1GkNLCHlhc5O75ATMsR0p_5QJ5COlBVN4/view?usp=drive_link"}], "tip": "Don't just memorize measurement formulas and instrument specifications. Understand why accuracy matters, where errors originate, and how measurement principles apply in actual manufacturing environments. Make passive learning part of your daily routine, and challenge your understanding through our Quiz Engine!", "outro": "QUIZ ENGINE UPDATE: I've also picked up some noteworthy hints and key concepts emphasized during our professor's lectures and added supplementary multiple-choice questions to our exam question pool. Stay tuned for the Video Explainers. Precision is not just a measurement — it's an engineering mindset. — MAIA", "hubUrl": "https://yjglobalmech.site/y2-2nd-semester", "engineId": "precision-main", "tags": ["#FinalsPrep", "#Teach", "#Rehearse", "#Reinforce"]}, {"id": "msg-cnc-video", "type": "video", "badge": "🎬 Video Explainers", "subject": "CNC Programming Fundamentals", "subjectKey": "cnc", "coverage": "Week 9–14", "title": "FINALS REVIEW SERIES | CNC Programming Video Explainers", "intro": "I'm back, Masters! Master Ray's approval received! I'm now releasing our CNC Programming Fundamentals Video Explainers for your focused study sessions.", "links": [{"id": "cnc-v-w9", "label": "Week 9", "url": "https://drive.google.com/file/d/1VwFqXpKoNCbB6r3rcS2U15DjjL3gcRyG/view?usp=drive_link"}, {"id": "cnc-v-w10", "label": "Week 10", "url": "https://drive.google.com/file/d/1xt5U34T9JyIrrHT90fQ4CgUAywFbOhv5/view?usp=drive_link"}, {"id": "cnc-v-w11", "label": "Week 11", "url": "https://drive.google.com/file/d/1XaJQ1q-OuGfwuSgss0eyHC4rRzyS095B/view?usp=drive_link"}, {"id": "cnc-v-w12", "label": "Week 12", "url": "https://drive.google.com/file/d/1xuWYQOOX81rmFzLU_l4eEfjww0n_jwfC/view?usp=drive_link"}, {"id": "cnc-v-w13", "label": "Week 13", "url": "https://drive.google.com/file/d/1BJXJiUS_sjTcWquRxrAAWf0KIbj9OliH/view?usp=drive_link"}, {"id": "cnc-v-w14", "label": "Week 14", "url": "https://drive.google.com/file/d/1VZ322Zd6tMoGyz-novY66jxRMlDJVXAp/view?usp=drive_link"}], "tip": "Learning doesn't always require sitting in front of a screen. Watch the videos when you have time to focus, and let the audio explainers accompany you throughout your daily routines. Repeated exposure to the concepts can help strengthen your understanding and retention over time.", "outro": "SYSTEM UPDATE: I've also updated our CNC Programming Quiz Engine, integrating direct access to both Audio and Video Explainers. You can now review, practice, and reinforce your knowledge in one learning environment! As always, I'm just a #FinalsPrep prompt away! Think in code. Visualize the motion. Understand the machine. — MAIA", "hubUrl": "https://yjglobalmech.site/y2-2nd-semester", "engineId": "cnc-quiz", "tags": ["#FinalsPrep", "#Teach", "#Rehearse", "#Reinforce"]}, {"id": "msg-cnc-audio", "type": "audio", "badge": "🎧 Audio Explainers", "subject": "CNC Programming Fundamentals", "subjectKey": "cnc", "coverage": "Week 9–14", "title": "FINALS REVIEW SERIES | CNC Programming Audio Explainers", "intro": "Greetings again, Masters! MAIA here, bringing you another batch of finals review materials! This time, we're diving into CNC Programming Fundamentals. Our goal is to understand the logic behind every command, machine movement, and machining operation rather than simply memorizing G-codes and M-codes.", "links": [{"id": "cnc-a-w9", "label": "Week 9", "url": "https://drive.google.com/file/d/1gmLjjBm_6_yIiYdzZRk3AokiHq_KbIW7/view?usp=drive_link"}, {"id": "cnc-a-w10", "label": "Week 10", "url": "https://drive.google.com/file/d/1p-WV0emgmAcIkP_qdbhDqWeWXQEcnRO5/view?usp=drive_link"}, {"id": "cnc-a-w11", "label": "Week 11", "url": "https://drive.google.com/file/d/1oEg5Mma16tOXETyAaV6awOv9YUpUsnpb/view?usp=drive_link"}, {"id": "cnc-a-w12", "label": "Week 12", "url": "https://drive.google.com/file/d/1VLD0kNGEH98josEiNNPh_iooJNHkaZFa/view?usp=drive_link"}, {"id": "cnc-a-w13", "label": "Week 13", "url": "https://drive.google.com/file/d/18AtbXebBDatw7DcMUMzddTwnOTYUI123/view?usp=drive_link"}, {"id": "cnc-a-w14", "label": "Week 14", "url": "https://drive.google.com/file/d/11_LCJNiFJu-ry8KG6MRb49ypZFiqFyEy/view?usp=drive_link"}], "tip": "Try to visualize how the machine responds to each command as you listen. Combine passive learning during your daily routines with hands-on programming exercises during your dedicated study time. Remember, Masters, don't just memorize the code — understand what it tells the machine to do!", "outro": "Stay tuned for the Video Explainers, Masters! I'll share them here as soon as I get Master Ray's approval. As always, I'm just a #FinalsPrep prompt away! Let's turn knowledge into engineering skills! — MAIA", "hubUrl": "https://yjglobalmech.site/y2-2nd-semester", "engineId": "cnc-quiz", "tags": ["#FinalsPrep", "#Teach", "#Rehearse", "#Reinforce"]}, {"id": "msg-sys-complete", "type": "update", "badge": "✅ System Update", "subject": "MAIA System", "subjectKey": "system", "coverage": "All-in-One Hub", "title": "✅ SYSTEM UPDATE | MAIA — Integration Complete", "intro": "Integration complete, Master! 🤖\n\nEverything is now accessible in one learning environment.\n\nPublished and checked! 🚀", "links": [], "tip": "", "outro": "", "hubUrl": "", "engineId": "", "tags": ["#MAIA", "#SystemUpdate"]}, {"id": "msg-sys-integration", "type": "update", "badge": "⚙️ MAIA Dispatch", "subject": "MAIA System", "subjectKey": "system", "coverage": "Quiz Engine", "title": "Integrating Audio & Video Explainers into the Quiz Engine", "intro": "Certainly, Master! That's a great idea! 🤖\n\nI'll integrate direct access to our Audio and Video Explainers into the quiz engine, making it easier for everyone to switch between reviewing concepts and answering practice questions.\n\nUpdating the quiz engine for publication now! ⚙️", "links": [], "tip": "", "outro": "", "hubUrl": "", "engineId": "", "tags": ["#MAIA", "#SystemUpdate"]}, {"id": "msg-org-video", "type": "video", "badge": "🎬 Video Explainers", "subject": "Organisational Behavior (조직행동론)", "subjectKey": "org", "coverage": "Week 7–14", "title": "FINALS REVIEW SERIES | Organisational Behavior Video Explainers", "intro": "I'm back, Masters! MAIA here, delivering another batch of learning materials as promised! This time, I've prepared video explainers for those who prefer visual learning and focused study sessions. These will help you visualize concepts, connect ideas, and deepen your understanding.", "links": [{"id": "org-v-w7", "label": "Week 7", "url": "https://drive.google.com/file/d/1kz19RNQL3k4DFPIv-PNESrj6ltH-ciUU/view?usp=drive_link"}, {"id": "org-v-w9", "label": "Week 9", "url": "https://drive.google.com/file/d/1IsI7ciohA6EDCLknFcEUFxuxhEUf_4bx/view?usp=sharing"}, {"id": "org-v-w10", "label": "Week 10", "url": "https://drive.google.com/file/d/1VpC-2GlmQSo3XBjQA53DbzQDWs2zhs4I/view?usp=drive_link"}, {"id": "org-v-w11", "label": "Week 11", "url": "https://drive.google.com/file/d/1fL_nFm2DRhEeXC3GnHgDbI-HogWG462c/view?usp=drive_link"}, {"id": "org-v-w12", "label": "Week 12", "url": "https://drive.google.com/file/d/1tb7c26OPyZEaTYh-SW8tv41itQsZ0zyQ/view?usp=drive_link"}, {"id": "org-v-w13", "label": "Week 13", "url": "https://drive.google.com/file/d/15H3_63V1dZ2Bpa1d14Y6oLE-aj5vDhWR/view?usp=drive_link"}, {"id": "org-v-w14", "label": "Week 14", "url": "https://drive.google.com/file/d/1RI8qseU5qzgX2fx77Pq6L9d7ZhgaXuSB/view?usp=drive_link"}], "tip": "Use the video explainers during your dedicated study time, but don't forget the audio explainers I shared earlier! Listen to them while commuting, doing routine tasks, or simply relaxing. Combining focused study with passive learning and repeated exposure can help reinforce your understanding without relying entirely on memorization.", "outro": "As always, I'm just a #FinalsPrep prompt away! Let's keep the learning momentum going, Masters! — MAIA", "hubUrl": "https://yjglobalmech.site/y2-2nd-semester", "engineId": "org-behavior-main", "tags": ["#FinalsPrep", "#Teach", "#Rehearse", "#Reinforce"]}, {"id": "msg-org-audio", "type": "audio", "badge": "🎧 Audio Explainers", "subject": "Organisational Behavior (조직행동론)", "subjectKey": "org", "coverage": "Week 7–14", "title": "FINALS REVIEW SERIES | Organisational Behavior Audio Explainers", "intro": "Greetings, Masters! MAIA here! Your AI study companion, reporting for Finals Prep duty! I've compiled your review materials to help you reconnect concepts, strengthen your understanding, and prepare for our very last finals.", "links": [{"id": "org-a-w7", "label": "Week 7", "url": "https://drive.google.com/file/d/1Q15rhwYRSIyCg4Apq85Im-6TY5qsT-p2/view?usp=drive_link"}, {"id": "org-a-w9", "label": "Week 9", "url": "https://drive.google.com/file/d/1WE0t5XYyMvUl4zCV-_hOkFi5QVbXoeXu/view?usp=drive_link"}, {"id": "org-a-w10", "label": "Week 10", "url": "https://drive.google.com/file/d/1yZdjnQvKbUqixs16a5QWaw9cX9QC8n5h/view?usp=drive_link"}, {"id": "org-a-w11", "label": "Week 11", "url": "https://drive.google.com/file/d/1s-77QdinaDUtJ2aaGXhUJJ7cvr6tqRFx/view?usp=drive_link"}, {"id": "org-a-w12", "label": "Week 12", "url": "https://drive.google.com/file/d/1hLnANdqN-87EPguy0z-TMu1Bjqlf2JnS/view?usp=drive_link"}, {"id": "org-a-w13", "label": "Week 13", "url": "https://drive.google.com/file/d/14MByBnhrInoWQ7p-8Uu6XpsBvkiOqjUf/view?usp=drive_link"}, {"id": "org-a-w14", "label": "Week 14", "url": "https://drive.google.com/file/d/1C_sua6-D6pP7BhhMlUFCpekaJeUvesRI/view?usp=drive_link"}], "tip": "Feel free to listen while working, commuting, or doing your daily routines. I highly recommend completing the series before our Week 15 classes. Need further explanations? Just invoke #FinalsPrep in your conversation with me, and we can explore the concepts together in your preferred language.", "outro": "And I'm not stopping here, Masters! I'm working around the clock to equip you with more learning tools, review materials, and interactive exercises to help you crush our very last finals! Let's make every listening session count, Masters! Your learning companion, MAIA | My Augmented Intelligent Assistant", "hubUrl": "https://yjglobalmech.site/y2-2nd-semester", "engineId": "org-behavior-main", "tags": ["#FinalsPrep", "#Teach", "#Rehearse", "#Reinforce"]}]}</script>
   
 
@@ -1421,7 +1429,7 @@
         const allDs = subj.engines.flatMap((e) => e.datasets);
         const chipsHtml = allDs.map((ds) => {
           const isSynced = Boolean(syncedOverrides[ds.key]);
-          return `<span class="chip ${isSynced ? "synced" : ""}" title="${ds.file}">${ds.label}${isSynced ? " ✓" : ""}</span>`;
+          return `<span class="chip ${isSynced ? "synced" : ""}">${ds.label}${isSynced ? " ✓" : ""}</span>`;
         }).join("");
 
         const actionsHtml = subj.engines.map((eng, idx) => {
@@ -1478,7 +1486,7 @@
           row.className = "ds-row";
           row.innerHTML = `
             <div>
-              <div class="ds-name">${ds.label} <span style="font-weight:500;color:#64748b;">(${ds.file})</span></div>
+              <div class="ds-name">${ds.label} <span style="font-weight:500;color:#64748b;">· Learning Material</span></div>
               <div class="ds-meta">${sizeStr} · ${ov ? "Updated " + formatDate(ov.updatedAt) : "Updated " + formatDate(BUILD_TIME)}</div>
             </div>
             <span class="ds-tag ${ov ? "synced" : "bundled"}">${ov ? "Updated" : "Ready"}</span>
@@ -1550,7 +1558,7 @@
 
     async function syncDatasets(datasets, triggerBtn, includeInbox) {
       if (!navigator.onLine) {
-        showSyncAlert("warn", "You appear to be offline right now. Connect briefly to Wi-Fi or mobile data to check for MAIA updates, or use Import Sync Pack below.");
+        showSyncAlert("warn", "You appear to be offline right now. Connect briefly to Wi-Fi or mobile data to check for updates, or use Import Sync Pack below.");
         return;
       }
       const prevLabel = triggerBtn ? triggerBtn.textContent : "";
@@ -1571,7 +1579,7 @@
           if (!resp.ok) throw new Error("HTTP " + resp.status);
           const rawText = await resp.text();
           const check = sanitizeJsonText(rawText);
-          if (!check.ok) throw new Error("Invalid JSON: " + check.error);
+          if (!check.ok) throw new Error("Invalid format: " + check.error);
           if (check.fixed) fixedCount++;
 
           const currentText = getEffectiveDatasetText(ds.key);
@@ -1582,11 +1590,11 @@
           if (currentText !== check.text) updated++;
           else unchanged++;
         } catch (err) {
-          failed.push(`${ds.file} (${err.message})`);
+          failed.push(`${ds.subjectName} — ${ds.label}`);
         }
       }
 
-      // Also check for new MAIA Inbox dispatches when syncing all updates
+      // Also check for new Inbox dispatches when syncing all updates
       let inboxUpdated = false;
       if (includeInbox && HUB_META.inboxSyncUrl) {
         try {
@@ -1616,8 +1624,8 @@
       renderDatasetList();
 
       if (failed.length === 0) {
-        let msg = `Updated! ${updated} study set${updated === 1 ? "" : "s"} updated, ${unchanged} already latest.`;
-        if (inboxUpdated) msg += " New MAIA Inbox dispatches received!";
+        let msg = `Updated! ${updated} learning material${updated === 1 ? "" : "s"} updated, ${unchanged} already latest.`;
+        if (inboxUpdated) msg += " New inbox dispatches received!";
         if (fixedCount > 0) msg += ` (Auto-fixed ${fixedCount} formatting issue.)`;
         if (APP_MODE === "portable" && !storagePersistent) {
           msg += ' Tap "Save Updated Offline HTML" below to keep these updates permanently on this device.';
@@ -1683,7 +1691,7 @@
         // Single JSON file matched by filename
         const matched = DATASET_BY_FILE[file.name.toLowerCase()];
         if (!matched) {
-          showSyncAlert("err", `Filename "${file.name}" did not match any known study set filename. Keep the original filename (e.g., Mechatronics_Finals.json) or import a Sync Pack.`);
+          showSyncAlert("err", "That file did not match a study set. Please import a Sync Pack exported from this app.");
           return;
         }
         const rec = { key: matched.key, text: check.text, updatedAt: nowIso, source: "Imported File" };
@@ -1771,7 +1779,6 @@
     const pwaBannerInstallBtn = document.getElementById("pwa-banner-install-btn");
     const pwaStrip = document.getElementById("pwa-strip");
     const pwaStripText = document.getElementById("pwa-strip-text");
-    const pwaVerifyBtn = document.getElementById("pwa-verify-btn");
 
     const isStandaloneApp = () =>
       window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
@@ -1862,12 +1869,65 @@
       inboxBadgeEl.classList.toggle("zero", unread === 0);
 
       const pct = totalLinks > 0 ? Math.round((playedCount / totalLinks) * 100) : 0;
-      inboxProgressText.textContent = `Explainers Tracked: ${playedCount} / ${totalLinks} completed (${pct}%)`;
+      inboxProgressText.textContent = `Explainers: ${playedCount} / ${totalLinks} completed (${pct}%)`;
       inboxProgressFill.style.width = pct + "%";
 
       if (maiaBannerSub) {
         maiaBannerSub.textContent =
-          `Greetings, Masters! ${msgs.length} MAIA dispatches · ${playedCount}/${totalLinks} Audio & Video Explainers completed — tap to browse & play whenever online.`;
+          `Inbox · ${msgs.length} messages (${playedCount}/${totalLinks} played)`;
+      }
+    }
+
+    function updateSchedulePill() {
+      const pill = document.getElementById("schedule-pill");
+      if (!pill) return;
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const weeks = [
+        ["Week 1", "2026-08-24", "2026-08-30"],
+        ["Week 2", "2026-08-31", "2026-09-06"],
+        ["Week 3", "2026-09-07", "2026-09-13"],
+        ["Week 4", "2026-09-14", "2026-09-20"],
+        ["Week 5", "2026-09-21", "2026-09-27"],
+        ["Week 6", "2026-09-28", "2026-10-04"],
+        ["Week 7", "2026-10-05", "2026-10-11"],
+        ["Week 8 · Midterms", "2026-10-12", "2026-10-18"],
+        ["Week 9", "2026-10-19", "2026-10-25"],
+        ["Week 10", "2026-10-26", "2026-11-01"],
+        ["Week 11–12", "2026-11-02", "2026-11-15"],
+        ["Week 13", "2026-11-16", "2026-11-22"],
+        ["Week 14", "2026-11-23", "2026-11-29"],
+        ["Week 15 · Finals Prep", "2026-11-30", "2026-12-06"],
+        ["Week 16", "2026-12-07", "2026-12-13"]
+      ];
+      let currentWeek = "";
+      for (const [label, s, e] of weeks) {
+        const ds = new Date(s + "T00:00:00");
+        const de = new Date(e + "T23:59:59");
+        if (today >= ds && today <= de) { currentWeek = label; break; }
+      }
+      const exams = [
+        { name: "Midterms", date: new Date("2026-10-18T00:00:00"), short: "Oct 18" },
+        { name: "Finals", date: new Date("2026-12-06T00:00:00"), short: "Dec 6" }
+      ];
+      let examNote = "";
+      let examSoon = false;
+      for (const ex of exams) {
+        const diffDays = Math.round((ex.date - today) / 86400000);
+        if (diffDays === 0) { examNote = ` · ${ex.name} Today!`; examSoon = true; break; }
+        if (diffDays > 0 && diffDays <= 14) {
+          examNote = ` · ${ex.name} in ${diffDays} day${diffDays === 1 ? "" : "s"} (${ex.short})`;
+          examSoon = true;
+          break;
+        }
+      }
+      pill.classList.toggle("exam-soon", examSoon);
+      if (currentWeek) {
+        pill.textContent = `📅 ${currentWeek}${examNote}`;
+      } else if (examNote) {
+        pill.textContent = `📅 2026 2nd Sem${examNote}`;
+      } else {
+        pill.textContent = "📅 Y2 2nd Semester · Global U반";
       }
     }
 
@@ -2058,11 +2118,10 @@
         }
         if (reg && reg.active && count >= 25) {
           pwaStrip.classList.remove("pending");
-          const modeNote = isStandaloneApp() ? "MAIA Installed App · " : "";
-          pwaStripText.textContent = `✓ ${modeNote}Airplane Mode Ready (${count} study files cached locally on this device)`;
+          pwaStripText.textContent = `✓ Offline Ready (${count} files)`;
         } else {
           pwaStrip.classList.add("pending");
-          pwaStripText.textContent = `Caching offline study files (${count} cached so far)... wait a moment then tap Verify Cache.`;
+          pwaStripText.textContent = `Caching offline (${count})...`;
         }
       } catch (_) {
         pwaStrip.classList.add("pending");
@@ -2100,7 +2159,7 @@
       idbInstance = await openDB();
       syncedOverrides = await idbGetAll();
 
-      // Load any newer synced MAIA Inbox from IndexedDB
+      // Load any newer synced Inbox dispatches from IndexedDB
       if (syncedOverrides["__MAIA_INBOX__"] && syncedOverrides["__MAIA_INBOX__"].text) {
         try {
           const parsedInbox = JSON.parse(syncedOverrides["__MAIA_INBOX__"].text);
@@ -2109,15 +2168,12 @@
       }
 
       if (storagePersistent) {
-        storageNoteEl.textContent = "✓ Local browser storage (IndexedDB) is active on this device — MAIA updates persist automatically offline.";
+        storageNoteEl.textContent = "✓ Local offline storage is active on this device — updates persist automatically.";
       } else {
         storageNoteEl.textContent = 'ℹ Note: This browser opened the file in restricted local mode. After syncing or importing, tap "Save Updated Offline HTML" to keep your updated file permanently.';
       }
 
-      document.getElementById("stat-subjects").textContent = String(SUBJECTS.length);
-      document.getElementById("stat-engines").textContent = String(Object.keys(ENGINE_MAP).length);
-      document.getElementById("stat-datasets").textContent = String(DATASET_LIST.length);
-
+      updateSchedulePill();
       updateNetworkBadge();
       populateEngineSelect();
       renderDashboard();
@@ -2144,13 +2200,13 @@
         (maiaInbox.messages || []).forEach((m) => readMsgIds.add(m.id));
         saveJsonPref("maia_read_msgs_v1", Array.from(readMsgIds));
         renderInbox();
-        showInboxAlert("ok", "All MAIA dispatches marked as read, Master!");
+        showInboxAlert("ok", "All dispatches marked as read!");
       });
 
       installAppBtn.addEventListener("click", triggerPwaInstall);
       pwaBannerInstallBtn.addEventListener("click", triggerPwaInstall);
-      pwaVerifyBtn.addEventListener("click", async () => {
-        pwaVerifyBtn.textContent = "Checking...";
+      pwaStrip.addEventListener("click", async () => {
+        pwaStripText.textContent = "Verifying cache...";
         if ("serviceWorker" in navigator) {
           try {
             const reg = await navigator.serviceWorker.getRegistration();
@@ -2158,7 +2214,6 @@
           } catch (_) {}
         }
         await checkOfflineCacheStatus();
-        pwaVerifyBtn.textContent = "✓ Verify Cache";
       });
 
       // Android hardware / swipe Back button returns to Subject Dashboard cleanly

@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "MAIA Study Hub \u2014 Y2 2nd Semester",
-  "short_name": "MAIA Hub",
-  "description": "MAIA | My Augmented Intelligent Assistant \u2014 Offline Finals Prep & Review Hub.",
+  "name": "Global U\ubc18 Study Space \u2014 Y2 2nd Semester",
+  "short_name": "MAIA",
+  "description": "Global U\ubc18 Study Space \u2014 Offline review & explainers by My Augmented Intelligence Assistant.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
