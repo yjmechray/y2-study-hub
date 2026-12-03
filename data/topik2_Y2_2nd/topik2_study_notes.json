@@ -3,10 +3,10 @@
     "1강": {
       "theme": "제64회 기출 · 관용어·심정·신문기사 & 쓰기 51·52번",
       "summary": {
-        "overview": "Analyzes past exam questions from the 64th TOPIK II Exam (제64회 기출문항): Reading Q21–22 (Navigation & Brain Memory), Q23–24 (Amusement Park Ticket Booth), Q27 (Space Tourism Headline), Writing Q51 & Q52 formulas, plus the Week 9 Lesson 1 synonym O/X review.",
+        "overview": "Analyzes all 7 reading questions and 2 writing tasks from the 64th TOPIK II Exam (제64회 기출문항): Q21–22 (Navigation & Brain Memory), Q23–24 (Amusement Park Ticket Booth), Q25–27 (All 3 Newspaper Headlines), Writing Q51 & Q52 formulas, plus the Week 9 Lesson 1 synonym O/X review.",
         "sections": [
           {
-            "heading": "1. 읽기 기출 지문 핵심 분석 (Reading Passages Q21–24, Q27)",
+            "heading": "1. 읽기 기출 지문 핵심 분석 (Reading Passages Q21–27)",
             "kind": "passages",
             "items": [
               {
@@ -20,6 +20,18 @@
                 "summary": "A part-time worker accidentally overcharges a family for an extra ticket. Unable to contact them directly due to privacy policy, the worker leaves contact info with the card company and waits nervously all day until the customer calls back kindly at closing time.",
                 "answer": "Q23 ① 걱정스럽다 (anxious / worried)",
                 "tip": "Focus on the worker's state all day fearing the customer would be angry: 걱정스럽다 (worried), not 불만스럽다 (dissatisfied) or 후회스럽다 (regretful)."
+              },
+              {
+                "title": "Q25 · 신문 기사 제목: 관광버스 추락, 안전벨트로 승객 전원 목숨 건져",
+                "summary": "A tour bus plunged off the road, but every single passenger survived thanks to wearing seatbelts.",
+                "answer": "① 관광버스가 추락했지만 승객들이 안전벨트 덕분에 모두 살았다",
+                "tip": "Headline decoding: 추락(plunge/fall) + 전원(all passengers without exception) + 목숨을 건지다(survive/escape death) → 덕분에 모두 살았다."
+              },
+              {
+                "title": "Q26 · 신문 기사 제목: 침묵 깬 김민수 의원, 대통령 선거 출마설 부인",
+                "summary": "Assemblyman Kim Min-su broke his silence and publicly denied rumors that he will run in the presidential election.",
+                "answer": "④ 김 의원이 대통령 선거에 나간다는 것이 사실이 아니라고 입장을 밝혔다",
+                "tip": "침묵을 깨다(break silence → 입장을 밝히다) + 출마설(rumor of running for office) + 부인(deny → 사실이 아니다)."
               },
               {
                 "title": "Q27 · 신문 기사 제목: 민간 우주선 무사 귀환, 우주여행 시대 '성큼'",
@@ -271,28 +283,40 @@
       ]
     },
     "2강": {
-      "theme": "제64회 기출 · 병원 약값·가로/세로 저축·3D 문화재 & 쓰기 53번",
+      "theme": "제64회 기출 · 빈칸·내용일치·주제 5지문 & 쓰기 53번 (온라인 쇼핑)",
       "summary": {
-        "overview": "Covers three 64th TOPIK II reading passages (Tiered Hospital Prescriptions, Vertical vs. Horizontal Saving, 3D Cultural Heritage Restoration), professor-highlighted antonym pairs, a complete Writing Q53 masterclass (Online Shopping Market), and Week 9 Lesson 2 synonym O/X review.",
+        "overview": "Covers all five 64th TOPIK II reading passages (Weekly New Year Plans, Rainbow Refraction & Clean Air, Tiered Hospital Prescriptions, Vertical vs. Horizontal Saving, 3D Cultural Heritage Restoration), professor-highlighted antonym pairs, a complete Writing Q53 masterclass (Online Shopping Market), and O/X review.",
         "sections": [
           {
-            "heading": "1. 읽기 기출 3지문 핵심 정리 (Reading Comprehension Passages)",
+            "heading": "1. 읽기 기출 5지문 핵심 정리 (Reading Comprehension Passages)",
             "kind": "passages",
             "items": [
               {
-                "title": "① 병원 규모별 약값 차등제 (Tiered Prescription Copayments — 빈칸 채우기)",
+                "title": "① 새해 목표와 한 주 단위 계획 (Weekly Goal Planning — 빈칸 채우기)",
+                "summary": "To achieve New Year's resolutions effectively, planning week by week turns abstract goals like 'healthy eating' into concrete actions like 'no ramen' or 'eating vegetables,' increasing small wins.",
+                "answer": "④ 실천 가능한 계획을 세울 수 있기 (because you can make actionable/achievable plans)",
+                "tip": "Link '구체적인 계획으로 바뀐다 / 작은 목표를 달성하는 횟수가 늘어' directly to '실천 가능한 계획' (actionable plans)."
+              },
+              {
+                "title": "② 무지개 형성과 깨끗한 공기 (Rainbow Refraction — 빈칸 채우기)",
+                "summary": "Rainbows appear when sunlight refracts (굴절되다) through water droplets right after rain stops. If air contains dust or pollutants (오염 물질), droplets gather around dust and block light from passing through.",
+                "answer": "④ 공기가 깨끗하지 (if the air is not clean, a rainbow cannot easily form)",
+                "tip": "Watch the negative context: '이때 ( ④ 공기가 깨끗하지 ) 않으면 무지개가 만들어지기 어렵다.' Also reviewed in Week 15 Finals!"
+              },
+              {
+                "title": "③ 병원 규모별 약값 차등제 (Tiered Prescription Copayments — 빈칸 채우기)",
                 "summary": "To stop patients with minor colds from overcrowding large general hospitals (종합병원), the system charges higher prescription copayments at general hospitals and lower costs at neighborhood clinics (동네 의원).",
                 "answer": "환자가 약값을 조금 더 내게 (so that patients pay a little more for medication)",
                 "tip": "Link policy purpose to context: 가벼운 병(감기) + 종합병원 → 약값을 조금 더 내게 만들어 동네 의원 이용을 유도."
               },
               {
-                "title": "② 세로 저축 vs. 가로 저축 (Vertical vs. Horizontal Saving — 내용 일치)",
+                "title": "④ 세로 저축 vs. 가로 저축 (Vertical vs. Horizontal Saving — 내용 일치)",
                 "summary": "Vertical saving (세로 저축) focuses money into one account for a single short-term lump-sum goal (목돈, 단기적). Horizontal saving (가로 저축) distributes funds across multiple accounts for diverse long-term goals like retirement (노후 준비, 장기적).",
                 "answer": "저축의 목적이 다양하면 가로 저축이 유용하다",
                 "tip": "Trap check: Don't confuse 세로 (1 goal, short-term, 집중) with 가로 (diverse goals, long-term, 분산, 노후 준비)!"
               },
               {
-                "title": "③ 3D 첨단 장비와 문화재 복원 (3D Cultural Heritage Restoration — 주제 찾기)",
+                "title": "⑤ 3D 첨단 장비와 문화재 복원 (3D Cultural Heritage Restoration — 주제 찾기)",
                 "summary": "Cultural heritage restoration requires natural appearance, no secondary damage (손상), and identical precision (동일하게). 3D scanners and printers satisfy (충족하다) these prerequisites (요건), making restoration smoother and easier (수월하다).",
                 "answer": "첨단 장비 덕분에 문화재 복원이 수월해졌다",
                 "tip": "Paraphrase mapping: 3D 스캐너·프린터 = 첨단 장비 | 조건을 충족하여 정밀하고 안전하게 복원 = 복원이 수월해졌다."
@@ -577,9 +601,9 @@
   },
   "10주차 (제83회)": {
     "1강": {
-      "theme": "제83회 기출 · 소방관 심리지원·아버지 일기장 & 신문기사 Q25–27",
+      "theme": "제83회 기출 · 관용어·심정·신문기사 Q21–27 & 쓰기 51·52번",
       "summary": {
-        "overview": "Analyzes the 83rd TOPIK II Exam (제83회 기출문항) Reading Q21–27: Firefighters' Mental Health & Municipal Support (idioms + main idea trap checks), Father's 30-Year-Old Diary (emotions + content match), and three Newspaper Headlines (Q25–27).",
+        "overview": "Analyzes the 83rd TOPIK II Exam (제83회 기출문항) Reading Q21–27 (Firefighters' Mental Health, Father's 30-Year-Old Diary, Newspaper Headlines Q25–27) plus Writing Q51 (Inju Starlight Festival Inquiry) and Q52 (Rattan Palm & Ants Defense).",
         "sections": [
           {
             "heading": "1. 읽기 기출 지문 분석 (Q21–24)",
@@ -686,6 +710,32 @@
                 "ko": "미흡하다 (= 부족하다)",
                 "en": "Inadequate / insufficient",
                 "note": "Q27 Headline keyword → 충분하지 않다"
+              }
+            ]
+          },
+          {
+            "heading": "4. 쓰기 51·52번 핵심 패턴 & 모범 답안 (Writing Q51 & Q52)",
+            "kind": "writing",
+            "items": [
+              {
+                "title": "Q51 · 인주시 별빛 축제 관련 문의 (Formal Inquiry — -(스)ㅂ니다체 필수!)",
+                "context": "A foreign visitor who attended the Inju Starlight Festival last weekend had never seen so many stars before, loved the stargazing and performances, and asks when it will be held again to repeat the wonderful experience.",
+                "model": "㉠ 본 적이 (지금까지 살면서 이렇게 많은 별을 본 적이 한 번도 없었습니다)\n㉡ 하고 싶습니다 / 해 보고 싶습니다 / 경험하고 싶습니다",
+                "patterns": [
+                  "Past experience negation: Verb + -(으)ㄴ 적이 한 번도 없었습니다 ('한 번도 없었습니다' is already printed after ㉠!).",
+                  "Formal wish ending: 멋진 경험을 다시 하고 싶습니다 / 해 보고 싶습니다 (-습니다체 mandatory).",
+                  "Also re-tested in Week 15 Final Review — memorize both blanks cold!"
+                ]
+              },
+              {
+                "title": "Q52 · 덩굴성 야자나무와 개미의 공생 방어 (Expository — -(느)ㄴ다/다체 필수!)",
+                "context": "Rattan palms provide hollow stems as homes for ants. When another animal approaches, ants rush out and their movement creates a rustling sound that startles the animal away, protecting the leaves.",
+                "model": "㉠ 놀라게 한다 (이 소리는 동물을 깜짝 놀라게 한다)\n㉡ 방법이라고 본다 / 방법이라고 말한다 / 방법이다",
+                "patterns": [
+                  "Causative expression with '깜짝': 동물을 깜짝 놀라게 한다 (makes the animal startle).",
+                  "Academic quoting ending: 식물학자들은 이것이 ~ 자신을 보호하는 방법이라고 본다 / 방법이라고 한다.",
+                  "Plain written style (-ㄴ/는다, -이다) is mandatory in Q52."
+                ]
               }
             ]
           }
@@ -998,6 +1048,2801 @@
         }
       ],
       "extraOX": []
+    }
+  },
+  "11주차 (제91회)": {
+    "1강": {
+      "theme": "제91회 기출 · 복제품 전시회·금잔화 화분·신문기사 Q25–27 & 쓰기 51·52번",
+      "summary": {
+        "overview": "Slide-verified breakdown of the 91st TOPIK II Exam (제91회 기출문항): Reading Q21–22 (Replica Art Exhibitions), Q23–24 (Marigold Flower Pot), Newspaper Headlines Q25–27 (Concert Crowd, Table Tennis Sweep, Real Estate Recovery), plus Writing Q51 (Dermatology Clinic SMS) and Q52 (Sweet-Taste Addiction).",
+        "sections": [
+          {
+            "heading": "1. 읽기 기출 지문 핵심 분석 (Q21–24)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q21–22 · 복제품 미술 전시회 논란 (Replica Art Exhibitions)",
+                "summary": "As demand for art exhibitions grows, profit-driven organizers sell tickets without disclosing on posters that the artworks are replicas (복제품). Disappointed visitors who find out only upon arrival pour out complaints, and experts worry this practice could hinder (발목을 잡다) the art world's development by driving people away from art altogether.",
+                "answer": "Q21 ③ 발목을 잡을 (hold back / hinder) · Q22 ④ 복제품 전시회인지 모르고 전시회를 방문한 관람객들이 있다",
+                "tip": "Compare the 4 idioms: 발목을 잡다(hinder/hold back) vs. 입맛에 맞다(suit one's taste) vs. 가슴을 울리다(deeply move the heart) vs. 손을 맞잡다(join hands in cooperation). Also reviewed in Week 15!"
+              },
+              {
+                "title": "Q23–24 · 금잔화 꽃씨 화분 기르기 (Growing Marigold Seeds)",
+                "summary": "A friend gifted a pot with marigold seeds (금잔화 꽃씨), promising flowers would bloom if watered well. Looking at the bare soil, the narrator thought skeptically, 'How on earth can a flower bloom here?' After weeks of no sprout, moving the pot to a sunny spot finally produced a tiny green shoot.",
+                "answer": "Q23 ① 의심스럽다 (doubtful / skeptical) · Q24 ④ 내가 금잔화 화분을 옮긴 곳은 햇볕이 잘 들었다",
+                "tip": "'도대체 여기서 어떻게 꽃이 핀다는 건지' signals disbelief/doubt → ① 의심스럽다 (not 고통스럽다 painful, 조심스럽다 cautious, or 부담스럽다 burdensome)."
+              }
+            ]
+          },
+          {
+            "heading": "2. 신문 기사 제목 해독 (Newspaper Headlines Q25–27)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q25 · 가수 진영, 3년 만의 콘서트에 구름 관중",
+                "summary": "Singer Jinyoung held a concert for the first time in three years, drawing a cloud-like massive crowd of spectators.",
+                "answer": "① 가수 진영이 3년 만에 콘서트를 열자 수많은 관중이 몰렸다",
+                "tip": "구름 관중 (cloud of spectators) = 수많은 관중이 몰렸다 (a huge crowd flocked)."
+              },
+              {
+                "title": "Q26 · 한국 탁구의 간판 김수미, 올해 국제 대회 금메달 싹쓸이",
+                "summary": "Korea's flagship table tennis star Kim Su-mi swept all the gold medals at international competitions this year.",
+                "answer": "③ 한국의 대표 탁구 선수 김수미가 올해 국제 대회에서 모두 금메달을 땄다",
+                "tip": "간판 (signboard → flagship/representative star) | 싹쓸이 (clean sweep → 모두 땄다)."
+              },
+              {
+                "title": "Q27 · 대출 금리 하락세, 부동산 시장 기지개",
+                "summary": "As loan interest rates enter a downward trend, the real estate market begins stretching awake and recovering.",
+                "answer": "① 대출 금리가 떨어지면서 부동산 시장이 살아나기 시작했다",
+                "tip": "하락세 (downward trend → 떨어지다) | 기지개를 켜다 (stretch upon waking → 침체에서 벗어나 살아나기 시작하다)."
+              }
+            ]
+          },
+          {
+            "heading": "3. 핵심 관용어 · 심정 · 신문기사 어휘 (Key Vocabulary)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "발목을 잡다",
+                "en": "To hold back / hinder progress",
+                "note": "Q21 Answer: 미술계 발전의 발목을 잡을 수 있다"
+              },
+              {
+                "ko": "입맛에 맞다 / 가슴을 울리다 / 손을 맞잡다",
+                "en": "Suit one's taste / Move deeply / Join hands together",
+                "note": "Q21 Idiom distractors"
+              },
+              {
+                "ko": "복제품 / 행태 / 우려하다",
+                "en": "Replica copy / Unsavory behavior / To worry/fear",
+                "note": "Q21–22 Formal news vocabulary"
+              },
+              {
+                "ko": "의심스럽다",
+                "en": "Doubtful / skeptical",
+                "note": "Q23 Answer ('도대체 여기서 어떻게 꽃이 핀다는 건지')"
+              },
+              {
+                "ko": "고통스럽다 / 조심스럽다 / 부담스럽다",
+                "en": "Painful / Cautious / Burdensome",
+                "note": "Q23 -스럽다 emotion distractors"
+              },
+              {
+                "ko": "구름 관중 / 몰리다",
+                "en": "Massive crowd / To flock together",
+                "note": "Q25 Headline expression"
+              },
+              {
+                "ko": "간판 / 싹쓸이",
+                "en": "Flagship star / Clean sweep (winning all)",
+                "note": "Q26 Sports headline pair"
+              },
+              {
+                "ko": "대출 금리 하락세 / 기지개",
+                "en": "Falling loan interest rate / Waking up (market rebound)",
+                "note": "Q27 Economy headline pair"
+              }
+            ]
+          },
+          {
+            "heading": "4. 쓰기 51·52번 핵심 패턴 & 모범 답안 (Writing Q51 & Q52)",
+            "kind": "writing",
+            "items": [
+              {
+                "title": "Q51 · 인주 피부과 예약 변경 문자 (Clinic SMS — -(스)ㅂ니다체 필수!)",
+                "context": "A patient booked an appointment at Inju Dermatology Clinic for tomorrow at 2 PM, but an urgent matter came up and they want to move it to next Tuesday at 2 PM—asking to be contacted if that slot is unavailable.",
+                "model": "㉠ 변경하고 싶습니다 (또는 바꾸고 싶습니다 / 옮기고 싶습니다)\n㉡ 안 되면 (또는 불가능하면 / 어려우면 / 힘들면)",
+                "patterns": [
+                  "Rescheduling verb + polite wish: 예약을 변경하고 싶습니다 / 바꾸고 싶습니다 (-습니다체 mandatory).",
+                  "Conditional clause before '연락해 주시기 바랍니다': 혹시 그날 예약이 안 되면 / 불가능하면 / 어려우면."
+                ]
+              },
+              {
+                "title": "Q52 · 단맛 중독과 섭취 주의 (Expository — -(느)ㄴ다/다체 필수!)",
+                "context": "Eating sweet foods releases feel-good brain chemicals, making people crave more until they become addicted like tobacco or alcohol. Because excessive sugar harms health, one must be careful not to eat too much.",
+                "model": "㉠ 중독된다고 한다 (또는 중독될 수 있다고 한다 / 중독되기 쉽다)\n㉡ 먹지 않도록 (또는 많이 먹지 않도록 / 지나치게 섭취하지 않도록)",
+                "patterns": [
+                  "Expert report quoting: 전문가들은 ~ 단맛에도 중독된다고 한다 (plain style -ㄴ다고 한다).",
+                  "Preventive caution formula with '주의해야 한다': 지나치게 먹지 않도록 주의해야 한다 (-지 않도록 주의하다)."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "입맛에 맞다",
+          "pos": "11주차 1강 읽기 Q21 · 관용어",
+          "meaningEn": "to suit one's taste / preference",
+          "partnerKo": "비교: 발목을 잡다(방해하다), 가슴을 울리다(감동을 주다)",
+          "explainEn": "Literally fitting one's palate; used both for food and for content tailored to someone's taste.",
+          "mem": "입맛(appetite/taste) + 맞다(fit)"
+        },
+        {
+          "wordKo": "가슴을 울리다",
+          "pos": "11주차 1강 읽기 Q21 · 관용어",
+          "meaningEn": "to deeply touch/move someone's heart",
+          "partnerKo": "유의 표현: 큰 감동을 주다",
+          "explainEn": "Describes an artwork, speech, or performance that resonates emotionally.",
+          "mem": "가슴(heart) + 울리다(resonate/ring)"
+        },
+        {
+          "wordKo": "손을 맞잡다",
+          "pos": "11주차 1강 읽기 Q21 · 관용어",
+          "meaningEn": "to join hands / cooperate together",
+          "partnerKo": "유의 표현: 협력하다, 함께 일하다",
+          "explainEn": "Holding each other's hands to collaborate toward a shared goal.",
+          "mem": "손(hand) + 맞잡다(clasp together)"
+        },
+        {
+          "wordKo": "복제품 / 우려하다",
+          "pos": "11주차 1강 읽기 Q21–22 · 핵심 어휘",
+          "meaningEn": "replica copy / to worry, be concerned",
+          "partnerKo": "문맥: 복제품 전시 행태가 미술계 발전을 저해할까 우려하다",
+          "explainEn": "복제품 = counterfeit/reproduction copy; 우려하다 = formal verb for worrying about future harm.",
+          "mem": "복제(copy) + 품(item) | 우려(concern/fear)"
+        },
+        {
+          "wordKo": "의심스럽다",
+          "pos": "11주차 1강 읽기 Q23 정답 · 심정 형용사",
+          "meaningEn": "doubtful / skeptical / suspicious",
+          "partnerKo": "비교: 고통스럽다(painful), 조심스럽다(cautious), 부담스럽다(burdensome)",
+          "explainEn": "The narrator doubts a flower could ever sprout from plain soil.",
+          "mem": "의심(doubt) + -스럽다"
+        },
+        {
+          "wordKo": "고통스럽다 / 부담스럽다",
+          "pos": "11주차 1강 읽기 Q23 · 심정 형용사",
+          "meaningEn": "painful / burdensome",
+          "partnerKo": "문맥 구분: -스럽다 감정 어휘 정확한 뉘앙스 구별",
+          "explainEn": "High-frequency TOPIK II Q23 emotion distractors.",
+          "mem": "고통(pain) | 부담(burden/pressure)"
+        },
+        {
+          "wordKo": "관중이 몰리다",
+          "pos": "11주차 1강 신문기사 Q25 · 패러프레이징",
+          "meaningEn": "a huge crowd flocks/gathers",
+          "partnerKo": "신문 제목 '구름 관중' → 수많은 관중이 몰렸다",
+          "explainEn": "Essential news headline paraphrase tested in Q25.",
+          "mem": "구름(cloud)처럼 관중이 몰리다"
+        },
+        {
+          "wordKo": "대출 금리",
+          "pos": "11주차 1강 신문기사 Q27 · 경제 어휘",
+          "meaningEn": "loan interest rate",
+          "partnerKo": "문맥: 대출 금리 하락세 → 대출 금리가 떨어지다",
+          "explainEn": "Lower loan interest rates stimulate borrowing and revive the real estate market (부동산 시장).",
+          "mem": "대출(loan) + 금리(interest rate)"
+        },
+        {
+          "wordKo": "예약을 변경하다",
+          "pos": "11주차 1강 쓰기 Q51 · 실용 표현",
+          "meaningEn": "to change / reschedule a reservation",
+          "partnerKo": "대체 표현: 예약을 바꾸다 / 옮기다",
+          "explainEn": "Standard formal phrase for Q51 clinic/hotel rescheduling messages.",
+          "mem": "변경(change) + -하고 싶습니다"
+        },
+        {
+          "wordKo": "-지 않도록 주의하다",
+          "pos": "11주차 1강 쓰기 Q52 · 필수 문형",
+          "meaningEn": "to be careful not to...",
+          "partnerKo": "예문: 지나치게 먹지 않도록 주의해야 한다",
+          "explainEn": "High-scoring Q52 closing clause expressing health or safety caution.",
+          "mem": "-지 않도록(so as not to) + 주의해야 한다"
+        }
+      ],
+      "extraOX": []
+    },
+    "2강": {
+      "theme": "제91회 기출 · 빈칸·주제 5지문 & 쓰기 53번 (편의점 vs 대형 마트)",
+      "summary": {
+        "overview": "Covers all five 91st TOPIK II reading passages (Sunglasses UV Coating Lifespan, Triangular Family Photo Composition, Natural Resource Curse, Origin of Doctors' White Coats, Tuna Quota System) plus a complete Writing Q53 comparison masterclass on Convenience Store vs. Hypermarket Sales Revenue.",
+        "sections": [
+          {
+            "heading": "1. 읽기 기출 5지문 핵심 정리 (빈칸 채우기 & 주제 찾기)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "① 선글라스 렌즈의 사용 기한 (Sunglasses UV Lifespan — 빈칸 채우기)",
+                "summary": "Sunglass lenses have a thin UV-blocking coating (자외선 차단 엷은 막) that degrades when repeatedly exposed to heat. Because weakened lenses can no longer protect the eyes, it is best to replace the lenses after about 5 years.",
+                "answer": "① 렌즈를 바꿔 주는 (replace the lenses)",
+                "tip": "Trap check: Do NOT choose ④ '엷은 막을 벗겨 내는' (peel off the film)—the film is what protects the eyes! After 5 years, replace the lenses (렌즈를 바꿔 주다)."
+              },
+              {
+                "title": "② 전통 가족사진의 삼각형 구도 (Triangular Photo Composition — 빈칸 채우기)",
+                "summary": "Diagonal composition (대각선 구도) creates dynamic energy (생동감) in landscape photos. In contrast (한편), traditional family portraits use triangular composition (삼각형 구도) with the eldest member at the center to create a comfortable, balanced, stable mood.",
+                "answer": "② 안정적인 느낌을 주기 (to give a stable, balanced feeling)",
+                "tip": "Look at the contrast cue '한편': 대각선(동적·생동감) ↔ 삼각형(편안하고 균형 잡힌 분위기 = 안정적인 느낌)."
+              },
+              {
+                "title": "③ 풍부한 천연자원과 경제 발전 (The Resource Curse — 빈칸 채우기)",
+                "summary": "Abundant natural resources are a necessary condition (필요조건) for growth, not a sufficient condition (충분조건). Some resource-rich nations rely solely on resources and neglect core manufacturing and service industries, failing to achieve economic development.",
+                "answer": "③ 경제 발전을 이루지 못하는 (failing to achieve economic development)",
+                "tip": "Notice '-고 있음에도' (even though having abundant resources) requires a negative contrast outcome → 경제 발전을 이루지 못하는 경우도 있다."
+              },
+              {
+                "title": "④ 의사의 흰색 가운 유래 (Origin of Doctors' White Coats — 빈칸 채우기)",
+                "summary": "In medieval times, priests often practiced medicine wearing black robes, on which bacteria-contaminated stains (세균으로 오염된 얼룩) were hard to see. As awareness of bacterial infection grew, coats changed to white so contamination would stand out immediately.",
+                "answer": "③ 오염이 쉽게 눈에 띄도록 (so that contamination is easily visible)",
+                "tip": "Contrast before vs. after: 검은색(얼룩이 잘 보이지 않았다) → 흰색(오염이 쉽게 눈에 띄도록)."
+              },
+              {
+                "title": "⑤ 참치 쿼터제의 현실적 조정 (Tuna Fishing Quota System — 주제 찾기)",
+                "summary": "The tuna quota system sets national catch limits to curb overfishing. Korea received a tiny quota when tuna rarely appeared in its waters, but rising sea temperatures now bring abundant tuna that fishermen must discard. Flexible adjustments reflecting national changes are needed.",
+                "answer": "① 국가별 상황에 따라 참치 쿼터제를 현실에 맞게 수정해야 한다",
+                "tip": "The final sentence reveals the thesis: '쿼터제의 필요성은 인정하지만 국가별 개체 수 증감을 반영한 융통성 있는 조정이 필요하다' = 현실에 맞게 수정해야 한다."
+              }
+            ]
+          },
+          {
+            "heading": "2. 핵심 어휘 · 대조 표현 해부 (Key Vocabulary)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "자외선 차단 / 엷은 막",
+                "en": "UV ray blocking / Thin coating layer",
+                "note": "열에 노출되면 자외선 차단 기능이 떨어지다"
+              },
+              {
+                "ko": "구도 / 대각선 vs. 삼각형",
+                "en": "Composition / Diagonal vs. Triangular",
+                "note": "대각선(동적·생동감) ↔ 삼각형(안정적·균형)"
+              },
+              {
+                "ko": "필요조건 vs. 충분조건",
+                "en": "Necessary condition vs. Sufficient condition",
+                "note": "풍부한 자원은 필요조건이지 충분조건은 아니다"
+              },
+              {
+                "ko": "제조업 / 서비스업",
+                "en": "Manufacturing industry / Service industry",
+                "note": "경제 성장의 중심 산업"
+              },
+              {
+                "ko": "세균 감염 / 얼룩 / 눈에 띄다",
+                "en": "Bacterial infection / Stain / To stand out",
+                "note": "흰색 가운: 오염이 쉽게 눈에 띄도록"
+              },
+              {
+                "ko": "무분별한 포획 / 어획량",
+                "en": "Indiscriminate catching / Catch volume",
+                "note": "참치 쿼터제 도입 목적"
+              },
+              {
+                "ko": "수온 상승 / 유입되다",
+                "en": "Rising water temperature / To flow in (enter)",
+                "note": "한국 연안에 유입되는 참치가 급격히 늘어나다"
+              },
+              {
+                "ko": "융통성 있는 조정",
+                "en": "Flexible adjustment",
+                "note": "Paraphrased in answer as '현실에 맞게 수정해야 한다'"
+              },
+              {
+                "ko": "고객 접근성 향상 / 소포장 상품",
+                "en": "Improved customer accessibility / Small-packaged goods",
+                "note": "Writing Q53 two growth causes"
+              }
+            ]
+          },
+          {
+            "heading": "3. 쓰기 53번 마스터 공식 (편의점과 대형 마트 매출액)",
+            "kind": "writing",
+            "items": [
+              {
+                "title": "자료 요약: 편의점과 대형 마트 매출액 (산업경제연구소, 2015 → 2022)",
+                "context": "• 조사 기관: 산업경제연구소 (※ 교안 상단 제목 오타 '국내 외국인 유학생 현황' 대신 실제 도표 주제 '편의점과 대형 마트 매출액'으로 작성!)\n• 대형 마트: 2015년 24조 2천억 원 → 2022년 24조 3천억 원 [큰 변화 없음]\n• 편의점: 2015년 17조 2천억 원 → 2022년 22조 3천억 원 [크게 증가]\n• 원인: ① 편의점 수 증가 → 고객 접근성 향상 ② 소포장 상품 수요 증가\n• 전망: 2023년 매출액 편의점 > 대형 마트 (대형 마트를 넘어설 것으로 전망된다)",
+                "model": "산업경제연구소의 조사에 따르면 대형 마트의 매출액은 2015년에 24조 2천억 원이었던 것이 2022년에 24조 3천억 원으로 큰 변화가 없었다. 그에 비해 편의점 매출액은 2015년에 17조 2천억 원이었던 것이 2022년에 22조 3천억 원으로 크게 증가한 것을 알 수 있었다. 이렇게 편의점 매출액이 크게 증가한 원인은 첫째, 편의점 수가 증가하여 고객 접근성이 향상되고, 둘째, 소포장 상품의 수요가 증가했기 때문이다. 이런 추세로 볼 때 2023년에는 편의점의 매출액이 대형 마트를 넘어설 것으로 전망된다.",
+                "patterns": [
+                  "Flat/stagnant trend: [연도]에 A이었던 것이 [연도]에 B으로 큰 변화가 없었다.",
+                  "Contrasting sharp rise: 그에 비해 ~ 크게 증가한 것을 알 수 있었다.",
+                  "Dual causes: 원인은 첫째, ~ 향상되고, 둘째, ~ 증가했기 때문이다.",
+                  "Overtaking forecast ('편의점 > 대형 마트'): 이런 추세로 볼 때 [연도]에는 A가 B를 넘어설 것으로 전망된다."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "자외선 차단 / 엷은 막",
+          "pos": "11주차 2강 읽기 ① · 과학 어휘",
+          "meaningEn": "UV-ray blocking / thin protective coating",
+          "partnerKo": "문맥: 열에 계속 노출되면 자외선 차단 기능이 떨어진다",
+          "explainEn": "Explains why sunglasses have a ~5-year lifespan and need lens replacement.",
+          "mem": "자외선(UV) + 차단(block) | 엷은 막(thin film)"
+        },
+        {
+          "wordKo": "구도 / 생동감",
+          "pos": "11주차 2강 읽기 ② · 예술 어휘",
+          "meaningEn": "composition (framing) / liveliness, dynamic energy",
+          "partnerKo": "대각선 구도(생동감) ↔ 삼각형 구도(안정적인 느낌)",
+          "explainEn": "Photography terms contrasting dynamic landscape lines with stable family portraits.",
+          "mem": "구도(composition) | 생동감(sense of living motion)"
+        },
+        {
+          "wordKo": "연장자 / 배치되다",
+          "pos": "11주차 2강 읽기 ② · 명사/동사",
+          "meaningEn": "eldest person / to be arranged or positioned",
+          "partnerKo": "문맥: 연장자를 중심으로 가족 구성원이 옆이나 뒤에 배치되다",
+          "explainEn": "Creates the classic balanced triangle in family portraits.",
+          "mem": "연장자(senior elder) + 중앙 배치"
+        },
+        {
+          "wordKo": "필요조건 vs. 충분조건",
+          "pos": "11주차 2강 읽기 ③ · 논리 용어",
+          "meaningEn": "necessary condition vs. sufficient condition",
+          "partnerKo": "문맥: 풍부한 자원은 경제 성장의 필요조건이지 충분조건은 아니다",
+          "explainEn": "Having resources helps, but without manufacturing/tech investment, growth may still fail.",
+          "mem": "필요(needed) ≠ 충분(enough by itself)"
+        },
+        {
+          "wordKo": "빈약하다 ↔ 풍부하다",
+          "pos": "11주차 2강 읽기 ③ · 핵심 반의어",
+          "meaningEn": "scarce / poor ↔ abundant / plentiful",
+          "partnerKo": "천연자원이 풍부하다 ↔ 천연자원이 빈약하다",
+          "explainEn": "High-yield TOPIK II antonym pair for resources, evidence, or content.",
+          "mem": "풍부(abundant) ↔ 빈약(scanty/poor)"
+        },
+        {
+          "wordKo": "세균 감염 / 얼룩",
+          "pos": "11주차 2강 읽기 ④ · 의료 어휘",
+          "meaningEn": "bacterial infection / stain",
+          "partnerKo": "문맥: 오염된 얼룩이 쉽게 눈에 띄도록 흰색 가운을 입다",
+          "explainEn": "Why doctors switched from medieval black robes to white coats.",
+          "mem": "세균(germ) + 감염(infection) | 얼룩(stain)"
+        },
+        {
+          "wordKo": "무분별한 포획 / 어획량",
+          "pos": "11주차 2강 읽기 ⑤ · 환경·경제 어휘",
+          "meaningEn": "indiscriminate catching / fish catch volume",
+          "partnerKo": "참치 쿼터제: 국가별 어획량을 정해 놓은 제도",
+          "explainEn": "Describes overfishing controls in international maritime policy.",
+          "mem": "무분별(reckless) + 포획(capture) | 어획량(catch quota)"
+        },
+        {
+          "wordKo": "융통성 있는 조정",
+          "pos": "11주차 2강 읽기 ⑤ 정답 키워드",
+          "meaningEn": "flexible adjustment",
+          "partnerKo": "정답 패러프레이징: 국가별 상황에 따라 현실에 맞게 수정하다",
+          "explainEn": "Balancing conservation rules with changing sea temperatures and fish populations.",
+          "mem": "융통성(flexibility) + 조정(adjustment)"
+        },
+        {
+          "wordKo": "그에 비해 / 큰 변화가 없었다",
+          "pos": "11주차 2강 쓰기 Q53 · 대비 공식",
+          "meaningEn": "in contrast / there was no major change",
+          "partnerKo": "대형 마트(24.2조→24.3조: 큰 변화 없음) vs. 편의점(17.2조→22.3조: 크게 증가)",
+          "explainEn": "Essential comparison formula when one graph line stays flat while the other rises steeply.",
+          "mem": "24.2→24.3 = 큰 변화가 없었다 | 그에 비해 = in contrast"
+        },
+        {
+          "wordKo": "소포장 상품 / 고객 접근성",
+          "pos": "11주차 2강 쓰기 Q53 · 원인 어휘",
+          "meaningEn": "small-packaged goods / customer accessibility",
+          "partnerKo": "편의점 매출 급증 2대 원인",
+          "explainEn": "Convenience stores win via denser store locations (접근성) and single-serving packages (소포장).",
+          "mem": "소포장(small pack) + 접근성 향상(easier access)"
+        },
+        {
+          "wordKo": "~을/를 넘어설 것으로 전망된다",
+          "pos": "11주차 2강 쓰기 Q53 · 추월 전망 공식",
+          "meaningEn": "is projected to surpass...",
+          "partnerKo": "도표 '편의점 > 대형 마트' → 편의점 매출액이 대형 마트를 넘어설 것으로 전망된다",
+          "explainEn": "Gold-standard sentence for any Q53 chart with a '>' overtaking symbol!",
+          "mem": "A > B 전망 = A가 B를 넘어설 것으로 전망된다"
+        }
+      ],
+      "extraOX": []
+    }
+  },
+  "12주차 (제96회)": {
+    "1강": {
+      "theme": "제96회 기출 · 산골 초등학교·아빠 차 첫 운전·신문기사 Q25–27 & 쓰기 51·52번",
+      "summary": {
+        "overview": "Slide-verified breakdown of the 96th TOPIK II Exam (제96회 기출문항) Reading Q21–27 & Writing Q51–52: Rural Elementary School Music Transformation, First Solo Drive in Father's Car (with official answer verification for Q23!), All 3 Newspaper Headlines (Q25–27), Dormitory Moving Inquiry (Q51), and Frog Body Temperature (Q52).",
+        "sections": [
+          {
+            "heading": "1. 읽기 기출 지문 핵심 분석 (Q21–24)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q21–22 · 폐교 위기 산골 초등학교의 음악 특성화 변신 (Rural Music School)",
+                "summary": "Facing closure (폐교 위기) due to shrinking enrollment, teachers put their heads together (머리를 맞대고) to save the rural school by transforming it into a music-specialized school. They requested instrument instructors from an arts university (예술대학교) and secured corporate donations (기업 기부) to hold concerts with famous musicians, attracting outside students.",
+                "answer": "Q21 ② 머리를 맞대고 (putting heads together) · Q22 ③ 이 초등학교에서 개최한 음악회에 유명 음악가가 참여했다",
+                "tip": "Trap Check: Instructors came from an arts university (예술대), NOT a corporation; teachers did NOT teach instruments themselves. Compare idioms: 머리를 맞대다(collaborate) vs. 눈을 딱 감다(turn a blind eye / take a leap) vs. 목에 힘을 주다(act arrogant)."
+              },
+              {
+                "title": "Q23–24 · 퇴직한 아빠의 차로 처음 혼자 운전한 출근길 (First Solo Commute Drive)",
+                "summary": "After retiring, the father drove the narrator to work daily. Tired of his nagging (잔소리), the narrator got a license and drove the father's car solo—only to have shaking legs (다리가 후들후들 떨렸다) gripping the wheel in extreme tension, gaining fresh gratitude (새삼 감사함) for the father.",
+                "answer": "Q23 ② 긴장되다 (tense / nervous) · Q24 ① 나는 아빠의 차를 운전해서 회사에 다녀왔다",
+                "tip": "Slide Checkmark Alert: The draft slide checkmark accidentally sat on ① 기대되다, but '다리가 후들후들 떨렸다 / 운전대를 꼭 붙든 채' clearly means ② 긴장되다 (verified in class & official 96th TOPIK key)!"
+              }
+            ]
+          },
+          {
+            "heading": "2. 신문 기사 제목 해독 (Newspaper Headlines Q25–27)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q25 · 모처럼의 황금연휴, 여행사 예약 문의 '껑충'",
+                "summary": "Ahead of a rare extended golden holiday, travel agencies saw reservation inquiries jump sharply.",
+                "answer": "③ 오랜만에 오는 긴 연휴를 맞아 여행사에 예약 상담이 대폭 늘었다",
+                "tip": "모처럼 (for the first time in a long while = 오랜만에) | 황금연휴 (long holiday) | 껑충 (leaping up = 대폭 늘었다)."
+              },
+              {
+                "title": "Q26 · 김민수 '올해의 선수상' 수상 유력, 야구팬들 기대 고조",
+                "summary": "With Kim Min-su strongly favored to win Player of the Year, baseball fans' excitement is surging.",
+                "answer": "③ 김민수가 상을 받을 가능성이 많아 야구팬들의 기대가 높아지고 있다",
+                "tip": "수상 유력 (strong favorite to win = 상을 받을 가능성이 많다) | 기대 고조 (expectations rising = 기대가 높아지고 있다)."
+              },
+              {
+                "title": "Q27 · 지지부진한 태풍 피해 복구, 속 터지는 인주 주민들",
+                "summary": "Because typhoon damage recovery is dragging sluggishly, Inju City residents feel deeply frustrated.",
+                "answer": "④ 태풍 피해 복구가 잘 진행되지 않아 인주 주민들이 답답해하고 있다",
+                "tip": "지지부진하다 (sluggish / stalled = 잘 진행되지 않다) | 속이 터지다 (bursting inside with frustration = 답답해하다)."
+              }
+            ]
+          },
+          {
+            "heading": "3. 핵심 관용어 · 어휘 · 문법 해부 (Key Vocabulary)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "머리를 맞대다",
+                "en": "To put heads together / brainstorm closely",
+                "note": "Q21 Answer: 선생님들이 머리를 맞대고 고민했다"
+              },
+              {
+                "ko": "눈을 딱 감다 / 목에 힘을 주다",
+                "en": "Close eyes tight (ignore/decide) / Act arrogant",
+                "note": "Q21 Idiom distractors"
+              },
+              {
+                "ko": "폐교 / -(으)ㄹ 뻔하다",
+                "en": "School closure / Almost happened (but didn't)",
+                "note": "폐교가 될 뻔한 = almost closed"
+              },
+              {
+                "ko": "협조를 요청하다 / 기부",
+                "en": "To request cooperation / Donation",
+                "note": "예술대에 협조 요청 + 기업 기부 유치"
+              },
+              {
+                "ko": "퇴직하다 (= 은퇴하다) / 잔소리",
+                "en": "To retire / Nagging",
+                "note": "Q23–24 Family narrative vocabulary"
+              },
+              {
+                "ko": "긴장되다 / 안도감 / 새삼",
+                "en": "Tense / Sense of relief / Anew (freshly)",
+                "note": "Q23 Answer (긴장되다) + key closing emotions"
+              },
+              {
+                "ko": "지지부진하다 / 속이 터지다",
+                "en": "Sluggish & stalled / Frustrated to bursting",
+                "note": "Q27 Headline pair → 잘 진행되지 않아 답답해하다"
+              }
+            ]
+          },
+          {
+            "heading": "4. 쓰기 51·52번 핵심 패턴 & 모범 답안 (Writing Q51 & Q52)",
+            "kind": "writing",
+            "items": [
+              {
+                "title": "Q51 · 에르덴의 기숙사 이사 동네 문의 (Community Board — -(스)ㅂ니다체 필수!)",
+                "context": "International student Erdene finds dorm life uncomfortable and plans to move out during vacation, asking which neighborhood is good to live in (safe and close to school).",
+                "model": "㉠ 가려고 합니다 (또는 가고 싶습니다 / 하려고 합니다)\n㉡ 곳이 좋은지 (또는 동네가 좋을지 / 곳으로 갈지)",
+                "patterns": [
+                  "Intention to move: 이번 방학에 이사를 가려고 합니다 / 하려고 합니다 (-습니다체 mandatory).",
+                  "Indirect question before '잘 모르겠습니다': 어느 곳이 좋은지 / 어느 동네가 좋을지 잘 모르겠습니다."
+                ]
+              },
+              {
+                "title": "Q52 · 개구리의 겨울잠·여름잠과 체온 조절 (Expository — -(느)ㄴ다/다체 필수!)",
+                "context": "We usually think frogs only sleep in cold winter, but frogs in hot regions also sleep during intense heat because, unlike humans, frogs cannot regulate their own body temperature.",
+                "model": "㉠ 자는 것은 아니다 (또는 자는 것이 아니다)\n㉡ 하지 못하기 때문이다 (또는 못하기 때문이다)",
+                "patterns": [
+                  "Partial negation contrasting common belief: 꼭 추운 겨울에만 긴 잠을 자는 것은 아니다.",
+                  "Mandatory cause pairing with '왜냐하면': 왜냐하면 ~ 체온 조절을 하지 못하기 때문이다."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "머리를 맞대다",
+          "pos": "12주차 1강 읽기 Q21 정답 · 관용어",
+          "meaningEn": "to put heads together / deliberate collaboratively",
+          "partnerKo": "유의 표현: 서로 모여 함께 의논하다",
+          "explainEn": "Literally touching foreheads together to brainstorm a solution as a team.",
+          "mem": "머리(heads) + 맞대다(put together) = brainstorm"
+        },
+        {
+          "wordKo": "눈을 딱 감다",
+          "pos": "12주차 1강 읽기 Q21 · 관용어",
+          "meaningEn": "to shut one's eyes tight (turn a blind eye / take a decisive plunge)",
+          "partnerKo": "비교: 목에 힘을 주다 (거만하게 굴다)",
+          "explainEn": "Either deliberately overlooking something or making a bold decision despite risk.",
+          "mem": "눈(eyes) + 딱 감다(shut tight)"
+        },
+        {
+          "wordKo": "목에 힘을 주다",
+          "pos": "12주차 1강 읽기 Q21 · 관용어",
+          "meaningEn": "to act arrogant / put on airs",
+          "partnerKo": "유의 표현: 거만하다, 잘난 척하다",
+          "explainEn": "Literally stiffening one's neck to look down on others.",
+          "mem": "목(neck) + 힘(stiffness) = stiff-necked arrogance"
+        },
+        {
+          "wordKo": "폐교 / -(으)ㄹ 뻔하다",
+          "pos": "12주차 1강 읽기 Q21–22 · 어휘·문법",
+          "meaningEn": "school closure / almost happened (but didn't)",
+          "partnerKo": "예문: 폐교가 될 뻔한 초등학교 (거의 닫힐 뻔했지만 살아남음)",
+          "explainEn": "Always indicates a narrow escape—the event did NOT actually happen.",
+          "mem": "폐(閉 close) + 교(校 school) | -ㄹ 뻔하다 = close call"
+        },
+        {
+          "wordKo": "협조를 요청하다 / 기부",
+          "pos": "12주차 1강 읽기 Q22 · 행정 어휘",
+          "meaningEn": "to request cooperation / donation",
+          "partnerKo": "예술대에 협조 요청 + 기업에서 기부 받다",
+          "explainEn": "Frequent TOPIK II news/policy collocations.",
+          "mem": "협조(cooperation) + 요청(request) | 기부(donation)"
+        },
+        {
+          "wordKo": "퇴직하다 (= 은퇴하다)",
+          "pos": "12주차 1강 읽기 Q23–24 · 유의어",
+          "meaningEn": "to retire from a job/career",
+          "partnerKo": "문맥: 아빠가 퇴직하신 뒤 매일 회사에 데려다 주셨다",
+          "explainEn": "퇴직 = leaving a workplace; 은퇴 = retiring from career/public life.",
+          "mem": "퇴직(leave job) ≈ 은퇴(retire)"
+        },
+        {
+          "wordKo": "긴장되다 / 안도감 / 새삼",
+          "pos": "12주차 1강 읽기 Q23–24 · 감정 어휘",
+          "meaningEn": "nervous/tense / sense of relief / anew (freshly)",
+          "partnerKo": "Q23 정답: 긴장되다 (교안 ① 체크 오타 주의!)",
+          "explainEn": "After trembling with tension (긴장), arriving safely brings relief (안도감) and fresh gratitude (새삼).",
+          "mem": "다리가 후들후들 = 긴장되다 | 도착 후 = 안도감"
+        },
+        {
+          "wordKo": "지지부진하다",
+          "pos": "12주차 1강 신문기사 Q27 · 고급 형용사",
+          "meaningEn": "sluggish / stalled / making little progress",
+          "partnerKo": "정답 패러프레이징: 복구가 잘 진행되지 않다",
+          "explainEn": "Classic TOPIK II Q25–27 news headline adjective for slow recovery or stalled talks.",
+          "mem": "지지부진 = dragging with zero progress"
+        },
+        {
+          "wordKo": "속이 터지다",
+          "pos": "12주차 1강 신문기사 Q27 · 관용어",
+          "meaningEn": "to feel bursting with frustration / exasperated",
+          "partnerKo": "정답 패러프레이징: 답답해하다",
+          "explainEn": "Used when delays or unfair situations make people unbearably frustrated.",
+          "mem": "속(inside) + 터지다(burst) = 답답해하다"
+        },
+        {
+          "wordKo": "-(으)ㄴ/는 것은 아니다",
+          "pos": "12주차 1강 쓰기 Q52 · 부분 부정 공식",
+          "meaningEn": "it is not necessarily the case that...",
+          "partnerKo": "예문: 꼭 추운 겨울에만 긴 잠을 자는 것은 아니다",
+          "explainEn": "Essential Q52 sentence structure for overturning a common misconception.",
+          "mem": "꼭 ~만 [동사]는 것은 아니다"
+        },
+        {
+          "wordKo": "왜냐하면 ~기 때문이다",
+          "pos": "12주차 1강 쓰기 Q52 · 이유 호응 공식",
+          "meaningEn": "because... (paired with 왜냐하면)",
+          "partnerKo": "예문: 왜냐하면 체온 조절을 하지 못하기 때문이다",
+          "explainEn": "Whenever a Q52 sentence begins with '왜냐하면', ALWAYS close with '-기 때문이다'!",
+          "mem": "왜냐하면 짝꿍 = 무조건 '-기 때문이다'!"
+        }
+      ],
+      "extraOX": []
+    },
+    "2강": {
+      "theme": "제96회 기출 · 빈칸·내용일치 5지문 & 쓰기 53번 (인주시 마라톤) + 원고지 작성법",
+      "summary": {
+        "overview": "Slide-verified breakdown of all FIVE 96th TOPIK II reading passages (Live Stream '지금 거기', Traditional Solo Music '산조', Chicken Plastic Gloves Polyethylene, Celebrity-Endorsed Consumption, Female Giraffes' Necks) plus Writing Q53 (Inju Marathon Participants) and the 4 essential Manuscript Grid Paper Rules (원고지 작성법).",
+        "sections": [
+          {
+            "heading": "1. 읽기 기출 5지문 핵심 정리 (빈칸 채우기 4문항 & 내용 일치 1문항)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "① 실시간 방송 채널 '지금 거기' (Real-Time Streaming — 빈칸 채우기)",
+                "summary": "Internet channel 'Right There Now' streams unedited live views like Seoul from Namsan or Times Square in New York. Viewers get absorbed in the vivid presence (현장감) as if they actually went there in person.",
+                "answer": "④ 직접 그곳에 가서 바라보는 (going there directly and looking at it)",
+                "tip": "Key nouns: 실시간(real-time) + 현장감(sense of being right there on location) → 마치 직접 그곳에 가서 바라보는 것처럼."
+              },
+              {
+                "title": "② 전통 기악 독주곡 '산조' (Traditional Improvisational Music — 빈칸 채우기)",
+                "summary": "Sanjo is Korean traditional solo instrumental music featuring diverse melodies (가락) and rhythms (장단) played improvisationally (즉흥적) without strict sheet music, delivering fresh emotion at every concert.",
+                "answer": "② 다양한 변화를 주면서 (while giving diverse variations)",
+                "tip": "Eliminate ④ '악보를 보면서 그대로' (opposite of 즉흥적!). Improvising to the live venue atmosphere = 다양한 변화를 주면서."
+              },
+              {
+                "title": "③ 치킨 먹을 때 쓰는 비닐장갑의 비밀 (Polyethylene Gloves — 빈칸 채우기)",
+                "summary": "Disposable plastic gloves used for eating fried chicken are made of polyethylene, whose molecules align more closely with oil than water—so oily grease passes through the glove more easily than water.",
+                "answer": "④ 장갑을 더 쉽게 통과할 (can pass through the glove more easily)",
+                "tip": "Slide Checkmark Alert: The draft slide checkmark accidentally sat on ③ '비닐을 부드럽게 만들', but the official 96th TOPIK answer is ④ '장갑을 더 쉽게 통과할' (oil passes through polyethylene gloves onto fingers!)."
+              },
+              {
+                "title": "④ 유명인 추천 상품 소비 (Celebrity-Endorsed Consumption — 빈칸 채우기)",
+                "summary": "When overwhelmed by choices, consumers rely on celebrities' picks because simply copying what someone they trust chose saves time and reduces the worry of making a bad purchase.",
+                "answer": "③ 선택한 것을 그대로 따르면 (if you simply follow what they chose)",
+                "tip": "Connect '고르는 시간을 줄이고 잘못된 선택에 대한 고민을 덜 수 있다' → 믿는 사람이 선택한 것을 그대로 따르면."
+              },
+              {
+                "title": "⑤ 암컷 기린의 목 길이 변화 (Female Giraffes' Necks — 내용 일치)",
+                "summary": "A 10-year study found female giraffes' necks become a larger share of body length around ages 4–5—the pregnancy period (임신 시기)—as they reach higher leaves for extra nutrition, linking neck length closely to foraging (먹이).",
+                "answer": "③ 암컷 기린은 임신을 하는 시기에 목이 더 길어진다",
+                "tip": "Trap checks: ① 올해부터 [X] (10년간 촬영), ② 먹는 양을 줄인다 [X] (많은 영양분 필요), ④ 관련이 없다 [X] (밀접한 관계가 있다)."
+              }
+            ]
+          },
+          {
+            "heading": "2. 핵심 어휘 · 쓰기 필수 표현 (Key Vocabulary)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "실시간 / 현장감",
+                "en": "Real-time / Sense of being right on the scene",
+                "note": "편집 없이 그대로 보여 주어 현장감을 느끼다"
+              },
+              {
+                "ko": "가락 / 장단 / 즉흥적",
+                "en": "Melody / Rhythmic cycle / Improvisational",
+                "note": "전통 독주 음악 '산조' 핵심 3어휘"
+              },
+              {
+                "ko": "통과하다 / 기름기",
+                "en": "To pass through / Grease, oiliness",
+                "note": "폴리에틸렌 비닐장갑을 기름이 쉽게 통과하다"
+              },
+              {
+                "ko": "먹이 / 밀접한 관계",
+                "en": "Animal food (forage) / Very close relationship",
+                "note": "동물 먹이(≠ 사람 음식) · 먹이 활동과 밀접한 관계"
+              },
+              {
+                "ko": "~(으)ㄴ/는 데에 그쳤다",
+                "en": "Was limited to only / Stopped at",
+                "note": "Q53 contrast formula for modest growth (1.3배 증가하는 데에 그쳤다)"
+              },
+              {
+                "ko": "확산되다 / 활성화되다",
+                "en": "To spread widely / To become revitalized & active",
+                "note": "달리기 문화 확산 · SNS 마라톤 모임 활성화"
+              }
+            ]
+          },
+          {
+            "heading": "3. 쓰기 53번 마스터 공식 & 원고지 작성법 4대 수칙 (인주시 마라톤)",
+            "kind": "writing",
+            "items": [
+              {
+                "title": "자료 요약: 인주시 마라톤 대회 참가자 수의 변화 (한국스포츠연구소, 2013 → 2023)",
+                "context": "• 전체 참가자 수: 2013년 40만 명 → 2023년 100만 명 [2.5배 증가]\n• 연령별 증가율 (10년간): 20~30대 4배 증가 vs. 40~50대 1.3배 증가\n• 원인: ① 건강 관리 관심↑ → 달리기 문화 확산 ② SNS 마라톤 모임 활성화 → 20~30대 참가자↑",
+                "model": "한국스포츠연구소에서 인주시 마라톤 대회 참가자 수의 변화를 조사하였다. 그 결과 인주시의 마라톤 대회 참가자 수는 2013년 40만 명에서 2023년 100만 명으로 2.5배 증가한 것으로 나타났다. 이를 연령별로 살펴보면 20~30대는 지난 10년간 4배 증가한 반면 40~50대는 같은 기간에 1.3배 증가하는 데에 그쳤다. 이러한 변화의 원인은 건강 관리에 대한 관심이 높아져 달리기 문화가 확산되었고 SNS를 통한 마라톤 모임이 활성화되어 20~30대 참가자가 증가하였기 때문인 것으로 보인다.",
+                "patterns": [
+                  "Subgroup transition: 이를 연령별로 살펴보면 A는 4배 증가한 반면 B는 1.3배 증가하는 데에 그쳤다.",
+                  "Manuscript Grid Rule 1 (숫자): Write TWO Arabic digits per box (e.g., [20][13], [40]).",
+                  "Manuscript Grid Rule 2 (영어 대문자): Write ONE uppercase letter per box (e.g., [S][N][S]).",
+                  "Manuscript Grid Rule 3 (문장부호): Never start a new line with a period (.), comma (,), or blank space—squeeze ending punctuation into the last box of the previous line if needed!"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "실시간 / 현장감",
+          "pos": "12주차 2강 읽기 ① · 미디어 어휘",
+          "meaningEn": "real-time / vivid feeling of being on site",
+          "partnerKo": "문맥: 편집 없이 실시간으로 보여 주어 현장감을 느끼게 한다",
+          "explainEn": "Why viewers feel as though they are standing in Namsan or Times Square themselves.",
+          "mem": "현장(on-site scene) + 감(feeling)"
+        },
+        {
+          "wordKo": "가락 / 장단",
+          "pos": "12주차 2강 읽기 ② · 전통 음악 어휘",
+          "meaningEn": "melody line / rhythmic beat cycle",
+          "partnerKo": "문맥: 산조는 다양한 가락과 장단을 즉흥적으로 연주하는 독주곡이다",
+          "explainEn": "Two foundational terms in Korean traditional music passages.",
+          "mem": "가락(melody) + 장단(beat/rhythm)"
+        },
+        {
+          "wordKo": "즉흥적",
+          "pos": "12주차 2강 읽기 ② · 형용사/관형사",
+          "meaningEn": "improvisational / spontaneous",
+          "partnerKo": "반의 개념: 악보를 보면서 그대로 연주하다",
+          "explainEn": "Creating variations on the spot based on the live venue atmosphere.",
+          "mem": "즉(immediate) + 흥(inspiration) = improvised"
+        },
+        {
+          "wordKo": "통과하다",
+          "pos": "12주차 2강 읽기 ③ 정답 키워드 · 동사",
+          "meaningEn": "to pass through / penetrate",
+          "partnerKo": "치킨 비닐장갑(폴리에틸렌)을 기름이 물보다 더 쉽게 통과하다 (교안 ③ 체크 오타 주의!)",
+          "explainEn": "Tested in both Week 12 L2 (polyethylene oil) and Week 9/15 (light passing through water droplets).",
+          "mem": "통과(pass through) — 기름이 비닐장갑을 통과!"
+        },
+        {
+          "wordKo": "그대로 따르다",
+          "pos": "12주차 2강 읽기 ④ 정답 표현",
+          "meaningEn": "to follow exactly as is",
+          "partnerKo": "문맥: 믿는 사람이 선택한 것을 그대로 따르면 고민을 덜 수 있다",
+          "explainEn": "Core logic of celebrity-endorsed consumer psychology.",
+          "mem": "그대로(as is) + 따르다(follow)"
+        },
+        {
+          "wordKo": "먹이 / 밀접한 관계",
+          "pos": "12주차 2강 읽기 ⑤ · 생물 어휘",
+          "meaningEn": "animal food / very close relationship",
+          "partnerKo": "문맥: 기린의 목 길이는 먹이 활동과 밀접한 관계가 있다",
+          "explainEn": "먹이 is specifically for animals; 밀접하다 means tightly connected.",
+          "mem": "먹이(animal food) | 밀접(tightly close)"
+        },
+        {
+          "wordKo": "임신",
+          "pos": "12주차 2강 읽기 ⑤ 정답 키워드",
+          "meaningEn": "pregnancy",
+          "partnerKo": "정답: 암컷 기린은 임신을 하는 시기에 목이 더 길어진다",
+          "explainEn": "Extra nutrition needed during pregnancy drives reaching higher tree leaves.",
+          "mem": "임신 시기(4~5세) → 높은 나뭇잎 → 목 길이 증가"
+        },
+        {
+          "wordKo": "~(으)ㄴ/는 데에 그쳤다",
+          "pos": "12주차 2강 쓰기 Q53 · 핵심 대비 공식",
+          "meaningEn": "was limited to only / stopped at",
+          "partnerKo": "예문: 20~30대는 4배 증가한 반면 40~50대는 1.3배 증가하는 데에 그쳤다",
+          "explainEn": "High-level Q53 expression highlighting modest growth next to a much larger surge.",
+          "mem": "큰 증가(4배) 반면 작은 증가(1.3배) → -는 데에 그쳤다"
+        },
+        {
+          "wordKo": "달리기 문화 확산",
+          "pos": "12주차 2강 쓰기 Q53 · 원인 표현",
+          "meaningEn": "spread of running culture",
+          "partnerKo": "원인 연결: 건강 관리에 대한 관심이 높아져 달리기 문화가 확산되었다",
+          "explainEn": "확산되다 = to spread broadly across society.",
+          "mem": "확산(spread widely)"
+        },
+        {
+          "wordKo": "모임이 활성화되다",
+          "pos": "12주차 2강 쓰기 Q53 · 원인 표현",
+          "meaningEn": "clubs/gatherings become revitalized & active",
+          "partnerKo": "원인 연결: SNS를 통한 마라톤 모임이 활성화되었다",
+          "explainEn": "Very common Q53 verb for growing clubs, markets, or online services.",
+          "mem": "활성화(revitalization/activation)"
+        },
+        {
+          "wordKo": "원고지 작성법 (숫자 2칸·대문자 1칸)",
+          "pos": "12주차 2강 쓰기 · 필수 감점 방지 수칙",
+          "meaningEn": "manuscript grid paper rules (2 digits/box, 1 uppercase letter/box)",
+          "partnerKo": "예: [20][13]년 / [S][N][S] / 줄 첫 칸 문장부호 금지!",
+          "explainEn": "Prevents unnecessary point deductions on TOPIK II Writing Q53–54.",
+          "mem": "숫자 2개씩 [20][23] · 대문자 1개씩 [S][N][S] · 첫 칸 마침표 금지!"
+        }
+      ],
+      "extraOX": []
+    }
+  },
+  "13주차 (제96회 듣기)": {
+    "1강": {
+      "theme": "제96회 듣기 (Q1–12) · 그림·그래프, 이어질 말 & 여자의 다음 행동",
+      "summary": {
+        "overview": "Transitions to the 96th TOPIK II Listening Section (제96회 듣기 Q1–12): Matching Pictures & Graphs (Q1–3), Choosing the Next Response (Q4–8, with Q6 slide-checkmark fix!), and Predicting the Woman's Next Action (Q9–12, mastering speaker tracking & the '먼저' sequence trap).",
+        "sections": [
+          {
+            "heading": "1. [1~3] 알맞은 그림·그래프 고르기 (Preview Options Before Audio!)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q1 · 마트 수박 시식 코너 (Watermelon Tasting Stall)",
+                "summary": "The clerk offers sweet watermelons; the male customer points at the sample plate ('접시 위에 있는 거 한번 먹어 봐도 돼요?') and asks to taste a piece.",
+                "answer": "① 수박 진열대 앞에서 남자가 시식 접시를 가리키며 맛보려 하는 그림",
+                "tip": "Before listening, scan all 4 pictures for key props: 시식 접시(sample plate) vs. 통수박 들고 가기 vs. 요리사 vs. 냉장고."
+              },
+              {
+                "title": "Q2 · 목공방 의자 다리 높이 조절 (Woodworking Chair Adjustment)",
+                "summary": "The woman sits on a handmade chair and says it feels a bit too tall ('나한텐 좀 높은 거 같아'); the man says he will cut the legs shorter ('이 부분을 조금 더 잘라야겠다').",
+                "answer": "② 여자가 의자에 앉아 있고 남자가 의자 다리 아랫부분을 가리키는 그림",
+                "tip": "Match body positions: 여자 = 앉아서 높이 확인 | 남자 = 의자 다리 자를 부분을 가리킴."
+              },
+              {
+                "title": "Q3 · 식품 정기 배달 서비스 이용자 그래프 (Grocery Delivery Graph)",
+                "summary": "Regular delivery of vegetables and eggs has grown steadily over 4 years ('최근 4년간 꾸준히 증가'). Top reasons: ① Fresh & high quality > ② Reasonable price > ③ Convenience.",
+                "answer": "② 이용자 수가 2020→2023년 꾸준히 상승하는 꺾은선 그래프",
+                "tip": "Check BOTH axes & rankings! Graph ① dips down first [X]; donut charts ③ & ④ swap 2nd place (합리적 가격) and 3rd place (편리함) [X]."
+              }
+            ]
+          },
+          {
+            "heading": "2. [4~8] 이어질 수 있는 말 고르기 (Lock Onto the Final Sentence!)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q4–Q5 · 감기약 효과 없음(Q4) & 도자기 체험 일정(Q5)",
+                "summary": "Q4: Pharmacy medicine didn't cure her cold ('잘 안 나아요') → suggest seeing a doctor. Q5: Saturday is busy, Sunday is open ('일요일은 괜찮아') → book for Sunday.",
+                "answer": "Q4 ③ 병원에 한번 가 보지 그래요? · Q5 ① 그럼 일요일로 예약할게.",
+                "tip": "In Q4–8, the second speaker's last sentence always sets up the exact advice, confirmation, or follow-up question."
+              },
+              {
+                "title": "Q6 · 전시장 음료수 반입 금지 (Exhibition Hall Beverage Rule)",
+                "summary": "Man suggests entering an exhibition hall; Woman notices drinks aren't allowed inside ('어, 근데 음료수는 못 갖고 들어가나 봐').",
+                "answer": "② 그러네. 얼른 마시고 들어가자.",
+                "tip": "Slide Checkmark Alert: The draft slide checkmark sat on ①, but agreeing with the rule and finishing the drink quickly (② 그러네. 얼른 마시고 들어가자.) is the official 96th TOPIK answer!"
+              },
+              {
+                "title": "Q7–Q8 · 면접 연락 대기(Q7) & 바지 수선 모양 문의(Q8)",
+                "summary": "Q7: Still 3 PM with no interview callback yet ('벌써 세 시인데...') → reassure him there's still time today. Q8: Tailor warns shortening changes the hem shape ('아랫부분 모양이 좀 달라지는데') → ask if it will look awkward.",
+                "answer": "Q7 ④ 아직 시간이 있으니까 기다려 봐. · Q8 ③ 혹시 모양이 많이 이상해질까요?",
+                "tip": "Watch polite vs. casual speech levels! Q7 uses 반말 (친구 사이 → 기다려 봐); Q8 uses 존댓말 (손님·사장님 → 이상해질까요?)."
+              }
+            ]
+          },
+          {
+            "heading": "3. [9~12] 여자가 이어서 할 행동 (Track Woman vs. Man & '먼저'!)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q9–Q10 · 여행 가방 빌리기(Q9) & 로션 계산(Q10)",
+                "summary": "Q9: Woman tells Minsu '지금 바로 가지러 갈게' (Man pulls out bag [③ trap], Woman goes to pick it up [④]). Q10: Man asks for gift wrapping, but clerk says '계산 먼저 해 드릴 테니까 이쪽으로 오세요.'",
+                "answer": "Q9 ④ 가방을 가지러 간다 · Q10 ② 계산을 해 준다",
+                "tip": "Classic TOPIK Sequence Trap in Q10: Ignore '포장해 주세요' (③) and catch '계산 먼저' (process payment FIRST)! Also tested in Week 15!"
+              },
+              {
+                "title": "Q11–Q12 · 토론대회 수잔 연락(Q11) & 설문 보고서 작성(Q12)",
+                "summary": "Q11: Woman splits tasks: '내가 수잔한테 연락할게(④). 넌 일정 좀 알아봐 줘(②③ = Man's tasks!).' Q12: Woman tells manager '설문 결과를 가지고 바로 보고서 작성하겠습니다(②).'",
+                "answer": "Q11 ④ 수잔에게 연락한다 · Q12 ② 보고서를 작성한다",
+                "tip": "Always separate '내가 ~할게' (Woman's action) from '넌 ~해 줘' (Man's action). Both Q11 and Q12 appear again in Week 15 Finals Review!"
+              }
+            ]
+          },
+          {
+            "heading": "4. 교수님 강조 듣기 핵심 어휘·유의어 (Listening Key Vocab)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "채소 = 야채 / 달걀 = 계란",
+                "en": "Vegetables / Eggs",
+                "note": "Q3 Native vs. Sino-Korean food synonym pairs"
+              },
+              {
+                "ko": "정기적으로 = 규칙적으로",
+                "en": "Regularly / on a fixed schedule",
+                "note": "Q3 식품 정기 배달"
+              },
+              {
+                "ko": "꾸준히 = 지속적으로",
+                "en": "Steadily / continuously",
+                "note": "Q3 그래프 상승 키워드 (4년간 꾸준히 증가)"
+              },
+              {
+                "ko": "합리적이다",
+                "en": "Reasonable / rational (price or choice)",
+                "note": "Q3 가격이 합리적이어서 (2nd place reason)"
+              },
+              {
+                "ko": "수선하다 / 줄이다",
+                "en": "To alter/mend clothes / To shorten",
+                "note": "Q8 바지 길이를 줄이다"
+              },
+              {
+                "ko": "먼저 (순서 함정!)",
+                "en": "First (sequence trap keyword)",
+                "note": "Q10 계산 먼저 해 드릴 테니까 → 포장(X), 계산(O)!"
+              },
+              {
+                "ko": "일정표를 출력하다",
+                "en": "To print out the schedule",
+                "note": "Q11 Man's task distractor"
+              },
+              {
+                "ko": "설문 결과 / 보고서를 작성하다",
+                "en": "Survey results / To draft a report",
+                "note": "Q12 Office listening core collocation"
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "채소 = 야채",
+          "pos": "13주차 1강 듣기 Q3 · 유의어",
+          "meaningEn": "vegetables",
+          "partnerKo": "유의어(O): 채소 = 야채 (같이 출제: 달걀 = 계란)",
+          "explainEn": "Everyday food synonym pair highlighted by Professor Oh during Q3.",
+          "mem": "채소 = 야채 | 달걀 = 계란"
+        },
+        {
+          "wordKo": "정기적으로 = 규칙적으로",
+          "pos": "13주차 1강 듣기 Q3 · 유의어",
+          "meaningEn": "regularly / on a fixed schedule",
+          "partnerKo": "문맥: 식품을 정기적으로 배달받는 서비스",
+          "explainEn": "Describes recurring subscription deliveries (e.g., once every week).",
+          "mem": "정기(fixed period) = 규칙(regular)"
+        },
+        {
+          "wordKo": "꾸준히 = 지속적으로",
+          "pos": "13주차 1강 듣기 Q3 · 그래프 핵심 유의어",
+          "meaningEn": "steadily / continuously",
+          "partnerKo": "문맥: 최근 4년간 이용자가 꾸준히 증가하고 있다",
+          "explainEn": "Signals a smooth, uninterrupted upward line in Q3 listening graphs and Q53 writing!",
+          "mem": "꾸준히(steadily) = 지속적으로(continuously)"
+        },
+        {
+          "wordKo": "합리적이다",
+          "pos": "13주차 1강 듣기 Q3 · 형용사",
+          "meaningEn": "reasonable / rational",
+          "partnerKo": "문맥: 가격이 합리적이어서 (2위 이유)",
+          "explainEn": "Frequently describes fair pricing or sensible consumer decisions.",
+          "mem": "합리적 가격 = reasonable price"
+        },
+        {
+          "wordKo": "길이를 줄이다 / 수선하다",
+          "pos": "13주차 1강 듣기 Q8 · 생활 표현",
+          "meaningEn": "to shorten the length / to alter clothes",
+          "partnerKo": "문맥: 바지 길이를 좀 줄여 주실 수 있나요?",
+          "explainEn": "Common tailor/alteration shop vocabulary in TOPIK listening dialogues.",
+          "mem": "줄이다(shorten) + 수선집(alteration shop)"
+        },
+        {
+          "wordKo": "얼른 마시고 들어가자",
+          "pos": "13주차 1강 듣기 Q6 정답 표현",
+          "meaningEn": "let's drink up quickly and go in",
+          "partnerKo": "교안 ① 체크 오타 주의 → 공식 정답 ②!",
+          "explainEn": "Natural response when realizing drinks cannot be brought into an exhibition hall.",
+          "mem": "얼른 = 빨리 (quickly)"
+        },
+        {
+          "wordKo": "계산 먼저 해 드리다",
+          "pos": "13주차 1강 듣기 Q10 · 순서 함정 키워드",
+          "meaningEn": "to ring up payment first",
+          "partnerKo": "함정 주의: 포장(③)보다 '계산 먼저(②)'가 바로 이어질 행동!",
+          "explainEn": "In Q9–12 listening, words like '먼저' or '바로' pinpoint the immediate next action.",
+          "mem": "포장해 주세요 → 계산 먼저! → ② 계산을 해 준다"
+        },
+        {
+          "wordKo": "일정표를 출력하다",
+          "pos": "13주차 1강 듣기 Q11 · 함정 어휘",
+          "meaningEn": "to print out the schedule",
+          "partnerKo": "남자의 행동(②③) vs. 여자의 행동(④ 수잔에게 연락한다)",
+          "explainEn": "출력하다 = to print (from a computer); watch who says '내가 ~할게'!",
+          "mem": "출력하다 = 프린트하다"
+        },
+        {
+          "wordKo": "보고서를 작성하다",
+          "pos": "13주차 1강 듣기 Q12 정답 표현",
+          "meaningEn": "to write / draft a report",
+          "partnerKo": "비교: 보고서를 제출하다 (작성 후 금요일 전까지 할 일)",
+          "explainEn": "Distinguish immediate action ('바로 보고서 작성하겠습니다') from later deadline ('금요일 전까지 제출').",
+          "mem": "작성하다(draft) 먼저 → 제출하다(submit) 나중"
+        },
+        {
+          "wordKo": "다양화하다",
+          "pos": "13주차 1강 듣기 Q12 · 동사",
+          "meaningEn": "to diversify",
+          "partnerKo": "문맥: 디자인을 다양화한 것도 좋았던 것 같습니다",
+          "explainEn": "Useful business/product vocabulary in both listening and reading.",
+          "mem": "다양(diverse) + -화하다(make/become)"
+        }
+      ],
+      "extraOX": [
+        {
+          "qKo": "1. 채소 = 야채",
+          "qEn": "채소 (vegetables) = 야채 (vegetables)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — 13주차 1강 듣기 3번에서 교수님이 짚어 주신 대표 식품 유의어입니다.",
+          "expEn": "True (O): Both words mean vegetables.",
+          "mem": "채소 = 야채 (O)"
+        },
+        {
+          "qKo": "2. 정기적으로 = 규칙적으로",
+          "qEn": "정기적으로 (regularly) = 규칙적으로 (on a regular schedule)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — 정해진 기간마다 반복한다는 뜻의 유의어입니다.",
+          "expEn": "True (O): Both describe doing something on a fixed, regular schedule.",
+          "mem": "정기적으로 = 규칙적으로 (O)"
+        },
+        {
+          "qKo": "3. 꾸준히 = 지속적으로",
+          "qEn": "꾸준히 (steadily) = 지속적으로 (continuously)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — 끊이지 않고 계속 이어진다는 뜻의 핵심 그래프 유의어입니다.",
+          "expEn": "True (O): Both mean steadily / continuously.",
+          "mem": "꾸준히 = 지속적으로 (O)"
+        },
+        {
+          "qKo": "4. 달걀 = 계란",
+          "qEn": "달걀 (egg, native Korean) = 계란 (egg, Sino-Korean)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — '달걀'(고유어)과 '계란'(한자어)은 같은 뜻의 유의어입니다.",
+          "expEn": "True (O): Native Korean 달걀 equals Sino-Korean 계란.",
+          "mem": "달걀 = 계란 (O)"
+        }
+      ]
+    },
+    "2강": {
+      "theme": "제96회 듣기 (Q13–20) · 내용 일치 & 남자의 중심 생각",
+      "summary": {
+        "overview": "Completes the 96th TOPIK II Listening Section (Q13–20): Factual Content Match (Q13–16: Rainy Camping, Nuri Mart 10th Anniversary, Inju Bicycle Event with Q15 slide-checkmark fix!, Fire Investigator) and Identifying the Man's Central Thought (Q17–20: Theater Popcorn, Quick Apology, Pre-Trip Research, Children's Song Storybooks).",
+        "sections": [
+          {
+            "heading": "1. [13~16] 들은 내용과 같은 것 고르기 (Factual Matching)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q13 · 비 오는 날 캠핑 (Camping in the Rain)",
+                "summary": "Woman asks whether to cancel tomorrow's camping because of rain; Man insists they go, praising the cozy atmosphere and sound of rain on the tent ('텐트 안에서 듣는 빗소리가 얼마나 좋은데').",
+                "answer": "③ 남자는 비가 올 때 하는 캠핑을 좋아한다",
+                "tip": "Verify who has done what: Man has camped in the rain before and loves it; Woman has NEVER tried it ('안 해 봤는데')."
+              },
+              {
+                "title": "Q14 · 누리마트 개업 10주년 특별 행사 (Nuri Mart 10th Anniversary)",
+                "summary": "Celebrating 10 years since opening, Nuri Mart runs a 1-week food-corner discount, gives gifts to customers spending 50,000+ KRW, and extends business hours by 1 hour during the event.",
+                "answer": "② 일주일 동안 영업시간이 늘어난다",
+                "tip": "Key paraphrase: '영업시간도 한 시간 연장하니' → '영업시간이 늘어난다'. Reject ④ '모든 사람' (only 50,000+ KRW buyers!). Also in Week 15!"
+              },
+              {
+                "title": "Q15 · 인주시 자전거대회 (Inju City Bicycle Competition)",
+                "summary": "Over 2,000 citizens joined Inju City Hall's bicycle event, which wrapped up successfully today. Finishing within the time limit earned a medal regardless of rank, earning positive reviews for non-competitive fun.",
+                "answer": "④ 이 대회는 경쟁하지 않고 경기를 즐길 수 있다",
+                "tip": "Slide Checkmark Alert: The draft slide checkmark sat on ③ ('모든 참가자에게 메달' — FALSE, only finishers within the time limit!), whereas ④ ('경쟁 없이 운동을 즐길 수 있어서') is the official 96th TOPIK answer!"
+              },
+              {
+                "title": "Q16 · 화재 조사관의 업무 (Fire Scene Investigator Interview)",
+                "summary": "When a fire occurs, the female investigator rushes to the scene first, hears from the first reporter (최초 신고자), finds the fire's origin point (시작점) to analyze its cause, and then estimates financial damage.",
+                "answer": "④ 여자는 현장에서 불이 처음 나기 시작한 곳을 찾는다",
+                "tip": "Direct paraphrase: '화재의 시작점을 찾아' = '불이 처음 나기 시작한 곳을 찾는다'. Watch sequence trap ③ (she goes to the scene first, then meets the reporter)."
+              }
+            ]
+          },
+          {
+            "heading": "2. [17~20] 남자의 중심 생각 고르기 (Focus on the Man's Opinion!)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q17–Q18 · 영화관 팝콘(Q17) & 빠른 사과(Q18)",
+                "summary": "Q17: Even though Sumi is full, the man insists '팝콘이 있어야 영화관에 온 것 같지.' Q18: Woman hesitates to apologize to Minsu; Man urges sending even a text right away because delay makes misunderstandings grow ('시간이 지나면 오해가 더 커질 수도 있어요').",
+                "answer": "Q17 ③ 영화관에서 팝콘을 먹는 것이 좋다 · Q18 ① 사과를 빨리하는 것이 좋다",
+                "tip": "In Q17–20, ignore the woman's hesitation and extract the man's core belief/advice."
+              },
+              {
+                "title": "Q19–Q20 · 여행 전 사전 조사(Q19) & 동요 그림책(Q20)",
+                "summary": "Q19: Man studies his travel destination thoroughly because '아는 만큼 즐길 수 있다고 생각해서 최대한 조사해서 가고 싶어.' Q20: Author turned children's songs (동요) into storybooks so reluctant young readers can enjoy reading effortlessly ('독서의 즐거움을 느낄 수 있으면 좋겠고요').",
+                "answer": "Q19 ④ 여행지에 대해 많이 알고 가려고 한다 · Q20 ① 아이들이 독서를 즐겁게 생각하면 좋겠다",
+                "tip": "Q19 appears again in Week 15 Final Review! Memorize '아는 만큼 즐길 수 있다' and 최대한 ↔ 최소한."
+              }
+            ]
+          },
+          {
+            "heading": "3. 교수님 강조 반의어·유의어 짝꿍 (Antonyms & Synonyms)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "개업하다 ↔ 폐업하다",
+                "en": "To open a business ↔ To close down permanently",
+                "note": "Q14 누리마트 개업 10주년"
+              },
+              {
+                "ko": "연장하다 ↔ 단축하다",
+                "en": "To extend/lengthen ↔ To shorten/reduce",
+                "note": "Q14 영업시간 연장 = 시간이 늘어나다"
+              },
+              {
+                "ko": "개최하다 = 주최하다",
+                "en": "To host / organize an event",
+                "note": "Q15 인주시청이 개최한 대회"
+              },
+              {
+                "ko": "저조하다 / 체력",
+                "en": "Sluggish & very low / Physical stamina",
+                "note": "Q15 참가율이 저조했다(X, 2천 명 이상 참가!)"
+              },
+              {
+                "ko": "최초 신고자 / 시작점",
+                "en": "First person to report / Origin point",
+                "note": "Q16 시작점 = 불이 처음 나기 시작한 곳"
+              },
+              {
+                "ko": "오해하다 ↔ 이해하다",
+                "en": "To misunderstand ↔ To understand",
+                "note": "Q18 시간이 지나면 오해가 커진다"
+              },
+              {
+                "ko": "사과하다 / 화해하다",
+                "en": "To apologize / To reconcile",
+                "note": "Q18 Interpersonal conflict verbs"
+              },
+              {
+                "ko": "최대한 ↔ 최소한",
+                "en": "Maximum / as much as possible ↔ Minimum",
+                "note": "Q19 최대한 조사해서 가고 싶어"
+              },
+              {
+                "ko": "동요 / 접하다 / 흥미",
+                "en": "Children's song / To encounter / Interest",
+                "note": "Q20 동요로 접했던 걸 책으로 읽다"
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "개업하다 ↔ 폐업하다",
+          "pos": "13주차 2강 듣기 Q14 · 핵심 반의어",
+          "meaningEn": "to open a business ↔ to close down permanently",
+          "partnerKo": "반의어(↔): 개업(open) ↔ 폐업(close)",
+          "explainEn": "Highlighted by Professor Oh during Nuri Mart's 10th anniversary announcement.",
+          "mem": "개(開 open) ↔ 폐(閉 close) + 업(business)"
+        },
+        {
+          "wordKo": "연장하다 ↔ 단축하다",
+          "pos": "13주차 2강 듣기 Q14 · 핵심 반의어",
+          "meaningEn": "to extend/lengthen ↔ to shorten/cut short",
+          "partnerKo": "정답 패러프레이징: 영업시간을 한 시간 연장하다 → 영업시간이 늘어나다",
+          "explainEn": "Essential TOPIK II listening & reading pair for hours, deadlines, and visas.",
+          "mem": "연장(stretch longer) ↔ 단축(shrink shorter)"
+        },
+        {
+          "wordKo": "개최하다 = 주최하다",
+          "pos": "13주차 2강 듣기 Q15 · 유의어",
+          "meaningEn": "to host / organize (an event/competition)",
+          "partnerKo": "문맥: 인주시청이 개최한 '인주자전거대회'",
+          "explainEn": "Very frequent in public broadcast & news listening questions.",
+          "mem": "개최(hold event) = 주최(host event)"
+        },
+        {
+          "wordKo": "저조하다",
+          "pos": "13주차 2강 듣기 Q15 함정 어휘 · 형용사",
+          "meaningEn": "very low / sluggish / poor (turnout or sales)",
+          "partnerKo": "함정 ①: 참가율이 저조했다 (X — 이천 명 이상 참가!)",
+          "explainEn": "Common distractor adjective in news reports (참가율·실적·판매율이 저조하다).",
+          "mem": "저(低 low) + 조(調 tone) = dismal/low"
+        },
+        {
+          "wordKo": "순위와 관계없이",
+          "pos": "13주차 2강 듣기 Q15 · 핵심 표현",
+          "meaningEn": "regardless of rank/placement",
+          "partnerKo": "문맥: 정해진 시간 안에 들어오면 순위와 관계없이 메달을 준다 (교안 ③ 오타 주의 → 정답 ④!)",
+          "explainEn": "Explains why the event is non-competitive—yet NOT everyone gets a medal (must finish in time!).",
+          "mem": "관계없이 = 상관없이 (regardless of)"
+        },
+        {
+          "wordKo": "최초 신고자 / 시작점",
+          "pos": "13주차 2강 듣기 Q16 · 보도 어휘",
+          "meaningEn": "first person to report / starting point (origin)",
+          "partnerKo": "정답 패러프레이징: 화재의 시작점 = 불이 처음 나기 시작한 곳",
+          "explainEn": "Fire investigator interview keywords.",
+          "mem": "최초(very first) + 신고(report) | 시작점(origin)"
+        },
+        {
+          "wordKo": "오해하다 ↔ 이해하다",
+          "pos": "13주차 2강 듣기 Q18 · 핵심 반의어",
+          "meaningEn": "to misunderstand ↔ to understand",
+          "partnerKo": "문맥: 시간이 지나면 오해가 더 커질 수도 있어요",
+          "explainEn": "Supports the man's advice to apologize quickly (사과하다 → 화해하다).",
+          "mem": "오(誤 wrong) ↔ 이(理 reason) + 해(understand)"
+        },
+        {
+          "wordKo": "화해하다",
+          "pos": "13주차 2강 듣기 Q18 · 동사",
+          "meaningEn": "to reconcile / make up after a fight",
+          "partnerKo": "연관 어휘: 사과하다(apologize) → 오해를 풀다 → 화해하다",
+          "explainEn": "Mentioned by Professor Oh alongside 사과하다 and 오해하다.",
+          "mem": "화해 = peace after conflict"
+        },
+        {
+          "wordKo": "최대한 ↔ 최소한",
+          "pos": "13주차 2강 듣기 Q19 · 핵심 반의어",
+          "meaningEn": "maximum / as much as possible ↔ minimum",
+          "partnerKo": "문맥: 최대한 조사해서 가고 싶어",
+          "explainEn": "High-yield TOPIK II adverb pair.",
+          "mem": "대(大 max) ↔ 소(小 min)"
+        },
+        {
+          "wordKo": "아는 만큼 즐길 수 있다",
+          "pos": "13주차 2강 듣기 Q19 · 핵심 표현",
+          "meaningEn": "you can enjoy as much as you know",
+          "partnerKo": "정답: ④ 여행지에 대해 많이 알고 가려고 한다",
+          "explainEn": "Classic Korean proverb-style reasoning tested in Q19 and Week 15 Finals!",
+          "mem": "-(으)ㄴ/는 만큼 = as much as"
+        },
+        {
+          "wordKo": "동요 / 접하다",
+          "pos": "13주차 2강 듣기 Q20 · 핵심 어휘",
+          "meaningEn": "children's song / to come into contact with",
+          "partnerKo": "문맥: 동요로 접했던 걸 책으로 읽으면 부담 없이 독서의 즐거움을 느낀다",
+          "explainEn": "접하다 = encounter/experience for the first time (books, culture, news).",
+          "mem": "동요(nursery rhyme) | 접하다(encounter)"
+        }
+      ],
+      "extraOX": [
+        {
+          "qKo": "1. 개업하다 ↔ 폐업하다",
+          "qEn": "개업하다 (open a business) ↔ 폐업하다 (close a business)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — 가게나 회사를 처음 여는 '개업'과 문을 닫는 '폐업'은 정확한 반의어 관계입니다.",
+          "expEn": "True (O): Opening vs. closing a business are exact antonyms.",
+          "mem": "개업 ↔ 폐업 (O)"
+        },
+        {
+          "qKo": "2. 연장하다 ↔ 단축하다",
+          "qEn": "연장하다 (extend) ↔ 단축하다 (shorten)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — 시간이나 기간을 늘리는 '연장하다'와 줄이는 '단축하다'는 필수 반의어입니다.",
+          "expEn": "True (O): Extending vs. shortening time/duration are exact antonyms.",
+          "mem": "연장 ↔ 단축 (O)"
+        },
+        {
+          "qKo": "3. 개최하다 = 주최하다",
+          "qEn": "개최하다 (hold/host an event) = 주최하다 (host/organize)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — 대회나 행사를 연다는 뜻의 듣기·읽기 고빈출 유의어입니다.",
+          "expEn": "True (O): Both mean to host or organize an event.",
+          "mem": "개최하다 = 주최하다 (O)"
+        },
+        {
+          "qKo": "4. 최대한 ↔ 최소한",
+          "qEn": "최대한 (maximum) ↔ 최소한 (minimum)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — '가장 크게/많이(최대한)'와 '가장 작게/적게(최소한)'는 정확한 반의어입니다.",
+          "expEn": "True (O): Maximum vs. minimum are exact antonyms.",
+          "mem": "최대한 ↔ 최소한 (O)"
+        }
+      ]
+    }
+  },
+  "14주차 (제96회 읽기)": {
+    "1강": {
+      "theme": "제96회 읽기 (Q1–12) · 문법 빈칸·유의표현·광고·안내문·도표·단문 일치",
+      "summary": {
+        "overview": "Slide-verified breakdown of Questions 1–12 from the 96th TOPIK II Reading Section (제96회 읽기 기출): Grammar Blanks (Q1–2, with Q2 slide-checkmark fix!), Grammar Synonyms (Q3–4), Advertisements & Notices (Q5–8), Contest Notice & Delivery Pie Chart (Q9–10), and Short News Passages (Q11–12). All 12 official questions are playable interactively in the Quiz tab!",
+        "sections": [
+          {
+            "heading": "1. [1~4] 문법 빈칸 & 유의 표현 (Grammar Blanks & Equivalents)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q1 · 감기약을 ( ④ 먹고 나서 ) 열이 내렸다",
+                "summary": "Sequential action: after taking cold medicine, the fever went down. Reject ① -느라고 (requires a negative result!), ② -더라도 (even if), and ③ -(으)ㄹ 텐데 (conjecture/regret).",
+                "answer": "④ 먹고 나서 (-고 나서 = -은 후에)",
+                "tip": "Golden Rule: '-느라고' ONLY connects to negative/burdensome results (fever dropping is POSITIVE relief → eliminate ① immediately!)."
+              },
+              {
+                "title": "Q2 · 내일 김밥을 만들려고 재료를 미리 ( ① 준비해 놓았다 )",
+                "summary": "Action completed in advance so its prepared state remains ready for tomorrow ('미리' + '-아/어 놓다' = '-아/어 두다').",
+                "answer": "① 준비해 놓았다 (-아/어 놓다 = 사전 준비 상태 지속)",
+                "tip": "Slide Checkmark Alert: The draft slide checkmark sat on ② '준비하곤 했다' (repeated past habit — impossible with '내일'!), while the true official 96th TOPIK answer is ① '준비해 놓았다'!"
+              },
+              {
+                "title": "Q3–Q4 · -는 바람에 = -(으)ㄴ 탓에 (Q3) & -아야만 했다 = -(으)ㄹ 수밖에 없었다 (Q4)",
+                "summary": "Q3: '버스를 잘못 타는 바람에 늦었다' → unintended negative cause = ① 탄 탓에. Q4: '약속 시간을 미뤄야만 했다' → unavoidable obligation = ④ 미룰 수밖에 없었다.",
+                "answer": "Q3 ① 탄 탓에 · Q4 ④ 미룰 수밖에 없었다",
+                "tip": "Memorize both classic Q3–4 TOPIK II equations: '-는 바람에 = -(으)ㄴ 탓에' (negative cause) and '-아야만 하다 = -(으)ㄹ 수밖에 없다' (no other choice)."
+              }
+            ]
+          },
+          {
+            "heading": "2. [5~8] 광고·안내문 주제 고르기 (Instant Keyword Lock!)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q5–Q6 · 이불 광고(Q5) & 사진관 광고(Q6)",
+                "summary": "Q5: '덮자마자 꿈나라로~ 아침까지 포근하고 따뜻하게!' (cover over oneself + dreamland + cozy) → ② 이불. Q6: '오늘의 추억을 한 장에 / 아름다운 모습 그대로 남기세요.' (one print + memories) → ④ 사진관.",
+                "answer": "Q5 ② 이불 · Q6 ④ 사진관",
+                "tip": "Lock onto 1 killer verb/noun: 덮다 + 포근하다 = 이불 | 한 장 + 추억을 남기다 = 사진관."
+              },
+              {
+                "title": "Q7–Q8 · 안전 운전 캠페인(Q7) & 식당 예약 방법(Q8)",
+                "summary": "Q7: '학교 앞 천천히! 아이들이 있는지 한 번 더 살피세요.' → ① 안전 운전. Q8: '식사를 원하는 날짜와 시간, 인원수를 선택 / 성함과 연락처 입력' → ① 예약 방법.",
+                "answer": "Q7 ① 안전 운전 · Q8 ① 예약 방법",
+                "tip": "Watch the imperatives in Q8: '선택하십시오 / 입력하십시오' = step-by-step instructions → 예약 방법 (not 이용 후기 review!)."
+              }
+            ]
+          },
+          {
+            "heading": "3. [9~12] 안내문·도표·단문 내용 일치 (Notice, Chart & News)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q9–Q10 · 제3회 인주시 영상 노래 대회(Q9) & 택배 배송 물품 도표(Q10)",
+                "summary": "Q9: Video & form emailed Nov 1–15; form downloadable on homepage ('다운로드 = 내려받다'); results posted Nov 29 on homepage. Q10 Chart: 식품 31% > 의류 25% > 화장품 19% > 전자 제품 13% > 운동 용품 8% > 기타 4%.",
+                "answer": "Q9 ③ 신청서는 홈페이지에서 내려받을 수 있다 · Q10 ② 택배로 화장품이 배송되는 비율이 식품보다 낮다",
+                "tip": "Always translate loanwords to native Korean: 다운로드 = 내려받다! In Q10, double-check every rank (식품 31% is #1, 화장품 19% < 식품 31%)."
+              },
+              {
+                "title": "Q11–Q12 · 인주로봇연구소 겨울방학 교육(Q11) & 산길 사고 개 구조(Q12)",
+                "summary": "Q11: Continuing from last year, Inju Robot Institute holds winter-break robot building/controlling classes at the institute, popular with kids dreaming of becoming robot scientists. Q12: When Mr. Kim lost consciousness in a mountain road car crash, his dog ran to a nearby village barking until villagers followed the dog and found him.",
+                "answer": "Q11 ④ 이 프로그램은 로봇 과학자를 꿈꾸는 학생들에게 인기가 많다 · Q12 ④ 사람들은 개를 따라가 사고가 난 것을 알게 되었다",
+                "tip": "Q11 paraphrase: '희망하는 학생들에게 반응이 좋다' = '꿈꾸는 학생들에게 인기가 많다'. Q12 trap check: Mr. Kim lost consciousness—he did NOT send the dog, nor was he hiking!"
+              }
+            ]
+          },
+          {
+            "heading": "4. 핵심 문법 · 어휘 총정리 (Grammar & Vocabulary)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "-고 나서 / -느라고",
+                "en": "After doing / Because of (negative outcome only)",
+                "note": "Q1 Contrast: positive result → -고 나서"
+              },
+              {
+                "ko": "-아/어 놓다 (= -아/어 두다)",
+                "en": "Do in advance and keep the state",
+                "note": "Q2 Answer: 재료를 미리 준비해 놓았다"
+              },
+              {
+                "ko": "-곤 했다 / -는 법이다",
+                "en": "Used to do repeatedly / It is natural/bound to",
+                "note": "Q2 Grammar distractors"
+              },
+              {
+                "ko": "-는 바람에 = -(으)ㄴ 탓에",
+                "en": "Because of (unintended negative result)",
+                "note": "Q3 Exact synonym pair"
+              },
+              {
+                "ko": "-는 김에 / -(으)ㄴ 반면에 / -는 대신에",
+                "en": "While at it / Whereas / Instead of",
+                "note": "Q3 Grammar distractors"
+              },
+              {
+                "ko": "-아야만 하다 = -(으)ㄹ 수밖에 없다",
+                "en": "Must / Have no choice but to",
+                "note": "Q4 Exact synonym pair"
+              },
+              {
+                "ko": "덮다 / 포근하다 / 살피다",
+                "en": "To pull a blanket over / Cozy & warm / To look carefully",
+                "note": "Q5 & Q7 Ad slogan keywords"
+              },
+              {
+                "ko": "다운로드 = 내려받다",
+                "en": "To download",
+                "note": "Q9 Essential loanword-to-Korean paraphrase!"
+              },
+              {
+                "ko": "비율 / 의식을 잃다 / 짖다",
+                "en": "Ratio/percentage / Lose consciousness / To bark",
+                "note": "Q10 & Q12 Reading vocabulary"
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "-고 나서 vs. -느라고",
+          "pos": "14주차 1강 읽기 Q1 · 핵심 문법",
+          "meaningEn": "after doing vs. because of (negative result)",
+          "partnerKo": "예문: 감기약을 먹고 나서 열이 내렸다 (긍정 결과 → -느라고 불가!)",
+          "explainEn": "-느라고 only introduces causes of negative or stressful outcomes.",
+          "mem": "열이 내렸다(긍정) → -고 나서!"
+        },
+        {
+          "wordKo": "-아/어 놓다 (= -아/어 두다)",
+          "pos": "14주차 1강 읽기 Q2 정답 · 핵심 문법",
+          "meaningEn": "to do in advance and keep that state",
+          "partnerKo": "예문: 재료를 미리 준비해 놓았다 (교안 ② 체크 오타 주의 → 공식 정답 ①!)",
+          "explainEn": "Pairs naturally with '미리' (in advance).",
+          "mem": "미리 + -아/어 놓다 = 준비해 놓았다"
+        },
+        {
+          "wordKo": "-곤 했다 / -는 법이다",
+          "pos": "14주차 1강 읽기 Q2 · 문법 선택지",
+          "meaningEn": "used to repeatedly / it is naturally bound to",
+          "partnerKo": "-곤 했다(과거 반복 습관) | -는 법이다(당연한 이치)",
+          "explainEn": "High-frequency TOPIK II Q1–2 grammar distractors.",
+          "mem": "-곤 했다 = 과거 습관 | -는 법이다 = 당연하다"
+        },
+        {
+          "wordKo": "-는 바람에 = -(으)ㄴ 탓에",
+          "pos": "14주차 1강 읽기 Q3 정답 · 유의 문법",
+          "meaningEn": "because of (unintended negative cause)",
+          "partnerKo": "예문: 버스를 잘못 타는 바람에 = 잘못 탄 탓에",
+          "explainEn": "One of the highest-frequency TOPIK II Q3–4 grammar synonym pairs.",
+          "mem": "-는 바람에 = -(으)ㄴ 탓에 (부정 결과 원인)"
+        },
+        {
+          "wordKo": "-는 김에",
+          "pos": "14주차 1강 읽기 Q3 · 문법 선택지",
+          "meaningEn": "while at it / taking the opportunity of",
+          "partnerKo": "유사 표현: -는 길에 (한 기회에 두 가지 일을 함)",
+          "explainEn": "Doing an extra task opportunistically while already doing another.",
+          "mem": "나간 김에 우유도 샀다"
+        },
+        {
+          "wordKo": "-아야만 하다 = -(으)ㄹ 수밖에 없다",
+          "pos": "14주차 1강 읽기 Q4 정답 · 유의 문법",
+          "meaningEn": "must / have no choice but to",
+          "partnerKo": "예문: 약속 시간을 미뤄야만 했다 = 미룰 수밖에 없었다",
+          "explainEn": "Both express unavoidable necessity with no alternative.",
+          "mem": "-아야만 하다 = -(으)ㄹ 수밖에 없다"
+        },
+        {
+          "wordKo": "덮다 / 포근하다",
+          "pos": "14주차 1강 읽기 Q5 · 광고 어휘",
+          "meaningEn": "to cover (with a blanket) / cozy and snug",
+          "partnerKo": "문맥: 덮자마자 꿈나라로~ 아침까지 포근하고 따뜻하게! → 이불",
+          "explainEn": "Classic bedding advertisement keywords.",
+          "mem": "이불을 덮다 + 포근하다"
+        },
+        {
+          "wordKo": "살피다",
+          "pos": "14주차 1강 읽기 Q7 · 동사",
+          "meaningEn": "to look closely / watch out carefully",
+          "partnerKo": "문맥: 아이들이 있는지 한 번 더 살피세요 → 안전 운전",
+          "explainEn": "Used in safety signs and investigations (흔적을 살피다).",
+          "mem": "주위를 살피다 = look around carefully"
+        },
+        {
+          "wordKo": "내려받다 (= 다운로드)",
+          "pos": "14주차 1강 읽기 Q9 정답 패러프레이징",
+          "meaningEn": "to download",
+          "partnerKo": "안내문 '다운로드 가능' → 정답 '내려받을 수 있다'",
+          "explainEn": "TOPIK II loves testing native Korean equivalents of IT loanwords!",
+          "mem": "다운(내려) + 로드(받다) = 내려받다"
+        },
+        {
+          "wordKo": "조종하다 / 반응이 좋다",
+          "pos": "14주차 1강 읽기 Q11 · 어휘",
+          "meaningEn": "to control/pilot / to receive a great response",
+          "partnerKo": "정답 패러프레이징: 반응이 좋다 → 인기가 많다",
+          "explainEn": "로봇을 조종하다 = control/operate a robot.",
+          "mem": "반응이 좋다 = 인기가 많다"
+        },
+        {
+          "wordKo": "의식을 잃다 / 짖다",
+          "pos": "14주차 1강 읽기 Q12 · 보도 어휘",
+          "meaningEn": "to lose consciousness / to bark",
+          "partnerKo": "문맥: 운전자가 의식을 잃자 개가 마을로 달려가 계속 짖었다",
+          "explainEn": "Key narrative verbs from the mountain-road dog rescue news item.",
+          "mem": "의식을 잃다(pass out) | 개가 짖다(dog barks)"
+        }
+      ],
+      "extraOX": [],
+      "extraQuiz": [
+        {
+          "passageKo": "감기약을 (          ) 열이 내렸다.",
+          "passageEn": "After taking the cold medicine, my fever went down.",
+          "qKo": "1. [1~2] (     )에 들어갈 가장 알맞은 것을 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q1] Choose the most appropriate grammar form for the blank.",
+          "o": [
+            "① 먹느라고",
+            "② 먹더라도",
+            "③ 먹을 텐데",
+            "④ 먹고 나서"
+          ],
+          "oEn": [
+            "① -느라고: because of (ONLY for negative/burdensome outcomes)",
+            "② -더라도: even if / even though",
+            "③ -(으)ㄹ 텐데: conjecture / expectation (often with regret or worry)",
+            "④ Correct! -고 나서: after doing (sequential action: took medicine → fever dropped)"
+          ],
+          "a": 3,
+          "expKo": "정답: ④ 먹고 나서 — 감기약을 먹은 후에 열이 내렸다는 시간적 선후 관계이므로 '-고 나서'가 정답입니다. '-느라고'는 뒤에 부정적 결과가 와야 하므로 쓸 수 없습니다.",
+          "expEn": "'-고 나서' expresses sequential completion ('after taking cold medicine, the fever dropped'). '-느라고' cannot be used with a positive relief outcome.",
+          "mem": "열이 내렸다(긍정 결과) → '-느라고'(부정 결과 전용) 탈락! 순차 동작 '④ 먹고 나서'!",
+          "vocabList": [
+            "열이 내리다: fever goes down",
+            "-고 나서: after doing",
+            "-느라고: because of (negative result)",
+            "-더라도: even if"
+          ]
+        },
+        {
+          "passageKo": "내일 김밥을 만들려고 재료를 미리 (          ).",
+          "passageEn": "To make kimbap tomorrow, I prepared the ingredients in advance.",
+          "qKo": "2. [1~2] (     )에 들어갈 가장 알맞은 것을 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q2] Choose the most appropriate grammar form for the blank.",
+          "o": [
+            "① 준비해 놓았다",
+            "② 준비하곤 했다",
+            "③ 준비하면 된다",
+            "④ 준비하는 법이다"
+          ],
+          "oEn": [
+            "① Correct! -아/어 놓았다: prepared in advance and kept ready (= 준비해 두었다)",
+            "② -곤 했다: used to repeatedly do (past habit — does not fit '내일' tomorrow!)",
+            "③ -(으)면 된다: all you need to do is prepare",
+            "④ -는 법이다: it is naturally bound to happen"
+          ],
+          "a": 0,
+          "expKo": "정답: ① 준비해 놓았다 — 내일 쓸 재료를 '미리' 준비하여 그 상태를 유지해 둔다는 뜻이므로 '-아/어 놓다(= -아/어 두다)'가 정확합니다. (※ 교안 슬라이드 체크표시 ②는 편집 오타이며, 제96회 TOPIK 공식 정답 및 교수님 강의 해설은 ①입니다!)",
+          "expEn": "'미리'(in advance) + '내일'(tomorrow) requires '-아/어 놓았다' (completed in advance for future use). Note: The draft slide checkmark on ② was a slide typo; ① is the official 96th TOPIK answer!",
+          "mem": "부사 '미리'의 최강 짝꿍 = '-아/어 놓다 / -아/어 두다' → '① 준비해 놓았다'!",
+          "vocabList": [
+            "미리: in advance",
+            "-아/어 놓다: do in advance and leave ready",
+            "-곤 했다: used to repeatedly",
+            "-는 법이다: naturally bound to"
+          ]
+        },
+        {
+          "passageKo": "버스를 잘못 타는 바람에 수업에 늦었다.\n(밑줄: 타는 바람에)",
+          "passageEn": "Because I got on the wrong bus, I was late for class.",
+          "qKo": "3. [3~4] 다음 밑줄 친 부분('타는 바람에')과 의미가 비슷한 것을 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q3] Choose the option closest in meaning to the underlined phrase.",
+          "o": [
+            "① 탄 탓에",
+            "② 타는 김에",
+            "③ 탄 반면에",
+            "④ 타는 대신에"
+          ],
+          "oEn": [
+            "① Correct! -(으)ㄴ 탓에: because of (cause of a negative outcome)",
+            "② -는 김에: while at it / taking the opportunity",
+            "③ -(으)ㄴ 반면에: whereas / on the other hand",
+            "④ -는 대신에: instead of"
+          ],
+          "a": 0,
+          "expKo": "정답: ① 탄 탓에 — '-는 바람에'와 '-(으)ㄴ 탓에' 모두 의도치 않은 부정적인 결과('수업에 늦었다')의 원인을 나타내는 핵심 유의 문법입니다.",
+          "expEn": "Both '-는 바람에' and '-(으)ㄴ 탓에' introduce the cause of an undesirable result ('was late for class').",
+          "mem": "TOPIK 3~4번 단골 공식: '-는 바람에' = '-(으)ㄴ 탓에' (부정 결과 원인)!",
+          "vocabList": [
+            "-는 바람에: because of (unintended negative result)",
+            "-(으)ㄴ 탓에: due to / blaming (negative result)",
+            "-는 김에: while taking the chance",
+            "-는 대신에: instead of"
+          ]
+        },
+        {
+          "passageKo": "회의가 길어져서 약속 시간을 미뤄야만 했다.\n(밑줄: 미뤄야만 했다)",
+          "passageEn": "Because the meeting ran long, I had no choice but to postpone the appointment.",
+          "qKo": "4. [3~4] 다음 밑줄 친 부분('미뤄야만 했다')과 의미가 비슷한 것을 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q4] Choose the option closest in meaning to the underlined phrase.",
+          "o": [
+            "① 미루기만 했다",
+            "② 미룰 줄 몰랐다",
+            "③ 미루기가 어려웠다",
+            "④ 미룰 수밖에 없었다"
+          ],
+          "oEn": [
+            "① -기만 했다: only kept postponing",
+            "② -(으)ㄹ 줄 몰랐다: didn't know how to / didn't expect to postpone",
+            "③ -기가 어려웠다: was difficult to postpone",
+            "④ Correct! -(으)ㄹ 수밖에 없었다: had no choice but to postpone"
+          ],
+          "a": 3,
+          "expKo": "정답: ④ 미룰 수밖에 없었다 — '-아야/어야만 했다'(반드시 해야 했다)는 다른 선택지가 없었다는 뜻의 '-(으)ㄹ 수밖에 없었다'와 의미가 같습니다.",
+          "expEn": "'-아야만 했다' (strict necessity/obligation) directly matches '-(으)ㄹ 수밖에 없었다' (had no other choice).",
+          "mem": "TOPIK 3~4번 필수 공식: '-아야만 하다' = '-(으)ㄹ 수밖에 없다'!",
+          "vocabList": [
+            "미루다: to postpone / delay",
+            "-아야만 하다: must / have to",
+            "-(으)ㄹ 수밖에 없다: have no choice but to",
+            "-기만 하다: only do"
+          ]
+        },
+        {
+          "passageKo": "덮자마자 꿈나라로~\n아침까지 포근하고 따뜻하게!",
+          "passageEn": "Off to dreamland the moment you pull it over yourself~ Cozy and warm until morning!",
+          "qKo": "5. [5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q5] Choose what this advertisement is about.",
+          "o": [
+            "① 장갑",
+            "② 이불",
+            "③ 화장품",
+            "④ 손수건"
+          ],
+          "oEn": [
+            "① Gloves (끼다)",
+            "② Correct! Blanket / Duvet (이불을 덮다 + 꿈나라 + 포근하다)",
+            "③ Cosmetics (바르다)",
+            "④ Handkerchief (닦다)"
+          ],
+          "a": 1,
+          "expKo": "정답: ② 이불 — '덮다'(이불을 덮다), '꿈나라'(잠), '아침까지 포근하고 따뜻하게'라는 표현이 모두 '이불'을 가리킵니다.",
+          "expEn": "'덮다' (pull over oneself), '꿈나라' (dreamland/sleep), and '포근하고 따뜻하게' (cozy and warm till morning) all point unmistakably to a blanket (이불).",
+          "mem": "동사 '덮다' + '꿈나라' + '포근하다' = 1초 정답 '② 이불'!",
+          "vocabList": [
+            "덮다: to cover oneself (with a blanket)",
+            "꿈나라: dreamland (sleep)",
+            "포근하다: cozy, soft, and warm",
+            "손수건: handkerchief"
+          ]
+        },
+        {
+          "passageKo": "오늘의 추억을 한 장에\n아름다운 모습 그대로 남기세요.",
+          "passageEn": "Today's memories in a single print. Preserve your beautiful appearance just as it is.",
+          "qKo": "6. [5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q6] Choose what this advertisement is about.",
+          "o": [
+            "① 서점",
+            "② 은행",
+            "③ 빨래방",
+            "④ 사진관"
+          ],
+          "oEn": [
+            "① Bookstore",
+            "② Bank",
+            "③ Laundromat",
+            "④ Correct! Photo studio (오늘의 추억을 한 장에 남기세요)"
+          ],
+          "a": 3,
+          "expKo": "정답: ④ 사진관 — '추억을 한 장에'(사진 한 장), '아름다운 모습 그대로 남기세요'는 사진을 찍는 '사진관' 광고 문구입니다.",
+          "expEn": "'추억을 한 장에' (memories on one print) and '모습 그대로 남기세요' (preserve your appearance) describe a photo studio (사진관).",
+          "mem": "'추억 + 한 장 + 모습 그대로 남기다' = '④ 사진관'!",
+          "vocabList": [
+            "추억: memories",
+            "한 장: one sheet/print",
+            "그대로 남기다: preserve as is",
+            "사진관: photo studio"
+          ]
+        },
+        {
+          "passageKo": "학교 앞 천천히!\n아이들이 있는지 한 번 더 살피세요.",
+          "passageEn": "Slow down in front of schools! Check one more time to see if there are children.",
+          "qKo": "7. [5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q7] Choose what this notice is about.",
+          "o": [
+            "① 안전 운전",
+            "② 건강 관리",
+            "③ 전기 절약",
+            "④ 환경 보호"
+          ],
+          "oEn": [
+            "① Correct! Safe driving (slow down in school zones & watch for children)",
+            "② Health management",
+            "③ Saving electricity",
+            "④ Environmental protection"
+          ],
+          "a": 0,
+          "expKo": "정답: ① 안전 운전 — 어린이 보호구역('학교 앞')에서 속도를 줄이고('천천히') 아이들이 있는지 주의 깊게 확인('살피세요')하라는 '안전 운전' 안내입니다.",
+          "expEn": "Slowing down in front of a school and watching out for children is a safe driving (안전 운전) campaign.",
+          "mem": "'학교 앞 천천히 + 아이들 살피세요' = '① 안전 운전'!",
+          "vocabList": [
+            "안전 운전: safe driving",
+            "살피다: to look closely / check carefully",
+            "전기 절약: electricity saving",
+            "환경 보호: environmental protection"
+          ]
+        },
+        {
+          "passageKo": "• 식사를 원하는 날짜와 시간, 인원수를 선택하십시오.\n• 연락 받을 분의 성함과 연락처를 입력하십시오.",
+          "passageEn": "• Please select your desired dining date, time, and number of guests.\n• Please enter the name and contact number of the person to be reached.",
+          "qKo": "8. [5~8] 다음은 무엇에 대한 글인지 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q8] Choose what this guide is about.",
+          "o": [
+            "① 예약 방법",
+            "② 일정 문의",
+            "③ 이용 후기",
+            "④ 제품 소개"
+          ],
+          "oEn": [
+            "① Correct! How to make a reservation (select date/time/party size & enter contact info)",
+            "② Schedule inquiry",
+            "③ User review",
+            "④ Product introduction"
+          ],
+          "a": 0,
+          "expKo": "정답: ① 예약 방법 — 식사 날짜·시간·인원수를 선택하고 성함과 연락처를 입력하라고 절차를 안내하므로 '예약 방법'에 대한 글입니다.",
+          "expEn": "Instructing users step-by-step to choose dining date, time, party size, and contact info clearly explains how to make a reservation (예약 방법).",
+          "mem": "'날짜·시간·인원수 선택 + 성함·연락처 입력' = '① 예약 방법'!",
+          "vocabList": [
+            "인원수: number of people",
+            "성함: name (honorific)",
+            "연락처: contact info",
+            "입력하다: to input/enter"
+          ]
+        },
+        {
+          "passageKo": "[제3회 인주시 영상 노래 대회]\n• 제출 방법: 노래하는 영상과 신청서를 이메일(norae@inju.go.kr)로 전송\n  ※ 신청서는 인주시청 홈페이지 게시판에서 다운로드 가능\n• 제출 기간: 2024년 11월 1일(금)~15일(금)\n• 결과 발표: 11월 29일(금), 인주시청 홈페이지 게시",
+          "passageEn": "[3rd Inju City Video Singing Contest]\n• Submission: Email singing video + application form to norae@inju.go.kr (Application form available for download on Inju City Hall website bulletin board)\n• Submission Period: Nov 1 (Fri) – Nov 15 (Fri), 2024\n• Results Announcement: Nov 29 (Fri), posted on Inju City Hall website",
+          "qKo": "9. [9~12] 다음 글의 내용과 같은 것을 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q9] Choose the statement that matches the notice.",
+          "o": [
+            "① 결과는 이메일로 알려 준다.",
+            "② 11월 29일까지 신청서를 내야 한다.",
+            "③ 신청서는 홈페이지에서 내려받을 수 있다.",
+            "④ 노래하는 영상은 직접 가서 제출해야 한다."
+          ],
+          "oEn": [
+            "① False: Results are posted on the City Hall website, not emailed.",
+            "② False: Nov 29 is the results date; submissions close Nov 15.",
+            "③ Correct! The application form can be downloaded (다운로드 = 내려받다) from the website.",
+            "④ False: Videos are submitted via email, not in person."
+          ],
+          "a": 2,
+          "expKo": "정답: ③ — 안내문에 '신청서는 인주시청 홈페이지 게시판에서 다운로드 가능'이라고 나와 있으며, '다운로드 = 내려받다'이므로 ③이 정확히 일치합니다.",
+          "expEn": "'홈페이지 게시판에서 다운로드 가능' paraphrases directly to '홈페이지에서 내려받을 수 있다' (다운로드 = 내려받다).",
+          "mem": "필수 어휘 치환: '다운로드 가능' = '내려받을 수 있다' → ③!",
+          "vocabList": [
+            "전송하다: to transmit/send",
+            "내려받다: to download (= 다운로드)",
+            "게시하다: to post (on a board/site)",
+            "직접: in person / directly"
+          ]
+        },
+        {
+          "passageKo": "[도표: 택배로 가장 많이 배송되는 물건은?]\n<조사 대상: 2023년 인주택배 배송 물품>\n• 식품: 31% (1위)\n• 의류: 25% (2위)\n• 화장품: 19% (3위)\n• 전자 제품: 13% (4위)\n• 운동 용품: 8% (5위)\n• 기타: 4% (6위)",
+          "passageEn": "[Chart: Most Frequently Delivered Parcel Items — 2023 Inju Parcel Service]\nFood 31% (1st) · Clothing 25% (2nd) · Cosmetics 19% (3rd) · Electronics 13% (4th) · Sports Gear 8% (5th) · Others 4% (6th)",
+          "qKo": "10. [9~12] 다음 도표의 내용과 같은 것을 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q10] Choose the statement that matches the chart.",
+          "o": [
+            "① 택배로 배송되는 물건 중 의류가 가장 많다.",
+            "② 택배로 화장품이 배송되는 비율이 식품보다 낮다.",
+            "③ 택배로 운동 용품이 배송되는 비율은 10%가 넘는다.",
+            "④ 택배로 전자 제품이 배송되는 비율이 두 번째로 높다."
+          ],
+          "oEn": [
+            "① False: Food (31%) is #1, while clothing (25%) is #2.",
+            "② Correct! Cosmetics (19%) is lower than food (31%).",
+            "③ False: Sports gear is 8%, which does not exceed 10%.",
+            "④ False: Electronics (13%) is 4th, not 2nd."
+          ],
+          "a": 1,
+          "expKo": "정답: ② — 도표에서 화장품은 19%, 식품은 31%이므로 화장품의 배송 비율이 식품보다 낮다는 ②가 맞습니다.",
+          "expEn": "Cosmetics (19%) is clearly lower than food (31%), making ② exact.",
+          "mem": "수치 대조: 식품 31% > 의류 25% > 화장품 19% → 화장품 < 식품 (②)!",
+          "vocabList": [
+            "배송되다: to be delivered",
+            "의류: clothing / apparel",
+            "비율: ratio / percentage",
+            "넘다: to exceed"
+          ]
+        },
+        {
+          "passageKo": "인주로봇연구소는 작년에 이어 올해에도 겨울 방학을 맞은 인주시 초등 학생들을 대상으로 교육 프로그램을 운영한다. 여기에 참여하는 학생들은 연구소에서 직접 로봇을 만들어 보고 조종하는 체험을 할 수 있다. 이 프로그램은 로봇 과학자가 되기를 희망하는 학생들에게 특히 반응이 좋다. 연구소는 내년 겨울 방학에도 이 프로그램을 진행할 예정이다.",
+          "passageEn": "Following last year, Inju Robot Institute is again running an educational program this winter break for Inju elementary students. Participating students can directly build and control robots at the institute. The program is especially well received by students hoping to become robot scientists. The institute plans to run it again next winter break.",
+          "qKo": "11. [9~12] 다음 글의 내용과 같은 것을 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q11] Choose the statement that matches the passage.",
+          "o": [
+            "① 이 프로그램은 올해 처음 시작됐다.",
+            "② 내년에는 이 프로그램이 학기 중에 진행된다.",
+            "③ 연구소의 과학자가 학교로 직접 가서 교육을 해 준다.",
+            "④ 이 프로그램은 로봇 과학자를 꿈꾸는 학생들에게 인기가 많다."
+          ],
+          "oEn": [
+            "① False: It ran last year too ('작년에 이어 올해에도').",
+            "② False: Next year it will also run during winter break ('내년 겨울 방학에도'), not during the semester.",
+            "③ False: Students experience it AT the institute ('연구소에서 직접'), not at school.",
+            "④ Correct! Well received by students hoping to become robot scientists ('희망하는 학생들에게 반응이 좋다')."
+          ],
+          "a": 3,
+          "expKo": "정답: ④ — 본문의 '로봇 과학자가 되기를 희망하는 학생들에게 특히 반응이 좋다'가 ④ '로봇 과학자를 꿈꾸는 학생들에게 인기가 많다'로 정확히 패러프레이징되었습니다.",
+          "expEn": "'희망하는 학생들에게 특히 반응이 좋다' paraphrases directly to '꿈꾸는 학생들에게 인기가 많다'.",
+          "mem": "패러프레이징: '희망하다 = 꿈꾸다' & '반응이 좋다 = 인기가 많다' → ④!",
+          "vocabList": [
+            "작년에 이어: continuing from last year",
+            "조종하다: to control / operate",
+            "희망하다: to hope / aspire",
+            "반응이 좋다: well received / popular"
+          ]
+        },
+        {
+          "passageKo": "지난 23일, 한 차량이 산길에서 미끄러지는 사고가 발생했다. 이 사고로 차를 운전하던 김 씨가 의식을 잃자 함께 있던 김 씨의 개가 차에서 빠져 나와 근처 마을로 달려갔다. 주인 없는 개가 계속 짖는 것을 이상하게 여긴 마을 사람들이 개를 따라가 김 씨를 발견했다. 사람들의 신고로 김 씨는 병원으로 옮겨져 치료 중이다.",
+          "passageEn": "On the 23rd, a vehicle skidded on a mountain road and crashed. When driver Mr. Kim lost consciousness, his dog escaped from the car and ran to a nearby village. Finding it strange that an unaccompanied dog kept barking, villagers followed the dog and discovered Mr. Kim. After their report, Mr. Kim was taken to a hospital and is receiving treatment.",
+          "qKo": "12. [9~12] 다음 글의 내용과 같은 것을 고르십시오.",
+          "qEn": "[14주차 1강 · 제96회 읽기 Q12] Choose the statement that matches the passage.",
+          "o": [
+            "① 김 씨는 개를 근처 마을로 보냈다.",
+            "② 김 씨는 등산을 하다가 사고를 당했다.",
+            "③ 마을 사람들이 키우던 개가 김 씨를 발견했다.",
+            "④ 사람들은 개를 따라가 사고가 난 것을 알게 되었다."
+          ],
+          "oEn": [
+            "① False: Mr. Kim lost consciousness; the dog escaped and ran on its own.",
+            "② False: He was driving on a mountain road, not hiking.",
+            "③ False: It was Mr. Kim's own dog, not the villagers' dog.",
+            "④ Correct! Villagers followed the barking dog and discovered the accident/Mr. Kim."
+          ],
+          "a": 3,
+          "expKo": "정답: ④ — '마을 사람들이 개를 따라가 김 씨를 발견했다'와 ④ '사람들은 개를 따라가 사고가 난 것을 알게 되었다'가 일치합니다. 김 씨는 의식을 잃었으므로 개를 보낸 것(①)이 아닙니다.",
+          "expEn": "Villagers thought the barking dog was strange, followed it, and discovered Mr. Kim at the crash site (④).",
+          "mem": "주어·상황 확인: 의식 잃음(①X) · 운전 중(②X) · 김 씨의 개(③X) → 마을 사람들이 개를 따라가 발견(④O)!",
+          "vocabList": [
+            "미끄러지다: to slip / skid",
+            "의식을 잃다: to lose consciousness",
+            "빠져나오다: to escape / get out",
+            "이상하게 여기다: to find strange"
+          ]
+        }
+      ]
+    },
+    "2강": {
+      "theme": "제96회 읽기 (Q13–20) · 순서 배열, 빈칸 채우기 & 주제 찾기",
+      "summary": {
+        "overview": "Slide-verified breakdown of Questions 13–20 from the 96th TOPIK II Reading Section (제96회 읽기 기출): Paragraph Ordering (Q13 Overseas Travel Postcard, Q14 Ring-Shaped Donut Origin, Q15 Cat Whiskers), Blank-Filling (Q16 Movie Prop Phone Numbers, Q17 Extended Oil Reserves, Q18 Joseon Supyogyo Bridge), and Connector + Main Theme (Q19–20 Asking Specific Questions). All 8 official questions are playable interactively in the Quiz tab!",
+        "sections": [
+          {
+            "heading": "1. [13~15] 글의 순서 배열 (Check Choices First & Track Demonstratives!)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q13 · 첫 해외여행과 가족 엽서 (Overseas Travel Postcard)",
+                "summary": "(가) First trip abroad in college → (다) Wanted gifts for family but lacked money → (라) Wrote travel stories on scenic postcards → (나) Family was deeply moved by 'that postcard' (그 엽서).",
+                "answer": "② (가) – (다) – (라) – (나)",
+                "tip": "Never place a demonstrative ('그 엽서' in 나) before the noun is introduced ('엽서' in 라)! That immediately locks (라) → (나)."
+              },
+              {
+                "title": "Q14 · 도넛의 고리 모양 탄생 (Origin of the Donut Hole)",
+                "summary": "(다) Originally fried as round dough → (나) However (그런데), the center often stayed raw → (라) Someone carved out (파내다) the center into a ring shape → (가) The ring-shaped dough cooked evenly all through.",
+                "answer": "③ (다) – (나) – (라) – (가)",
+                "tip": "Classic 4-step story arc: Original state (다) → Problem with '그런데' (나) → Solution '파내 고리 모양' (라) → Result '고리 모양의 반죽' (가)."
+              },
+              {
+                "title": "Q15 · 고양이 수염의 두 가지 기능 (Functions of Cat Whiskers)",
+                "summary": "(나) Cats walk steadily on high, narrow walls → (다) Because (~기 때문이다) whiskers sense wind direction for balance → (가) Additionally (또한), whiskers express mood → (라) Pull back when scared, lower when relaxed.",
+                "answer": "① (나) – (다) – (가) – (라)",
+                "tip": "Pair signals tightly: Observation (나) + Cause '~기 때문이다' (다), then Addition '또한' (가) + Concrete examples (라)."
+              }
+            ]
+          },
+          {
+            "heading": "2. [16~20] 빈칸 채우기 & 글의 주제 찾기 (Blanks & Main Idea)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q16 · 영화 속 가상 전화번호 제공 (Movie Prop Phone Numbers)",
+                "summary": "If real phone numbers appear in films, curious viewers call and disrupt owners' lives. To prevent such harm (피해를 막기 위해), the Korean Film Council secures safe unassigned numbers for filmmakers.",
+                "answer": "① 피해를 막기 위해 (to prevent harm/damage)",
+                "tip": "Look at '이와 같은 ( )' referring back to '일상생활이 힘들어질 수 있다' → harm/damage (피해) → 피해를 막기 위해 (= 예방하다·방지하다)."
+              },
+              {
+                "title": "Q17 · 석유 사용 가능 기간 증가 (Extended Petroleum Reserves)",
+                "summary": "30 years ago experts warned oil would run out in 40 years; today they predict 50+ more years because improved exploration technology discovered more deposits.",
+                "answer": "③ 사용 가능 기간이 늘어난 (the usable period has extended)",
+                "tip": "Compare the two numbers: 40년 후 고갈 경고 → 앞으로도 50년 이상 사용 가능 = 사용 가능 기간이 늘어난 이유."
+              },
+              {
+                "title": "Q18 · 조선 시대 수표교의 물 높이 측정 (Supyogyo Bridge Water Gauge)",
+                "summary": "Joseon-era stone bridge Supyogyo was built to prepare for floods (홍수 피해 대비). Regular interval marks on its stone pillars allowed officials to easily track changes in river height (강물의 높이 변화) and alert citizens to evacuate.",
+                "answer": "① 강물의 높이 변화를 (changes in the river's water level)",
+                "tip": "The very next sentence gives the answer away: '강물이 높아지는지를 수시로 확인하고' = 강물의 높이 변화!"
+              },
+              {
+                "title": "Q19–Q20 · 구체적인 질문의 힘 (The Art of Asking Good Questions)",
+                "summary": "Vague questions ('What will sell well?') fail to yield answers. On the contrary (반면), specific questions ('What should we improve in current products?') produce helpful, concrete answers.",
+                "answer": "Q19 ④ 반면 · Q20 ② 도움이 되는 답을 얻으려면 질문을 잘해야 한다",
+                "tip": "Q19 contrasts vague (막연하게 → 대답이 잘 안 나옴) vs. specific (구체적 → 도움이 되는 답) → ④ 반면. Q20 rejects ④ '추상적인 질문' (opposite!)."
+              }
+            ]
+          },
+          {
+            "heading": "3. 핵심 어휘 · 유의어 정리 (Key Vocabulary)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "파내다 / 고리 모양 / 골고루",
+                "en": "To carve/scoop out / Ring shape / Evenly",
+                "note": "Q14 도넛 반죽 가운데를 파내다"
+              },
+              {
+                "ko": "균형을 잡다 / 기분을 드러내다",
+                "en": "To keep balance / To reveal one's mood",
+                "note": "Q15 고양이 수염 2가지 기능"
+              },
+              {
+                "ko": "호기심 / 확보하다",
+                "en": "Curiosity / To secure in advance",
+                "note": "Q16 호기심에 전화하다 · 안전한 번호 확보"
+              },
+              {
+                "ko": "피해를 막다 (= 예방하다 · 방지하다)",
+                "en": "To prevent harm / damage",
+                "note": "Q16 Professor's synonym trio"
+              },
+              {
+                "ko": "경고하다 / 예측하다",
+                "en": "To warn / To predict",
+                "note": "Q17 에너지 전문가 30년 전 경고 vs. 현재 예측"
+              },
+              {
+                "ko": "대비하다 (= 준비하다) / 수시로 (= 자주)",
+                "en": "To prepare against / Frequently, at any time",
+                "note": "Q18 Professor's synonym pairs"
+              },
+              {
+                "ko": "기둥 / 대피하다",
+                "en": "Pillar, column / To evacuate",
+                "note": "Q18 수표교 돌기둥 · 홍수 대피"
+              },
+              {
+                "ko": "막연하다 ↔ 구체적이다 / 개선하다",
+                "en": "Vague ↔ Specific / To improve",
+                "note": "Q19–20 Contrast pair + key verb"
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "감동적이다 / 풍경",
+          "pos": "14주차 2강 읽기 Q13 · 어휘",
+          "meaningEn": "touching, moving / scenery, landscape",
+          "partnerKo": "문맥: 그 나라 풍경이 담긴 엽서에 여행 이야기를 담아 보냈다",
+          "explainEn": "Core descriptive words in narrative sequencing passages.",
+          "mem": "풍경(scenery) + 엽서(postcard)"
+        },
+        {
+          "wordKo": "파내다 / 골고루",
+          "pos": "14주차 2강 읽기 Q14 · 동사/부사",
+          "meaningEn": "to carve/hollow out / evenly throughout",
+          "partnerKo": "문맥: 반죽의 가운데를 파내 고리 모양으로 만들어 골고루 익었다",
+          "explainEn": "파내다 = dig/scoop out from inside; 골고루 = evenly without missing any part.",
+          "mem": "가운데 파내다 → 기름에 골고루 익다"
+        },
+        {
+          "wordKo": "균형을 잡다 / 드러내다",
+          "pos": "14주차 2강 읽기 Q15 · 핵심 연어",
+          "meaningEn": "to keep balance / to reveal, express",
+          "partnerKo": "고양이 수염: 몸의 균형을 잡다 + 기분을 드러내다",
+          "explainEn": "Two core collocations used across TOPIK II science passages.",
+          "mem": "균형(balance) + 잡다 | 기분 + 드러내다(show)"
+        },
+        {
+          "wordKo": "호기심",
+          "pos": "14주차 2강 읽기 Q16 · 명사",
+          "meaningEn": "curiosity (= 알고 싶은 마음)",
+          "partnerKo": "문맥: 실제 번호가 나오면 호기심에 전화하는 사람이 생긴다",
+          "explainEn": "Frequently appears in psychology and media reading passages.",
+          "mem": "호기심 = 알고 싶은 마음"
+        },
+        {
+          "wordKo": "피해를 막다 (= 예방하다·방지하다)",
+          "pos": "14주차 2강 읽기 Q16 정답 · 유의어",
+          "meaningEn": "to prevent damage / harm",
+          "partnerKo": "유의 표현: 피해를 예방하다, 피해를 방지하다",
+          "explainEn": "Professor Oh highlighted all three synonyms for preventing harm.",
+          "mem": "막다 = 예방하다 = 방지하다"
+        },
+        {
+          "wordKo": "확보하다",
+          "pos": "14주차 2강 읽기 Q16 · 동사",
+          "meaningEn": "to secure / reserve beforehand",
+          "partnerKo": "문맥: 전화번호를 확보해 두다 (cf. 10주차 예산 확보)",
+          "explainEn": "Appeared in BOTH Week 10 (예산 확보) and Week 14 (전화번호 확보)!",
+          "mem": "확보하다 = 미리 안전하게 얻어 두다"
+        },
+        {
+          "wordKo": "경고하다 / 예측하다",
+          "pos": "14주차 2강 읽기 Q17 · 동사",
+          "meaningEn": "to warn / to predict, forecast",
+          "partnerKo": "30년 전 고갈을 경고했다 ↔ 현재 50년 이상을 예측한다",
+          "explainEn": "Essential academic verbs for science & economy passages.",
+          "mem": "경고(warning) vs. 예측(prediction)"
+        },
+        {
+          "wordKo": "대비하다 (= 준비하다)",
+          "pos": "14주차 2강 읽기 Q18 · 유의어",
+          "meaningEn": "to prepare against (future risk/disaster)",
+          "partnerKo": "문맥: 홍수 피해에 대비하기 위해 만든 다리",
+          "explainEn": "Specifically used for preparing ahead of crises, exams, or disasters.",
+          "mem": "홍수에 대비하다 = 시험에 대비하다"
+        },
+        {
+          "wordKo": "수시로 (= 자주)",
+          "pos": "14주차 2강 읽기 Q18 · 부사 유의어",
+          "meaningEn": "frequently / at any time as needed",
+          "partnerKo": "문맥: 비가 오면 강물이 높아지는지를 수시로 확인했다",
+          "explainEn": "Highlighted directly by Professor Oh in Week 14 Lesson 2.",
+          "mem": "수시로 = 때를 가리지 않고 자주"
+        },
+        {
+          "wordKo": "대피하다",
+          "pos": "14주차 2강 읽기 Q18 · 안전 어휘",
+          "meaningEn": "to evacuate / take shelter",
+          "partnerKo": "문맥: 홍수가 날 것 같으면 사람들에게 알려 대피하도록 했다",
+          "explainEn": "Key disaster-safety verb (대피소 = evacuation shelter).",
+          "mem": "피(避 avoid) → 위험을 피해 대피하다"
+        },
+        {
+          "wordKo": "막연하다 ↔ 구체적이다",
+          "pos": "14주차 2강 읽기 Q19–20 · 핵심 반의어",
+          "meaningEn": "vague, abstract ↔ concrete, specific",
+          "partnerKo": "막연한 질문(답 안 나옴) ↔ 구체적인 질문(도움이 되는 답)",
+          "explainEn": "Also connects to Q20 distractor ④ '추상적인 질문' (abstract = 막연한).",
+          "mem": "막연·추상(vague) ↔ 구체적(specific)"
+        },
+        {
+          "wordKo": "개선하다",
+          "pos": "14주차 2강 읽기 Q19–20 · 동사",
+          "meaningEn": "to improve / reform",
+          "partnerKo": "문맥: 지금까지의 제품에서 무엇을 개선할까?",
+          "explainEn": "High-frequency TOPIK II business/policy verb (문제를 개선하다).",
+          "mem": "개(改 change) + 선(善 good) = make better"
+        }
+      ],
+      "extraOX": [],
+      "extraQuiz": [
+        {
+          "passageKo": "(가) 대학생 때 처음으로 해외여행을 가게 되었다.\n(나) 가족들은 그 엽서를 받고 아주 감동적이었다고 한다.\n(다) 여행지에서 가족들을 위한 선물을 사고 싶었는데 돈이 별로 없었다.\n(라) 고민하다가 그 나라 풍경이 담긴 엽서에 여행 이야기를 담아 보냈다.",
+          "passageEn": "(가) When I was a college student, I got to go abroad for the first time.\n(나) My family said they were very touched receiving that postcard.\n(다) I wanted to buy gifts for my family at the destination, but I didn't have much money.\n(라) After thinking it over, I wrote travel stories on a postcard showing that country's scenery and sent it.",
+          "qKo": "13. [13~15] 다음을 순서에 맞게 배열한 것을 고르십시오.",
+          "qEn": "[14주차 2강 · 제96회 읽기 Q13] Choose the correct order of the sentences.",
+          "o": [
+            "① (가) - (나) - (라) - (다)",
+            "② (가) - (다) - (라) - (나)",
+            "③ (다) - (나) - (가) - (라)",
+            "④ (다) - (라) - (나) - (가)"
+          ],
+          "oEn": [
+            "① False: (나) says '그 엽서' (that postcard) before any postcard is mentioned!",
+            "② Correct! Trip intro (가) → no money for gifts (다) → sent scenic postcard (라) → family touched by 'that postcard' (나).",
+            "③ False: (나) cannot precede (라).",
+            "④ False: (가) introduces the trip and cannot come last."
+          ],
+          "a": 1,
+          "expKo": "정답: ② (가)-(다)-(라)-(나) — 전체 배경인 '처음 해외여행'(가)으로 시작해 선물 살 돈이 없던 고민(다) → 엽서를 보냄(라) → '그 엽서'를 받은 가족의 감동(나)으로 자연스럽게 이어집니다.",
+          "expEn": "(가) introduces the first overseas trip, (다) introduces the budget problem, (라) introduces the postcard solution, and (나) refers back to '그 엽서' (that postcard).",
+          "mem": "지시어 공식: (라) '엽서에 담아 보냈다' → (나) '그 엽서를 받고' 무조건 (라)→(나) 연결 → ②!",
+          "vocabList": [
+            "해외여행: overseas trip",
+            "엽서: postcard",
+            "풍경이 담기다: capture scenery",
+            "감동적이다: touching / moving"
+          ]
+        },
+        {
+          "passageKo": "(가) 고리 모양의 반죽은 기름에 골고루 튀겨져 전체가 잘 익었다.\n(나) 그런데 동그란 반죽의 가운데 부분이 익지 않는 경우가 많았다.\n(다) 도넛은 원래 밀가루를 동그랗게 반죽해 기름에 튀겨서 만들었다.\n(라) 어떤 사람이 도넛 반죽의 가운데를 파내 고리 모양으로 만들었다.",
+          "passageEn": "(가) The ring-shaped dough fried evenly in oil and cooked thoroughly all the way through.\n(나) However, the center of the round dough often remained uncooked.\n(다) Donuts were originally made by kneading flour into round dough and frying it in oil.\n(라) Someone carved out the center of the donut dough to make it ring-shaped.",
+          "qKo": "14. [13~15] 다음을 순서에 맞게 배열한 것을 고르십시오.",
+          "qEn": "[14주차 2강 · 제96회 읽기 Q14] Choose the correct order of the sentences.",
+          "o": [
+            "① (가) - (다) - (나) - (라)",
+            "② (가) - (라) - (다) - (나)",
+            "③ (다) - (나) - (라) - (가)",
+            "④ (다) - (라) - (가) - (나)"
+          ],
+          "oEn": [
+            "① False: (가) mentions '고리 모양의 반죽' before its invention in (라).",
+            "② False: (다) introduces the origin of donuts and must come first.",
+            "③ Correct! Original round shape (다) → problem '그런데' (나) → carved ring shape (라) → cooked evenly (가).",
+            "④ False: Problem (나) must come before solution (라)."
+          ],
+          "a": 2,
+          "expKo": "정답: ③ (다)-(나)-(라)-(가) — 도넛의 원래 형태(다) → '그런데' 가운데가 안 익는 문제(나) → 가운데를 파내 고리 모양으로 해결(라) → 고리 모양 반죽이 골고루 익은 결과(가) 순서입니다.",
+          "expEn": "Original form (다) → contrast problem with '그런데' (나) → ring-shape solution (라) → successful result (가).",
+          "mem": "기승전결 4단계: 원래(다) → 문제'그런데'(나) → 해결'파내 고리 모양'(라) → 결과(가) = ③!",
+          "vocabList": [
+            "반죽하다: to knead dough",
+            "튀기다: to deep-fry",
+            "파내다: to carve/scoop out",
+            "골고루 익다: cook evenly"
+          ]
+        },
+        {
+          "passageKo": "(가) 또한 고양이는 수염으로 기분을 드러내기도 한다.\n(나) 고양이는 높고 좁은 담 위에서도 흔들림 없이 걷는다.\n(다) 수염으로 바람의 방향을 느끼며 몸의 균형을 잡기 때문이다.\n(라) 두려울 때는 수염을 뒤쪽으로 당기고, 편안할 때는 아래로 내린다.",
+          "passageEn": "(가) Additionally, cats also reveal their mood through their whiskers.\n(나) Cats walk without wavering even atop high, narrow walls.\n(다) This is because they sense wind direction with their whiskers and keep their balance.\n(라) When afraid, they pull their whiskers backward; when relaxed, they lower them downward.",
+          "qKo": "15. [13~15] 다음을 순서에 맞게 배열한 것을 고르십시오.",
+          "qEn": "[14주차 2강 · 제96회 읽기 Q15] Choose the correct order of the sentences.",
+          "o": [
+            "① (나) - (다) - (가) - (라)",
+            "② (나) - (라) - (가) - (다)",
+            "③ (라) - (가) - (나) - (다)",
+            "④ (라) - (나) - (다) - (가)"
+          ],
+          "oEn": [
+            "① Correct! Phenomenon (나) → reason '~기 때문이다' (다) → second function '또한' (가) → mood examples (라).",
+            "② False: (라) gives examples of mood before (가) introduces mood.",
+            "③ False: Cannot open with specific mood examples (라).",
+            "④ False: (가) cannot end without its concrete example (라)."
+          ],
+          "a": 0,
+          "expKo": "정답: ① (나)-(다)-(가)-(라) — 좁은 담 위를 걷는 현상(나) → 그 이유 '~기 때문이다'(다) → '또한'으로 두 번째 기능 '기분 표현' 추가(가) → 두려움·편안함의 구체적 예(라) 순서입니다.",
+          "expEn": "(나) introduces walking steadily on walls, (다) explains why ('~기 때문이다'), (가) adds a second function ('또한'), and (라) illustrates those moods.",
+          "mem": "연결 고리: 현상(나)+이유'~기 때문이다'(다) → 추가'또한'(가)+구체 예시(라) = ①!",
+          "vocabList": [
+            "수염: whiskers",
+            "흔들림 없이: steadily without shaking",
+            "균형을 잡다: to keep balance",
+            "기분을 드러내다: to reveal one's mood"
+          ]
+        },
+        {
+          "passageKo": "영화 속 장면에서 전화번호가 나오는 경우가 있다. 이때 실제 전화 번호를 사용하면 호기심에 전화하는 사람이 생겨서 이 번호를 사용하는 사람은 일상생활이 힘들어질 수 있다. 영화진흥위원회에서는 이와 같은 (          ) 영화에 나와도 상관없는 전화번호를 확보해 두고 이를 영화 제작사에 제공해 주고 있다.",
+          "passageEn": "Sometimes phone numbers appear in movie scenes. If real numbers are used, curious viewers call them, making daily life difficult for the number's owner. To (          ) like this, the Korean Film Council secures unassigned numbers that can safely appear in films and provides them to production companies.",
+          "qKo": "16. [16~18] (     )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+          "qEn": "[14주차 2강 · 제96회 읽기 Q16] Choose the most appropriate phrase to fill in the blank.",
+          "o": [
+            "① 피해를 막기 위해",
+            "② 사실을 화면에 담고자",
+            "③ 관객 요구를 반영하고자",
+            "④ 제작 방법을 알리기 위해"
+          ],
+          "oEn": [
+            "① Correct! To prevent such harm/damage (피해를 막다 = 예방하다·방지하다)",
+            "② To capture reality on screen",
+            "③ To reflect audience requests",
+            "④ To publicize production methods"
+          ],
+          "a": 0,
+          "expKo": "정답: ① 피해를 막기 위해 — 앞 문장의 '호기심에 전화하는 사람이 생겨 일상생활이 힘들어지는 것'이 곧 '이와 같은 피해'이므로, 이를 막기 위해 안전한 번호를 제공한다는 ①이 정답입니다.",
+          "expEn": "'이와 같은' refers directly back to disrupting real owners' daily lives—a harm (피해) that the Film Council prevents (막기 위해) by supplying safe numbers.",
+          "mem": "'일상생활이 힘들어짐' = '이와 같은 피해' → '① 피해를 막기 위해'!",
+          "vocabList": [
+            "호기심: curiosity",
+            "일상생활: daily life",
+            "피해를 막다: to prevent harm (= 예방하다)",
+            "확보해 두다: to secure in advance"
+          ]
+        },
+        {
+          "passageKo": "30년 전 에너지 전문가들은 그로부터 40년 후에는 지구에 사용할 수 있는 석유가 남아 있지 않을 거라고 경고했다. 그러나 현재의 전문가들은 앞으로도 50년 이상은 계속해서 석유를 사용할 수 있을 거라고 예측한다. 이렇게 석유의 (          ) 이유는 석유를 찾는 기술이 발전했기 때문이다. 이 기술로 석유가 있는 곳을 더 많이 발견하게 된 것이다.",
+          "passageEn": "30 years ago, energy experts warned that no usable oil would remain on Earth 40 years later. However, current experts predict we can continue using oil for over 50 more years. The reason oil's (          ) like this is that oil-finding technology has advanced, discovering more oil deposits.",
+          "qKo": "17. [16~18] (     )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+          "qEn": "[14주차 2강 · 제96회 읽기 Q17] Choose the most appropriate phrase to fill in the blank.",
+          "o": [
+            "① 품질이 더 좋아진",
+            "② 가격이 상승하고 있는",
+            "③ 사용 가능 기간이 늘어난",
+            "④ 가치가 계속해서 떨어지는"
+          ],
+          "oEn": [
+            "① whose quality has improved",
+            "② whose price is rising",
+            "③ Correct! whose usable period has increased (40 yrs ago warning → 50+ more years today!)",
+            "④ whose value keeps falling"
+          ],
+          "a": 2,
+          "expKo": "정답: ③ 사용 가능 기간이 늘어난 — 30년 전에는 40년 후 고갈될 것이라 했지만 현재는 앞으로도 50년 이상 쓸 수 있다고 예측하므로 '사용 가능 기간이 늘어난' 이유가 됩니다.",
+          "expEn": "Contrasting 'gone in 40 years (from 30 years ago)' with '50+ more years from today' directly means oil's usable period has extended (③).",
+          "mem": "수치 변화 체크: 40년 고갈 경고 → 앞으로 50년 이상 가능 = '③ 사용 가능 기간이 늘어난'!",
+          "vocabList": [
+            "석유: petroleum / oil",
+            "경고하다: to warn",
+            "예측하다: to predict",
+            "발견하다: to discover"
+          ]
+        },
+        {
+          "passageKo": "수표교는 홍수 피해에 대비하기 위해 만든 조선 시대의 다리이다. 돌로 된 수표교의 기둥에는 일정한 간격마다 표시가 되어 있어서 (          ) 쉽게 알 수 있었다. 수표교를 관리하는 담당자는 비가 오면 강물이 높아지는지를 수시로 확인하고 홍수가 날 것 같으면 사람들에게 알려 대피하도록 했다.",
+          "passageEn": "Supyogyo is a Joseon-dynasty bridge built to prepare against flood damage. Because marks were carved at regular intervals on Supyogyo's stone pillars, people could easily tell (          ). When it rained, the bridge's caretaker frequently checked whether the river was rising and warned residents to evacuate if flooding seemed likely.",
+          "qKo": "18. [16~18] (     )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+          "qEn": "[14주차 2강 · 제96회 읽기 Q18] Choose the most appropriate phrase to fill in the blank.",
+          "o": [
+            "① 강물의 높이 변화를",
+            "② 강물의 속도 차이를",
+            "③ 다리 기둥의 간격을",
+            "④ 다리를 만든 재료를"
+          ],
+          "oEn": [
+            "① Correct! changes in the river water's height/level",
+            "② differences in the river's flow speed",
+            "③ the spacing of the bridge pillars",
+            "④ the materials used to build the bridge"
+          ],
+          "a": 0,
+          "expKo": "정답: ① 강물의 높이 변화를 — 바로 뒤 문장에 '비가 오면 강물이 높아지는지를 수시로 확인하고'라는 결정적 단서가 있으므로 ①이 정답입니다.",
+          "expEn": "The very next sentence confirms it: officials frequently checked whether the river water was rising ('강물이 높아지는지') → ① 강물의 높이 변화를.",
+          "mem": "빈칸 바로 뒷문장 단서: '강물이 높아지는지 확인' = '① 강물의 높이 변화를'!",
+          "vocabList": [
+            "대비하다: to prepare against (= 준비하다)",
+            "기둥: pillar / column",
+            "수시로: frequently (= 자주)",
+            "대피하다: to evacuate"
+          ]
+        },
+        {
+          "passageKo": "좋은 생각을 끌어내려면 질문을 어떻게 할지 잘 고민해야 한다. 어떤 회사에서 신제품을 만들고자 직원에게 질문을 한다고 치자. “어떤 물건이 잘 팔릴까?”라고 막연하게 질문하면 대답이 잘 나오지 않는다. 좋은 질문이 아니기 때문이다. (          ) “지금까지의 제품에서 무엇을 개선할까?”라고 질문하면 도움이 되는 구체적인 답이 나온다.",
+          "passageEn": "To draw out good ideas, you must think carefully about how to ask questions. Suppose a company asks employees when developing a new product. Asking vaguely, 'What item will sell well?' yields few answers because it isn't a good question. (          ), asking 'What should we improve in our existing products?' yields helpful, specific answers.",
+          "qKo": "19. [19~20] (     )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+          "qEn": "[14주차 2강 · 제96회 읽기 Q19] Choose the most appropriate conjunctive adverb for the blank.",
+          "o": [
+            "① 결코",
+            "② 특히",
+            "③ 비록",
+            "④ 반면"
+          ],
+          "oEn": [
+            "① Never / by no means (requires negative verb)",
+            "② Especially",
+            "③ Although / even though (pairs with -더라도/-지만)",
+            "④ Correct! On the other hand / In contrast (vague question vs. specific question)"
+          ],
+          "a": 3,
+          "expKo": "정답: ④ 반면 — 앞에서는 '막연한 질문 → 대답이 잘 안 나옴', 뒤에서는 '구체적인 질문 → 도움이 되는 답이 나옴'으로 정반대 상황을 대조하므로 '④ 반면'이 정확합니다.",
+          "expEn": "Contrasts vague questions (poor results) directly against specific questions (helpful results) → ④ 반면 (on the other hand).",
+          "mem": "막연한 질문(X) ↔ 구체적인 질문(O) 정반대 대조 = '④ 반면'!",
+          "vocabList": [
+            "막연하다: vague / hazy",
+            "구체적이다: specific / concrete",
+            "반면: on the other hand",
+            "개선하다: to improve"
+          ]
+        },
+        {
+          "passageKo": "좋은 생각을 끌어내려면 질문을 어떻게 할지 잘 고민해야 한다. 어떤 회사에서 신제품을 만들고자 직원에게 질문을 한다고 치자. “어떤 물건이 잘 팔릴까?”라고 막연하게 질문하면 대답이 잘 나오지 않는다. 좋은 질문이 아니기 때문이다. 반면 “지금까지의 제품에서 무엇을 개선할까?”라고 질문하면 도움이 되는 구체적인 답이 나온다.",
+          "passageEn": "To draw out good ideas, you must think carefully about how to ask questions. Asking vaguely ('What will sell well?') yields poor answers, whereas asking specifically ('What should we improve in our existing products?') yields helpful, concrete answers.",
+          "qKo": "20. [19~20] 윗글의 주제로 가장 알맞은 것을 고르십시오.",
+          "qEn": "[14주차 2강 · 제96회 읽기 Q20] Choose the best main theme of the passage.",
+          "o": [
+            "① 질문을 한 후에 생각할 시간을 줘야 한다.",
+            "② 도움이 되는 답을 얻으려면 질문을 잘해야 한다.",
+            "③ 질문하기 전에 예상되는 답을 미리 생각해야 한다.",
+            "④ 추상적인 질문으로 자유로운 생각을 끌어내야 한다."
+          ],
+          "oEn": [
+            "① Not mentioned (giving thinking time afterward).",
+            "② Correct! To get helpful answers, you must ask questions well.",
+            "③ Not mentioned (predicting answers beforehand).",
+            "④ Opposite! Vague/abstract questions fail; specific questions work."
+          ],
+          "a": 1,
+          "expKo": "정답: ② — 첫 문장('좋은 생각을 끌어내려면 질문을 어떻게 할지 잘 고민해야 한다')과 마지막 문장('도움이 되는 구체적인 답이 나온다')을 종합한 주제 ②가 정답입니다.",
+          "expEn": "Combines the opening thesis ('think carefully about how to ask') and the conclusion ('produces helpful specific answers') into ②.",
+          "mem": "첫 문장(질문 고민) + 끝 문장(도움이 되는 답) = '② 도움이 되는 답을 얻으려면 질문을 잘해야 한다'!",
+          "vocabList": [
+            "끌어내다: to draw out / elicit",
+            "도움이 되다: to be helpful",
+            "추상적이다: abstract (= 막연하다)",
+            "주제: main theme / topic"
+          ]
+        }
+      ]
+    }
+  },
+  "15주차 (기말 총정리)": {
+    "1강": {
+      "theme": "기말고사 총정리 (64·83·91·96회) · 읽기 4 + 쓰기 51·53 + 듣기 5",
+      "summary": {
+        "overview": "Professor Oh Hyun-jin's comprehensive Final Exam Synthesis Lecture pulling together the highest-yield questions across the 64th, 83rd, 91st, and 96th TOPIK II exams: 4 Reading passages, 2 Writing tasks (Q51 Starlight Festival & Q53 Convenience Store vs. Hypermarket Sales), and 5 Listening questions (Q10–12, Q14, Q19). All 9 exam questions are playable in the Quiz tab and both Writing tasks are interactive flashcards in the Writing tab!",
+        "sections": [
+          {
+            "heading": "1. 기말고사 고빈출 읽기 총정리 (4문항 — 64·83·91회)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "① [64회 신문기사] 관광버스 추락, 안전벨트로 승객 전원 목숨 건져",
+                "summary": "Even though a tour bus plunged off the road, every single passenger survived thanks to seatbelts.",
+                "answer": "① 관광버스가 추락했지만 승객들이 안전벨트 덕분에 모두 살았다",
+                "tip": "Keywords: 추락하다(plunge) · 승객 전원(all passengers) · 목숨을 건지다(survive) · ~덕분에(thanks to)."
+              },
+              {
+                "title": "② [64회 과학 빈칸] 무지개 형성과 공기 중 오염 물질",
+                "summary": "Rainbows appear when sunlight refracts (굴절되다) through water droplets right after rain stops. Dust/pollutants cause droplets to cluster around dust and block light.",
+                "answer": "④ 공기가 깨끗하지 ('이때 공기가 깨끗하지 않으면 무지개가 만들어지기 어렵다')",
+                "tip": "Professor's science distinction: 굴절(refraction — light bending through droplets) vs. 반사(reflection — bouncing off a surface)."
+              },
+              {
+                "title": "③ [83회 심리 빈칸] 가면 증후군 (Impostor Syndrome)",
+                "summary": "High achievers with impostor syndrome fear their 'mask' will slip off because they doubt their own true abilities despite real accomplishments.",
+                "answer": "④ 자신의 능력을 의심하면서",
+                "tip": "Anchor on '자신의 진짜 실력 때문이 아니라는 생각' → ④ 자신의 능력을 의심하면서."
+              },
+              {
+                "title": "④ [91회 문화 지문] 복제품 미술 전시회 (Replica Exhibitions)",
+                "summary": "Profit-chasing exhibitions hide the fact that artworks are replicas until after visitors pay admission, causing severe disappointment and hurting the art world's development (발목을 잡다).",
+                "answer": "④ 복제품 전시회인지 모르고 전시회를 방문한 관람객들이 있다",
+                "tip": "Know BOTH questions from this passage: Q21 idiom '발목을 잡을' AND Q22 factual match ④!"
+              }
+            ]
+          },
+          {
+            "heading": "2. 기말고사 고빈출 듣기 총정리 (5문항 — 96회)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q10–Q12 · 여자가 이어서 할 행동 3선 (Track Woman & '먼저'!)",
+                "summary": "Q10 Lotion clerk: '계산 먼저 해 드릴 테니까' → ② 계산을 해 준다 (NOT ③ 포장!). Q11 Debate team: '내가 수잔한테 연락할게' → ④ 수잔에게 연락한다 (Man checks/prints schedule!). Q12 Survey report: '바로 보고서 작성하겠습니다' → ② 보고서를 작성한다.",
+                "answer": "Q10 ② 계산을 해 준다 · Q11 ④ 수잔에게 연락한다 · Q12 ② 보고서를 작성한다",
+                "tip": "Always isolate the WOMAN's immediate verb ('먼저', '내가 ~할게', '바로 ~하겠습니다') and cross out the man's tasks."
+              },
+              {
+                "title": "Q14 & Q19 · 누리마트 10주년(Q14) & 여행 사전 조사(Q19)",
+                "summary": "Q14: 1-week food-corner discount + 1-hour extended hours ('한 시간 연장') → ② 일주일 동안 영업시간이 늘어난다. Q19: Man studies his destination thoroughly ('아는 만큼 즐길 수 있다고 생각해서') → ④ 여행지에 대해 많이 알고 가려고 한다.",
+                "answer": "Q14 ② 일주일 동안 영업시간이 늘어난다 · Q19 ④ 여행지에 대해 많이 알고 가려고 한다",
+                "tip": "Remember key vocabulary paraphrases: 연장하다 = 늘어나다 | 아는 만큼 즐길 수 있다 = 많이 알고 가려고 한다."
+              }
+            ]
+          },
+          {
+            "heading": "3. 쓰기 51번·53번 최종 점검 & 시험 당일 수칙 (Final Writing Drill)",
+            "kind": "writing",
+            "items": [
+              {
+                "title": "Q51 [83회] · 인주시 별빛 축제 관련 문의 (-(스)ㅂ니다체 필수!)",
+                "context": "지금까지 살면서 이렇게 많은 별을 ( ㉠ ) 한 번도 없었습니다. ... 있다면 이런 멋진 경험을 다시 ( ㉡ ).",
+                "model": "㉠ 본 적이\n㉡ 하고 싶습니다 (또는 해 보고 싶습니다 / 경험하고 싶습니다)",
+                "patterns": [
+                  "Never repeat '한 번도 없었습니다' inside ㉠—only write '본 적이'!",
+                  "Use formal polite '-습니다' ending in ㉡ (avoid '-어요')."
+                ]
+              },
+              {
+                "title": "Q53 [91회] · 편의점과 대형 마트 매출액 (30점 만점 4단계 공식 + 원고지 수칙)",
+                "context": "• 조사 기관: 산업경제연구소 | 대형 마트 24조 2천억→24조 3천억(큰 변화 없음) vs. 편의점 17조 2천억→22조 3천억(크게 증가)\n• 원인: ① 편의점 수 증가 → 고객 접근성 향상 ② 소포장 상품 수요 증가 | 전망: 2023년 편의점 > 대형 마트",
+                "model": "산업경제연구소의 조사에 따르면 대형 마트의 매출액은 2015년에 24조 2천억 원이었던 것이 2022년에 24조 3천억 원으로 큰 변화가 없었다. 그에 비해 편의점 매출액은 2015년에 17조 2천억 원이었던 것이 2022년에 22조 3천억 원으로 크게 증가한 것을 알 수 있었다. 이렇게 편의점 매출액이 크게 증가한 원인은 첫째, 편의점 수가 증가하여 고객 접근성이 향상되고, 둘째, 소포장 상품의 수요가 증가했기 때문이다. 이런 추세로 볼 때 2023년에는 편의점의 매출액이 대형 마트를 넘어설 것으로 전망된다.",
+                "patterns": [
+                  "Never leave Q53 blank! Treat it as a 4-step assembly: ① 기관·추세 ② 대조 수치 ③ 원인(첫째/둘째) ④ 전망(-ㄹ 것으로 전망된다).",
+                  "Grid paper rules: 2 Arabic digits per box ([20][15]), 1 uppercase English letter per box ([S][N][S]), no punctuation/spaces on column 1 of a new line!"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "4. 기말고사 최종 핵심 어휘 체크리스트 (Final Must-Know Vocab)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "추락하다 / 승객 전원 / 목숨을 건지다",
+                "en": "To plunge / All passengers / To survive",
+                "note": "64회 Q25 신문기사 필수 3종"
+              },
+              {
+                "ko": "굴절 vs. 반사",
+                "en": "Refraction (bending through) vs. Reflection (bouncing off)",
+                "note": "64회 무지개 과학 지문 교수님 강조 구분"
+              },
+              {
+                "ko": "발목을 잡다",
+                "en": "To hold back / obstruct progress (= 방해하다)",
+                "note": "91회 복제품 전시회 핵심 관용어"
+              },
+              {
+                "ko": "가면 증후군 / 능력을 의심하다",
+                "en": "Impostor syndrome / Doubt one's own ability",
+                "note": "83회 심리 지문 정답 공식"
+              },
+              {
+                "ko": "계산 먼저 / 보고서 작성",
+                "en": "Payment first / Draft a report",
+                "note": "96회 듣기 Q10·Q12 핵심 행동 표현"
+              },
+              {
+                "ko": "연장하다 ↔ 단축하다",
+                "en": "To extend ↔ To shorten",
+                "note": "96회 듣기 Q14 누리마트 영업시간 연장"
+              },
+              {
+                "ko": "아는 만큼 즐길 수 있다",
+                "en": "You enjoy as much as you know",
+                "note": "96회 듣기 Q19 여행 사전 조사 핵심 문장"
+              },
+              {
+                "ko": "넘어설 것으로 전망된다",
+                "en": "Is projected to surpass",
+                "note": "91회 쓰기 Q53 30점 만점 마무리 공식"
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "추락하다 / 승객 전원",
+          "pos": "15주차 기말 총정리 · 64회 읽기",
+          "meaningEn": "to plunge/fall down / all passengers without exception",
+          "partnerKo": "목숨을 건지다 = 죽지 않고 모두 살았다",
+          "explainEn": "High-yield newspaper headline vocabulary re-drilled in Week 15.",
+          "mem": "추락(fall) + 전원(100% of passengers) + 건지다(save life)"
+        },
+        {
+          "wordKo": "굴절 vs. 반사",
+          "pos": "15주차 기말 총정리 · 64회 과학 어휘",
+          "meaningEn": "refraction (light bending) vs. reflection (bouncing)",
+          "partnerKo": "무지개 = 빛이 물방울을 통과하며 굴절되어 나타나는 현상",
+          "explainEn": "Professor Oh explicitly contrasted 굴절 and 반사 during the final review.",
+          "mem": "굴절(통과하며 꺾임) vs. 반사(표면에서 튕김)"
+        },
+        {
+          "wordKo": "가면 증후군",
+          "pos": "15주차 기말 총정리 · 83회 읽기",
+          "meaningEn": "impostor syndrome",
+          "partnerKo": "정답 키워드: 성과를 내고 있음에도 자신의 능력을 의심하면서",
+          "explainEn": "Fear of being exposed as a fraud despite objective achievements.",
+          "mem": "가면(mask)이 벗겨질까 불안 → 자신의 능력을 의심"
+        },
+        {
+          "wordKo": "발목을 잡다",
+          "pos": "15주차 기말 총정리 · 91회 관용어",
+          "meaningEn": "to hold back / hinder development",
+          "partnerKo": "문맥: 복제품 전시 행태가 미술계 발전의 발목을 잡을 수 있다",
+          "explainEn": "One of the top 3 foot idioms (발을 빼다 / 발 벗고 나서다 / 발목을 잡다).",
+          "mem": "발목(ankle) 잡기 = 발전 방해"
+        },
+        {
+          "wordKo": "-(으)ㄴ 적이 한 번도 없다",
+          "pos": "15주차 기말 총정리 · 83회 쓰기 Q51",
+          "meaningEn": "have never once had the experience of...",
+          "partnerKo": "인주시 별빛 축제 ㉠ 정답: 별을 '본 적이'",
+          "explainEn": "Remember '한 번도 없었습니다' is already printed after ㉠—only write '본 적이'!",
+          "mem": "별을 [본 적이] 한 번도 없었습니다"
+        },
+        {
+          "wordKo": "큰 변화가 없었다 / 그에 비해",
+          "pos": "15주차 기말 총정리 · 91회 쓰기 Q53",
+          "meaningEn": "showed little change / in contrast to that",
+          "partnerKo": "대형 마트(24.2조→24.3조) vs. 편의점(17.2조→22.3조)",
+          "explainEn": "Core opening transition for contrasting a flat line with a rising line in Q53.",
+          "mem": "정체(큰 변화가 없었다) → 대조(그에 비해 크게 증가)"
+        },
+        {
+          "wordKo": "첫째, ~고, 둘째, ~기 때문이다",
+          "pos": "15주차 기말 총정리 · 91회 쓰기 Q53",
+          "meaningEn": "first, ... and second, because...",
+          "partnerKo": "편의점 수 증가(접근성 향상) + 소포장 상품 수요 증가",
+          "explainEn": "Mechanical two-cause frame that secures full points on Q53.",
+          "mem": "원인 2개 = 첫째, ~고, 둘째, ~기 때문이다"
+        },
+        {
+          "wordKo": "넘어설 것으로 전망된다",
+          "pos": "15주차 기말 총정리 · 91회 쓰기 Q53",
+          "meaningEn": "is projected to surpass",
+          "partnerKo": "2023년 편의점 > 대형 마트 추월 전망 표현",
+          "explainEn": "Essential closing sentence for Q53 graphs with a '>' forecast.",
+          "mem": "A > B 전망 = A가 B를 넘어설 것으로 전망된다"
+        },
+        {
+          "wordKo": "계산 먼저 해 드리다",
+          "pos": "15주차 기말 총정리 · 96회 듣기 Q10",
+          "meaningEn": "to process payment first",
+          "partnerKo": "순서 함정: 포장(③)이 아니라 '계산 먼저(②)'!",
+          "explainEn": "Re-drilled in Week 15 as the #1 listening sequence trap.",
+          "mem": "'먼저' 단어 캐치 → ② 계산을 해 준다"
+        },
+        {
+          "wordKo": "영업시간 연장 (= 늘어나다)",
+          "pos": "15주차 기말 총정리 · 96회 듣기 Q14",
+          "meaningEn": "extension of business hours (= increase)",
+          "partnerKo": "반의어: 단축하다 (shorten)",
+          "explainEn": "Nuri Mart 10th anniversary 1-week event extends hours by 1 hour.",
+          "mem": "연장하다 = 늘어나다"
+        },
+        {
+          "wordKo": "아는 만큼 즐길 수 있다",
+          "pos": "15주차 기말 총정리 · 96회 듣기 Q19",
+          "meaningEn": "you enjoy as much as you know",
+          "partnerKo": "남자의 중심 생각: ④ 여행지에 대해 많이 알고 가려고 한다",
+          "explainEn": "Re-drilled in Week 15 for Q17–20 central-thought listening mastery.",
+          "mem": "최대한 조사 → 여행지에 대해 많이 알고 가려고 한다"
+        },
+        {
+          "wordKo": "원고지 수칙 (숫자 2개·대문자 1개)",
+          "pos": "15주차 기말 총정리 · 시험 당일 수칙",
+          "meaningEn": "grid paper rules (2 digits/box, 1 capital letter/box, no col-1 punctuation)",
+          "partnerKo": "2015 → [20][15] | SNS → [S][N][S] | 줄 첫 칸 마침표·쉼표 금지",
+          "explainEn": "Final checklist from Professor Oh to avoid losing easy points on Q53.",
+          "mem": "숫자 2개씩 · 영어 대문자 1개씩 · 첫 칸 문장부호 금지!"
+        }
+      ],
+      "extraOX": [],
+      "extraWriting": [
+        {
+          "frontTag": "15주차 기말 총정리 · 제83회 쓰기 51번 (인주시 별빛 축제 문의)",
+          "frontMain": "51. 다음 글의 ㉠과 ㉡에 알맞은 말을 각각 쓰시오.\n\n축제 관련 문의\n지난 주말 '인주시 별빛 축제'에 갔던 외국인입니다.\n지금까지 살면서 이렇게 많은 별을 (   ㉠   ) 한 번도 없었습니다.\n이번 축제에서 별도 보고 공연도 볼 수 있어서 정말 좋았습니다.\n혹시 축제가 언제 또 있습니까?\n있다면 이런 멋진 경험을 다시 (   ㉡   ).",
+          "frontSub": "기말 총정리 핵심 쓰기 51번 — 카드를 뒤집어 모범 답안과 격식체 공식을 확인하세요!",
+          "hintText": "㉠ 과거 경험 부정: '-(으)ㄴ 적이' (뒤에 '한 번도 없었습니다'가 이미 있음!) | ㉡ 희망 격식체: '-고 싶습니다'",
+          "backKo": "㉠ 본 적이\n㉡ 하고 싶습니다 / 해 보고 싶습니다 / 경험하고 싶습니다",
+          "backEn": "㉠ In my life until now, I had never once seen so many stars.\n㉡ If there is another festival, I would like to have this wonderful experience again.",
+          "partnerLabel": "15주차 기말 총정리 · 51번 감점 방지 공식",
+          "partnerText": "• ㉠ '한 번도 없었습니다'가 빈칸 뒤에 이미 있으므로 '본 적이'(또는 '본 적은')만 정확히 기입!\n• ㉡ 공적인 게시판 문의이므로 반드시 격식체 '-습니다' 사용 ('하고 싶습니다 / 해 보고 싶습니다').",
+          "partnerExplain": "Re-emphasized in Week 15 Final Review! Watch out for writing '-어요' (loses register points in Q51).",
+          "mem": "별을 [본 적이] 한 번도 없었습니다 | 멋진 경험을 다시 [하고 싶습니다]!"
+        },
+        {
+          "frontTag": "15주차 기말 총정리 · 제91회 쓰기 53번 (편의점과 대형 마트 매출액)",
+          "frontMain": "53. 다음 자료를 참고하여 '편의점과 대형 마트 매출액 변화'에 대한 글을 200~300자로 쓰시오. (제목 쓰지 말 것)\n• 조사 기관: 산업경제연구소\n• 매출액 변화 (2015년 → 2022년):\n  - 대형 마트: 24조 2천억 원 → 24조 3천억 원\n  - 편의점: 17조 2천억 원 → 22조 3천억 원\n• 원인: ① 편의점 수 ↑ → 고객 접근성 향상 ② 소포장 상품 수요 증가\n• 전망: 2023년 매출액 편의점 > 대형 마트",
+          "frontSub": "기말 총정리 30점 만점 핵심 53번 — 카드를 뒤집어 교수님 공식 모범 답안을 암기하세요!",
+          "hintText": "4단계 조립: ① 기관+대형 마트 정체 ② 그에 비해 편의점 증가 ③ 첫째/둘째 원인 ④ 이런 추세로 볼 때 넘어설 것으로 전망된다.",
+          "backKo": "산업경제연구소의 조사에 따르면 대형 마트의 매출액은 2015년에 24조 2천억 원이었던 것이 2022년에 24조 3천억 원으로 큰 변화가 없었다. 그에 비해 편의점 매출액은 2015년에 17조 2천억 원이었던 것이 2022년에 22조 3천억 원으로 크게 증가한 것을 알 수 있었다. 이렇게 편의점 매출액이 크게 증가한 원인은 첫째, 편의점 수가 증가하여 고객 접근성이 향상되고, 둘째, 소포장 상품의 수요가 증가했기 때문이다. 이런 추세로 볼 때 2023년에는 편의점의 매출액이 대형 마트를 넘어설 것으로 전망된다.",
+          "backEn": "According to a survey by the Industrial Economy Research Institute, hypermarket sales showed little change from 24.2 trillion won in 2015 to 24.3 trillion won in 2022. In contrast, convenience store sales rose sharply from 17.2 trillion won in 2015 to 22.3 trillion won in 2022. The causes for this sharp increase are, first, improved customer accessibility due to more convenience stores, and second, rising demand for small-packaged products. Given this trend, convenience store sales are projected to surpass hypermarkets in 2023.",
+          "partnerLabel": "교수님 강조 30점 만점 4단계 템플릿 + 원고지 수칙",
+          "partnerText": "1. 정체: ~이었던 것이 ~으로 큰 변화가 없었다.\n2. 대조: 그에 비해 ~ 크게 증가한 것을 알 수 있었다.\n3. 원인: 첫째, ~ 향상되고, 둘째, ~ 증가했기 때문이다.\n4. 추월 전망: 이런 추세로 볼 때 ~을/를 넘어설 것으로 전망된다.\n※ 원고지: 숫자 2개씩([20][15]), 대문자 1개씩([S][N][S]), 첫 칸 마침표 금지!",
+          "partnerExplain": "Professor Oh emphasized in Week 15 never to leave Q53 blank—mastering this exact 4-step template secures up to 30 crucial points for TOPIK Level 3+!",
+          "mem": "기관·정체 → 그에 비해 증가 → 첫째·둘째 원인 → 넘어설 것으로 전망된다!"
+        }
+      ],
+      "extraQuiz": [
+        {
+          "passageKo": "관광버스 추락, 안전벨트로 승객 전원 목숨 건져",
+          "passageEn": "Tour bus plunges; all passengers save their lives thanks to seatbelts.",
+          "qKo": "1. [64회 신문기사] 다음은 신문 기사의 제목입니다. 가장 잘 설명한 것을 고르십시오.",
+          "qEn": "[15주차 기말 총정리 · 읽기 ①] Choose the option that best explains this newspaper headline.",
+          "o": [
+            "① 관광버스가 추락했지만 승객들이 안전벨트 덕분에 모두 살았다.",
+            "② 관광버스 추락 사고 이후 안전벨트를 하는 승객이 더 많아졌다.",
+            "③ 관광버스가 추락하자 일부 승객이 안전벨트를 풀고 탈출하였다.",
+            "④ 관광버스가 추락하면서 안전벨트를 한 일부 승객이 크게 다쳤다."
+          ],
+          "oEn": [
+            "① Correct! Although the tour bus plunged, all passengers survived thanks to seatbelts.",
+            "② Not stated (more passengers wearing seatbelts after the crash).",
+            "③ False (some passengers unbuckled and escaped).",
+            "④ False (some buckled passengers were badly injured)."
+          ],
+          "a": 0,
+          "expKo": "정답: ① — '승객 전원(모두) 목숨 건져(살았다)'와 '안전벨트로(안전벨트 덕분에)'를 정확히 풀어쓴 ①이 정답입니다.",
+          "expEn": "'승객 전원' = all passengers; '목숨 건져' = survived; '안전벨트로' = thanks to seatbelts → ①.",
+          "mem": "전원(모두) + 목숨 건져(살았다) = ①!",
+          "vocabList": [
+            "추락하다: to plunge/fall",
+            "전원: all members/passengers",
+            "목숨을 건지다: to survive",
+            "~ 덕분에: thanks to"
+          ]
+        },
+        {
+          "passageKo": "무지개는 빛이 공기 중의 물방울을 통과할 때 굴절되어 나타나는 현상이다. 그래서 비가 그친 직후 해가 뜰 때 무지개가 잘 생긴다. 이때 (          ) 않으면 무지개가 만들어지기 어렵다. 공기에 먼지 등의 오염 물질이 섞이면 물방울들이 먼지 주위로 모여 빛이 통과하는 것을 막기 때문이다.",
+          "passageEn": "A rainbow is a phenomenon that appears when light refracts as it passes through water droplets in the air. Thus rainbows easily form when the sun rises right after rain stops. At this time, unless (          ), a rainbow can hardly form—because if pollutants like dust mix into the air, water droplets cluster around dust and block light from passing through.",
+          "qKo": "2. [64회 읽기 빈칸] 다음을 읽고 (     )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.",
+          "qEn": "[15주차 기말 총정리 · 읽기 ②] Choose the best phrase for the blank.",
+          "o": [
+            "① 해가 뜨지",
+            "② 비가 그치지",
+            "③ 빛이 약하지",
+            "④ 공기가 깨끗하지"
+          ],
+          "oEn": [
+            "① the sun does not rise (already stated in the previous sentence)",
+            "② the rain does not stop (already stated in the previous sentence)",
+            "③ light is not weak",
+            "④ Correct! the air is not clean (next sentence explains dust/pollutants blocking light!)"
+          ],
+          "a": 3,
+          "expKo": "정답: ④ 공기가 깨끗하지 — 뒷문장에서 '공기에 먼지 등의 오염 물질이 섞이면 빛이 통과하는 것을 막기 때문'이라고 설명하므로, 공기가 깨끗하지 않으면 무지개가 생기기 어렵다는 ④가 정답입니다.",
+          "expEn": "The next sentence explains how dust and pollutants in the air prevent rainbows—so clean air ('공기가 깨끗하지 않으면') is required.",
+          "mem": "뒷문장 '공기에 먼지·오염 물질'의 반대 조건 → '④ 공기가 깨끗하지'!",
+          "vocabList": [
+            "굴절되다: to refract (bend)",
+            "반사되다: to reflect (bounce)",
+            "오염 물질: pollutants",
+            "통과하다: to pass through"
+          ]
+        },
+        {
+          "passageKo": "'가면 증후군'이란 사회적으로 인정을 받고 있지만 그것이 자신의 진짜 실력 때문이 아니라는 생각으로 괴로워하는 현상이다. 성과를 내고 있음에도 (          ) 언젠가 가면이 벗겨질지도 모른다는 생각에 불안해하는 것이다. 이런 현상이 생긴 원인은 다양한데 양육 과정에서 부모의 인정을 받지 못했거나 겸손을 강조하는 분위기 속에서 자랐기 때문이다.",
+          "passageEn": "'Impostor syndrome' is a phenomenon where people who are socially recognized suffer from the belief that it is not due to their true ability. Even while producing achievements, (          ), they feel anxious that their mask might someday come off.",
+          "qKo": "3. [83회 읽기 빈칸] 다음을 읽고 (     )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.",
+          "qEn": "[15주차 기말 총정리 · 읽기 ③] Choose the best phrase for the blank.",
+          "o": [
+            "① 일을 계속 미루면서",
+            "② 타인의 평가를 원하면서",
+            "③ 낮은 지위에 머무르면서",
+            "④ 자신의 능력을 의심하면서"
+          ],
+          "oEn": [
+            "① while continually putting off work",
+            "② while wanting others' evaluation",
+            "③ while remaining in a low position",
+            "④ Correct! while doubting one's own abilities"
+          ],
+          "a": 3,
+          "expKo": "정답: ④ 자신의 능력을 의심하면서 — 앞 문장의 '자신의 진짜 실력 때문이 아니라는 생각'과 바로 이어지는 '가면이 벗겨질지도 모른다는 불안'을 연결하는 ④가 정답입니다.",
+          "expEn": "Believing success is 'not due to one's real ability' directly matches doubting one's own abilities (④).",
+          "mem": "'진짜 실력이 아니다' = '④ 자신의 능력을 의심하면서'!",
+          "vocabList": [
+            "가면 증후군: impostor syndrome",
+            "성과를 내다: to produce results",
+            "의심하다: to doubt",
+            "양육 과정: upbringing process"
+          ]
+        },
+        {
+          "passageKo": "최근 미술 전시회 수요가 증가하면서 돈벌이에 급급한 전시회가 늘고 있다. 일부 전시 관계자들이 전시 포스터 등 홍보 자료에 복제품 전시임을 밝히지 않고 입장료 수입만을 챙기는 것이다. 전시장을 찾아와서야 이런 사실을 알게 된 관람객들은 불만을 쏟아 내고 있다. 전문가들은 이런 전시 행태가 미술계 발전의 ( 발목을 잡을 ) 수 있다고 우려한다. 전시회에 실망한 사람들이 미술에 대한 관심을 아예 끊을 수 있기 때문이다.",
+          "passageEn": "As demand for art exhibitions increases, exhibitions obsessed with profit are growing. Some organizers collect admission fees without disclosing on posters that the show displays replicas. Visitors who learn this only after arriving pour out complaints. Experts worry this behavior could hold back the art world's development.",
+          "qKo": "4. [91회 읽기] 다음 글의 내용과 같은 것을 고르십시오.",
+          "qEn": "[15주차 기말 총정리 · 읽기 ④] Choose the statement that matches the passage.",
+          "o": [
+            "① 복제품 전시회는 입장료를 받지 않는다.",
+            "② 최근 미술 전시회를 찾는 사람들이 많지 않다.",
+            "③ 전시회에서 복제품을 전시하는 일이 점점 줄고 있다.",
+            "④ 복제품 전시회인지 모르고 전시회를 방문한 관람객들이 있다."
+          ],
+          "oEn": [
+            "① False: Organizers charge admission fees ('입장료 수입만을 챙기는 것이다').",
+            "② False: Demand for art exhibitions has increased ('수요가 증가하면서').",
+            "③ False: Profit-driven replica shows are increasing ('늘고 있다'), not shrinking.",
+            "④ Correct! Some visitors arrived without knowing it was a replica exhibition."
+          ],
+          "a": 3,
+          "expKo": "정답: ④ — '전시장을 찾아와서야 이런 사실을 알게 된 관람객들'이 곧 ④ '복제품 전시회인지 모르고 전시회를 방문한 관람객들이 있다'와 일치합니다.",
+          "expEn": "'전시장을 찾아와서야 이런 사실을 알게 된 관람객들' means visitors did not know it was a replica exhibition before visiting (④).",
+          "mem": "찾아와서야 알게 됨 = 모르고 방문함 → ④! (관용어 '발목을 잡다'도 함께 기억!)",
+          "vocabList": [
+            "복제품: replica / copy",
+            "입장료: admission fee",
+            "발목을 잡다: to hold back / hinder",
+            "우려하다: to be concerned"
+          ]
+        },
+        {
+          "passageKo": "[듣기 대본 10번]\n남자 : 저기요. 아버지께 로션을 하나 선물하려고 하는데 어떤 게 좋아요?\n여자 : 이게 요즘 많이 팔리는 건데 한번 발라 보세요.\n남자 : 음. 향기도 좋고 부드럽네요. 이걸로 하나 포장해 주세요.\n여자 : 네. 계산 먼저 해 드릴 테니까 이쪽으로 오세요.",
+          "passageEn": "[Listening Q10]\nMan: Excuse me. I'm thinking of gifting a lotion to my father; which is good?\nWoman: This one sells well these days; please try applying it.\nMan: Hmm, nice scent and smooth. Please wrap one of these.\nWoman: Yes. I'll ring up your payment first, so please come this way.",
+          "qKo": "5. [96회 듣기 Q10] 다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+          "qEn": "[15주차 기말 총정리 · 듣기 ①] Choose what the WOMAN will do next.",
+          "o": [
+            "① 로션을 바른다.",
+            "② 계산을 해 준다.",
+            "③ 로션을 포장한다.",
+            "④ 아버지께 선물을 드린다."
+          ],
+          "oEn": [
+            "① Applies lotion (the man already did).",
+            "② Correct! Processes the payment first ('계산 먼저 해 드릴 테니까').",
+            "③ Sequence trap: Wrapping comes AFTER payment!",
+            "④ The man's future action."
+          ],
+          "a": 1,
+          "expKo": "정답: ② 계산을 해 준다 — 남자가 포장을 요청했지만, 여자가 마지막에 '계산 먼저 해 드릴 테니까'라고 말했으므로 바로 이어질 행동은 '② 계산을 해 준다'입니다!",
+          "expEn": "Watch the keyword '먼저' (first): she will ring up the payment BEFORE wrapping it → ②.",
+          "mem": "기말 단골 함정: '포장해 주세요(③ 함정)' → 여자의 '계산 먼저!(② 정답)'!",
+          "vocabList": [
+            "발라 보다: try applying",
+            "포장하다: to wrap",
+            "계산 먼저: payment first",
+            "향기: scent"
+          ]
+        },
+        {
+          "passageKo": "[듣기 대본 11번]\n여자 : 한국어 토론 대회에 나가려면 한 명 더 필요한데 누가 좋을까?\n남자 : 수잔 어때? 수잔이 한국어를 잘하잖아.\n여자 : 좋아. 내가 수잔한테 연락할게. 넌 대회 일정 좀 확실히 알아봐 줘.\n남자 : 응. 확인하고 일정표 출력해 놓을게.",
+          "passageEn": "[Listening Q11]\nWoman: We need one more person for the Korean debate contest—who'd be good?\nMan: How about Susan? She's great at Korean.\nWoman: Great. I'll contact Susan. You double-check the contest schedule.\nMan: Sure, I'll check and print out the schedule.",
+          "qKo": "6. [96회 듣기 Q11] 다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+          "qEn": "[15주차 기말 총정리 · 듣기 ②] Choose what the WOMAN will do next.",
+          "o": [
+            "① 대회장에 간다.",
+            "② 일정을 확인한다.",
+            "③ 일정표를 출력한다.",
+            "④ 수잔에게 연락한다."
+          ],
+          "oEn": [
+            "① Goes to the contest venue.",
+            "② Man's task (checking the schedule).",
+            "③ Man's task (printing the schedule).",
+            "④ Correct! Contacts Susan ('내가 수잔한테 연락할게')."
+          ],
+          "a": 3,
+          "expKo": "정답: ④ 수잔에게 연락한다 — 여자가 '내가 수잔한테 연락할게'라고 말했고, 일정 확인(②)과 일정표 출력(③)은 남자에게 부탁한 일입니다.",
+          "expEn": "Separate speakers: Woman = contact Susan (④); Man = check & print the schedule (②③).",
+          "mem": "화자 구분: 여자 '내가 수잔한테 연락할게'(④) vs. 남자 '일정 확인·출력'(②③ 함정)!",
+          "vocabList": [
+            "토론 대회: debate contest",
+            "확실히 알아보다: check thoroughly",
+            "일정표: schedule sheet",
+            "출력하다: to print out"
+          ]
+        },
+        {
+          "passageKo": "[듣기 대본 12번]\n여자 : 부장님, 신제품 소비자 설문 결과입니다. 확인 부탁드립니다.\n남자 : 음. 제품 크기를 줄인 것에 대한 반응이 좋군요.\n여자 : 네. 디자인을 다양화한 것도 좋았던 거 같습니다. 설문 결과를 가지고 바로 보고서 작성하겠습니다.\n남자 : 그렇게 하세요. 금요일이 부서장 회의니까 그 전까지 주세요.",
+          "passageEn": "[Listening Q12]\nWoman: Manager, here are the new product consumer survey results. Please review them.\nMan: Hmm, the response to shrinking the product size is good.\nWoman: Yes, diversifying the design seems to have worked well too. I'll write the report right away using these results.\nMan: Please do. The department heads' meeting is Friday, so give it to me before then.",
+          "qKo": "7. [96회 듣기 Q12] 다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+          "qEn": "[15주차 기말 총정리 · 듣기 ③] Choose what the WOMAN will do next.",
+          "o": [
+            "① 회의에 참석한다.",
+            "② 보고서를 작성한다.",
+            "③ 설문 조사를 한다.",
+            "④ 보고서를 제출한다."
+          ],
+          "oEn": [
+            "① Attends the meeting (Friday department heads' meeting).",
+            "② Correct! Drafts the report right away ('바로 보고서 작성하겠습니다').",
+            "③ Conducts a survey (already finished!).",
+            "④ Submits the report (comes later, after drafting it)."
+          ],
+          "a": 1,
+          "expKo": "정답: ② 보고서를 작성한다 — 여자가 '설문 결과를 가지고 바로 보고서 작성하겠습니다'라고 말했으므로 바로 이어서 할 행동은 ②입니다. 제출(④)은 작성한 뒤 금요일 전까지 할 일입니다.",
+          "expEn": "She explicitly states '바로 보고서 작성하겠습니다' (will write the report immediately) → ②; submission (④) comes later.",
+          "mem": "순서 확인: 설문 완료(③X) → 바로 보고서 작성(②O) → 나중에 제출(④X)!",
+          "vocabList": [
+            "설문 결과: survey results",
+            "다양화하다: to diversify",
+            "보고서를 작성하다: to write a report",
+            "제출하다: to submit"
+          ]
+        },
+        {
+          "passageKo": "[듣기 대본 14번]\n여자 : (딩동댕) 저희 누리마트가 개업 10주년을 맞이하여 오늘부터 일주일 동안 식품코너에서 특별 할인 행사를 진행합니다. 또 마트에서 5만 원 이상 구매하신 고객님들께 선물을 드립니다. 이 기간에는 영업시간도 한 시간 연장하니 많은 관심 부탁드립니다. (댕동딩)",
+          "passageEn": "[Listening Q14]\nWoman: (Chime) Celebrating Nuri Mart's 10th anniversary since opening, we are holding a special discount in the food corner for one week starting today. Also, customers purchasing 50,000 won or more will receive a gift. During this period, business hours are extended by one hour as well.",
+          "qKo": "8. [96회 듣기 Q14] 다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+          "qEn": "[15주차 기말 총정리 · 듣기 ④] Choose the statement that matches the announcement.",
+          "o": [
+            "① 마트는 올해 처음 문을 열었다.",
+            "② 일주일 동안 영업시간이 늘어난다.",
+            "③ 식품 코너는 할인 행사에서 제외된다.",
+            "④ 마트를 방문한 모든 사람들에게 선물을 준다."
+          ],
+          "oEn": [
+            "① False: It has been open for 10 years ('개업 10주년').",
+            "② Correct! Business hours are extended for one week ('일주일 동안 · 한 시간 연장').",
+            "③ False: The food corner is where the discount is held, not excluded.",
+            "④ False: Only customers spending 50,000+ won get gifts."
+          ],
+          "a": 1,
+          "expKo": "정답: ② — '오늘부터 일주일 동안 ... 이 기간에는 영업시간도 한 시간 연장하니'가 ② '일주일 동안 영업시간이 늘어난다'와 정확히 일치합니다.",
+          "expEn": "'일주일 동안' + '영업시간도 한 시간 연장하니' paraphrases directly to ②.",
+          "mem": "핵심 치환: '영업시간을 한 시간 연장하다' = '영업시간이 늘어나다' (②)!",
+          "vocabList": [
+            "개업하다: to open a business (↔ 폐업하다)",
+            "연장하다: to extend (↔ 단축하다)",
+            "제외되다: to be excluded",
+            "구매하다: to purchase"
+          ]
+        },
+        {
+          "passageKo": "[듣기 대본 19번]\n여자 : 무슨 자료를 그렇게 열심히 보고 있어?\n남자 : 여행 갈 곳에 대해 찾아보고 있어. 자세히 공부하고 가려고.\n여자 : 여행지에 가도 자료가 다 있을 텐데. 그렇게까지 준비해야 해?\n남자 : 난 아는 만큼 즐길 수 있다고 생각해서. 최대한 조사해서 가고 싶어.",
+          "passageEn": "[Listening Q19]\nWoman: What materials are you studying so intensely?\nMan: I'm looking up info on where I'm traveling. I want to study it in detail before going.\nWoman: They'll have all the info there too. Do you really need to prepare that much?\nMan: I think you can enjoy as much as you know, so I want to research as much as possible before going.",
+          "qKo": "9. [96회 듣기 Q19] 다음을 듣고 남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+          "qEn": "[15주차 기말 총정리 · 듣기 ⑤] Choose the MAN's central thought.",
+          "o": [
+            "① 여행은 유명한 곳으로 가야 한다.",
+            "② 여행지에서 여유롭게 지내면 좋겠다.",
+            "③ 여행은 멀지 않은 곳으로 가고 싶다.",
+            "④ 여행지에 대해 많이 알고 가려고 한다."
+          ],
+          "oEn": [
+            "① Should travel to famous places (not mentioned).",
+            "② Wants to spend time leisurely (not his point).",
+            "③ Wants to go somewhere not far (not mentioned).",
+            "④ Correct! Intends to know a lot about the destination before going."
+          ],
+          "a": 3,
+          "expKo": "정답: ④ — 남자가 '자세히 공부하고 가려고', '아는 만큼 즐길 수 있다고 생각해서 최대한 조사해서 가고 싶어'라고 강조하므로 ④가 중심 생각입니다.",
+          "expEn": "The man stresses '자세히 공부하고 가려고' and '아는 만큼 즐길 수 있다 · 최대한 조사해서 가고 싶어' → ④.",
+          "mem": "'아는 만큼 즐길 수 있다 + 최대한 조사' = '④ 여행지에 대해 많이 알고 가려고 한다'!",
+          "vocabList": [
+            "자세히: in detail",
+            "아는 만큼: as much as one knows",
+            "최대한: maximum / as much as possible (↔ 최소한)",
+            "조사하다: to research"
+          ]
+        }
+      ]
     }
   }
 }
