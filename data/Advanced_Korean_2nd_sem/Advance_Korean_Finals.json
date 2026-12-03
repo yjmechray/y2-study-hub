@@ -10,25 +10,77 @@
               "heading": "1. Work / Job Expressions (일 관련 어휘)",
               "kind": "vocab",
               "items": [
-                { "ko": "구인 광고를 보다", "en": "To look at job advertisements", "note": "Browsing job openings" },
-                { "ko": "일자리를 찾다", "en": "To look for / search for a job", "note": "Searching for employment opportunities" },
-                { "ko": "취직하다", "en": "To get a job / get employed", "note": "After submitting a resume and passing an interview" },
-                { "ko": "승진하다", "en": "To get promoted", "note": "Moving up from employee to manager/director" },
-                { "ko": "월급이 오르다", "en": "To get a pay raise / salary increase", "note": "Monthly salary goes up" },
-                { "ko": "사표를 내다", "en": "To submit a letter of resignation", "note": "Formally quitting a company" },
-                { "ko": "이직하다", "en": "To change jobs / switch companies", "note": "Moving to a different company" }
+                {
+                  "ko": "구인 광고를 보다",
+                  "en": "To look at job advertisements",
+                  "note": "Browsing job openings"
+                },
+                {
+                  "ko": "일자리를 찾다",
+                  "en": "To look for / search for a job",
+                  "note": "Searching for employment opportunities"
+                },
+                {
+                  "ko": "취직하다",
+                  "en": "To get a job / get employed",
+                  "note": "After submitting a resume and passing an interview"
+                },
+                {
+                  "ko": "승진하다",
+                  "en": "To get promoted",
+                  "note": "Moving up from employee to manager/director"
+                },
+                {
+                  "ko": "월급이 오르다",
+                  "en": "To get a pay raise / salary increase",
+                  "note": "Monthly salary goes up"
+                },
+                {
+                  "ko": "사표를 내다",
+                  "en": "To submit a letter of resignation",
+                  "note": "Formally quitting a company"
+                },
+                {
+                  "ko": "이직하다",
+                  "en": "To change jobs / switch companies",
+                  "note": "Moving to a different company"
+                }
               ]
             },
             {
               "heading": "2. Money Expressions (돈 관련 어휘)",
               "kind": "vocab",
               "items": [
-                { "ko": "돈을 아끼다 (=절약하다)", "en": "To save / conserve money", "note": "Not spending recklessly; being frugal" },
-                { "ko": "돈을 모으다 (=저축하다 / 적금하다)", "en": "To save up money", "note": "Accumulating funds for a goal (e.g., car, house)" },
-                { "ko": "돈을 벌다", "en": "To earn / make money", "note": "Working and receiving a salary" },
-                { "ko": "돈을 낭비하다", "en": "To waste / squander money", "note": "Spending money carelessly" },
-                { "ko": "돈을 내다", "en": "To pay money", "note": "Paying for a meal, clothes, or bills" },
-                { "ko": "돈이 들다", "en": "To cost money", "note": "Used when an event requires expenses (wedding, moving)" }
+                {
+                  "ko": "돈을 아끼다 (=절약하다)",
+                  "en": "To save / conserve money",
+                  "note": "Not spending recklessly; being frugal"
+                },
+                {
+                  "ko": "돈을 모으다 (=저축하다 / 적금하다)",
+                  "en": "To save up money",
+                  "note": "Accumulating funds for a goal (e.g., car, house)"
+                },
+                {
+                  "ko": "돈을 벌다",
+                  "en": "To earn / make money",
+                  "note": "Working and receiving a salary"
+                },
+                {
+                  "ko": "돈을 낭비하다",
+                  "en": "To waste / squander money",
+                  "note": "Spending money carelessly"
+                },
+                {
+                  "ko": "돈을 내다",
+                  "en": "To pay money",
+                  "note": "Paying for a meal, clothes, or bills"
+                },
+                {
+                  "ko": "돈이 들다",
+                  "en": "To cost money",
+                  "note": "Used when an event requires expenses (wedding, moving)"
+                }
               ]
             },
             {
@@ -78,84 +130,239 @@
               "heading": "4. Key Practice Sentences",
               "kind": "sentences",
               "items": [
-                { "ko": "한국 생활이 익숙해졌어요.", "en": "I have gotten used to Korean life." },
-                { "ko": "옷이 싸졌어요.", "en": "The clothes became cheaper." },
-                { "ko": "날씨가 흐려졌어요.", "en": "The weather became overcast/cloudy." },
-                { "ko": "남자가 날씬해졌어요.", "en": "The man became slim." },
-                { "ko": "날씨가 추워졌어요.", "en": "The weather became cold." },
-                { "ko": "길이 넓어졌어요.", "en": "The road became wide." },
-                { "ko": "방이 조용해졌어요.", "en": "The room became quiet." },
-                { "ko": "어떻게 하면 한국어 발음이 좋아져요? — 매일 연습하면 좋아질 거예요.", "en": "How can my Korean pronunciation improve? — If you practice every day, it will get better." }
+                {
+                  "ko": "한국 생활이 익숙해졌어요.",
+                  "en": "I have gotten used to Korean life."
+                },
+                {
+                  "ko": "옷이 싸졌어요.",
+                  "en": "The clothes became cheaper."
+                },
+                {
+                  "ko": "날씨가 흐려졌어요.",
+                  "en": "The weather became overcast/cloudy."
+                },
+                {
+                  "ko": "남자가 날씬해졌어요.",
+                  "en": "The man became slim."
+                },
+                {
+                  "ko": "날씨가 추워졌어요.",
+                  "en": "The weather became cold."
+                },
+                {
+                  "ko": "길이 넓어졌어요.",
+                  "en": "The road became wide."
+                },
+                {
+                  "ko": "방이 조용해졌어요.",
+                  "en": "The room became quiet."
+                },
+                {
+                  "ko": "어떻게 하면 한국어 발음이 좋아져요? — 매일 연습하면 좋아질 거예요.",
+                  "en": "How can my Korean pronunciation improve? — If you practice every day, it will get better."
+                }
               ]
             }
           ]
         },
         "flashcards": [
-          { "term": "구인 광고를 보다", "meaning": "To look at job advertisements", "type": "Vocabulary", "desc": "Work expression: checking job postings to find open positions." },
-          { "term": "일자리를 찾다", "meaning": "To look for / search for a job", "type": "Vocabulary", "desc": "Work expression: actively searching for a job." },
-          { "term": "취직하다", "meaning": "To get a job / get employed", "type": "Vocabulary", "desc": "Work expression: getting hired after submitting a resume and passing an interview." },
-          { "term": "승진하다", "meaning": "To get promoted", "type": "Vocabulary", "desc": "Work expression: moving up positions (e.g., employee → manager/director)." },
-          { "term": "월급이 오르다", "meaning": "To get a pay raise / salary increase", "type": "Vocabulary", "desc": "Work expression: monthly salary rises." },
-          { "term": "사표를 내다", "meaning": "To submit a letter of resignation", "type": "Vocabulary", "desc": "Work expression: formally resigning from a job." },
-          { "term": "이직하다", "meaning": "To change jobs / switch companies", "type": "Vocabulary", "desc": "Work expression: moving from one company to another." },
-          { "term": "돈을 아끼다\n(=절약하다)", "meaning": "To save / conserve money", "type": "Vocabulary", "desc": "Money expression: being frugal and not spending recklessly." },
-          { "term": "돈을 모으다\n(=저축하다 / 적금하다)", "meaning": "To save up money", "type": "Vocabulary", "desc": "Money expression: accumulating money toward a specific goal (a car, house, etc.)." },
-          { "term": "돈을 벌다", "meaning": "To earn / make money", "type": "Vocabulary", "desc": "Money expression: working and earning a salary." },
-          { "term": "돈을 낭비하다", "meaning": "To waste / squander money", "type": "Vocabulary", "desc": "Money expression: spending money carelessly on unnecessary things." },
-          { "term": "돈을 내다", "meaning": "To pay money", "type": "Vocabulary", "desc": "Money expression: paying at a restaurant, store, etc." },
-          { "term": "돈이 들다", "meaning": "To cost money", "type": "Vocabulary", "desc": "Money expression: used when an event requires expenses (e.g., marriage, moving)." },
-          { "term": "Adjective + -아/어/해지다", "meaning": "To become / get (Change of State)", "type": "Grammar", "desc": "Attaches to adjectives to show a gradual change in condition over time.\nㅏ/ㅗ → -아지다 | other vowels → -어지다 | -하다 → -해지다" },
-          { "term": "맑다 / 좋다 / 싸다 / 밝다\n→ -아지다", "meaning": "맑아지다, 좋아지다, 싸지다, 밝아지다", "type": "Grammar", "desc": "Adjective stems with ㅏ or ㅗ attach -아지다 (clear up, improve, get cheaper, brighten)." },
-          { "term": "다르다 → 달라지다\n나쁘다 → 나빠지다", "meaning": "To become different / get worse", "type": "Grammar", "desc": "르-irregular (다르다 → 달라지다) and ㅡ-drop (나쁘다 → 나빠지다) with -아/어지다." },
-          { "term": "춥다 → 추워지다\n부끄럽다 → 부끄러워지다", "meaning": "To get cold / become shy", "type": "Grammar", "desc": "ㅂ-irregular adjectives change ㅂ → 우 before -어지다." },
-          { "term": "날씬하다 / 조용하다 / 깨끗하다\n→ -해지다", "meaning": "날씬해지다, 조용해지다, 깨끗해지다", "type": "Grammar", "desc": "Adjectives ending in -하다 change to -해지다 (get slim, become quiet, become clean)." },
-          { "term": "하얗다 → 하얘지다", "meaning": "To turn white / pale", "type": "Grammar", "desc": "ㅎ-irregular adjective: ㅎ drops and combines to form 하얘지다." },
-          { "term": "있다 → 생기다", "meaning": "To appear / come into existence", "type": "Grammar", "desc": "SPECIAL RULE: Never say '있어지다'! Always substitute with 생기다 (e.g., 빌딩이 생겼어요)." },
-          { "term": "한국 생활이 익숙해졌어요.", "meaning": "I have gotten used to Korean life.", "type": "Expression", "desc": "익숙하다 (familiar) + -해지다 + past tense → 익숙해졌어요." }
+          {
+            "term": "구인 광고를 보다",
+            "meaning": "To look at job advertisements",
+            "type": "Vocabulary",
+            "desc": "Work expression: checking job postings to find open positions."
+          },
+          {
+            "term": "일자리를 찾다",
+            "meaning": "To look for / search for a job",
+            "type": "Vocabulary",
+            "desc": "Work expression: actively searching for a job."
+          },
+          {
+            "term": "취직하다",
+            "meaning": "To get a job / get employed",
+            "type": "Vocabulary",
+            "desc": "Work expression: getting hired after submitting a resume and passing an interview."
+          },
+          {
+            "term": "승진하다",
+            "meaning": "To get promoted",
+            "type": "Vocabulary",
+            "desc": "Work expression: moving up positions (e.g., employee → manager/director)."
+          },
+          {
+            "term": "월급이 오르다",
+            "meaning": "To get a pay raise / salary increase",
+            "type": "Vocabulary",
+            "desc": "Work expression: monthly salary rises."
+          },
+          {
+            "term": "사표를 내다",
+            "meaning": "To submit a letter of resignation",
+            "type": "Vocabulary",
+            "desc": "Work expression: formally resigning from a job."
+          },
+          {
+            "term": "이직하다",
+            "meaning": "To change jobs / switch companies",
+            "type": "Vocabulary",
+            "desc": "Work expression: moving from one company to another."
+          },
+          {
+            "term": "돈을 아끼다\n(=절약하다)",
+            "meaning": "To save / conserve money",
+            "type": "Vocabulary",
+            "desc": "Money expression: being frugal and not spending recklessly."
+          },
+          {
+            "term": "돈을 모으다\n(=저축하다 / 적금하다)",
+            "meaning": "To save up money",
+            "type": "Vocabulary",
+            "desc": "Money expression: accumulating money toward a specific goal (a car, house, etc.)."
+          },
+          {
+            "term": "돈을 벌다",
+            "meaning": "To earn / make money",
+            "type": "Vocabulary",
+            "desc": "Money expression: working and earning a salary."
+          },
+          {
+            "term": "돈을 낭비하다",
+            "meaning": "To waste / squander money",
+            "type": "Vocabulary",
+            "desc": "Money expression: spending money carelessly on unnecessary things."
+          },
+          {
+            "term": "돈을 내다",
+            "meaning": "To pay money",
+            "type": "Vocabulary",
+            "desc": "Money expression: paying at a restaurant, store, etc."
+          },
+          {
+            "term": "돈이 들다",
+            "meaning": "To cost money",
+            "type": "Vocabulary",
+            "desc": "Money expression: used when an event requires expenses (e.g., marriage, moving)."
+          },
+          {
+            "term": "Adjective + -아/어/해지다",
+            "meaning": "To become / get (Change of State)",
+            "type": "Grammar",
+            "desc": "Attaches to adjectives to show a gradual change in condition over time.\nㅏ/ㅗ → -아지다 | other vowels → -어지다 | -하다 → -해지다"
+          },
+          {
+            "term": "맑다 / 좋다 / 싸다 / 밝다\n→ -아지다",
+            "meaning": "맑아지다, 좋아지다, 싸지다, 밝아지다",
+            "type": "Grammar",
+            "desc": "Adjective stems with ㅏ or ㅗ attach -아지다 (clear up, improve, get cheaper, brighten)."
+          },
+          {
+            "term": "다르다 → 달라지다\n나쁘다 → 나빠지다",
+            "meaning": "To become different / get worse",
+            "type": "Grammar",
+            "desc": "르-irregular (다르다 → 달라지다) and ㅡ-drop (나쁘다 → 나빠지다) with -아/어지다."
+          },
+          {
+            "term": "춥다 → 추워지다\n부끄럽다 → 부끄러워지다",
+            "meaning": "To get cold / become shy",
+            "type": "Grammar",
+            "desc": "ㅂ-irregular adjectives change ㅂ → 우 before -어지다."
+          },
+          {
+            "term": "날씬하다 / 조용하다 / 깨끗하다\n→ -해지다",
+            "meaning": "날씬해지다, 조용해지다, 깨끗해지다",
+            "type": "Grammar",
+            "desc": "Adjectives ending in -하다 change to -해지다 (get slim, become quiet, become clean)."
+          },
+          {
+            "term": "하얗다 → 하얘지다",
+            "meaning": "To turn white / pale",
+            "type": "Grammar",
+            "desc": "ㅎ-irregular adjective: ㅎ drops and combines to form 하얘지다."
+          },
+          {
+            "term": "있다 → 생기다",
+            "meaning": "To appear / come into existence",
+            "type": "Grammar",
+            "desc": "SPECIAL RULE: Never say '있어지다'! Always substitute with 생기다 (e.g., 빌딩이 생겼어요)."
+          },
+          {
+            "term": "한국 생활이 익숙해졌어요.",
+            "meaning": "I have gotten used to Korean life.",
+            "type": "Expression",
+            "desc": "익숙하다 (familiar) + -해지다 + past tense → 익숙해졌어요."
+          }
         ],
         "quiz": [
           {
-            "qK": "회사를 그만두기 위해 회사에 제출하는 행동과 가장 알맞은 어휘는 무엇이에요?",
-            "qE": "Which vocabulary expression matches submitting a resignation to quit a company?",
+            "qK": "다음 그림에 맞는 어휘를 고르세요.\n[그림: 회사원이 사직서를 들고 부장님 책상 앞에 서 있는 모습]",
+            "qE": "Choose the vocabulary expression that matches the picture.\n[Picture: An office worker holding a resignation letter in front of the manager's desk]",
             "o": [
-              "승진하다 (To get promoted)",
-              "취직하다 (To get employed)",
               "사표를 내다 (To submit a letter of resignation)",
-              "구인 광고를 보다 (To look at job ads)"
-            ],
-            "a": 2,
-            "eK": "'사표를 내다'는 회사를 그만둘 때 사직서를 제출하는 표현이에요.",
-            "eE": "'사표를 내다' means submitting a formal letter of resignation when leaving a job."
-          },
-          {
-            "qK": "결혼을 하거나 이사를 할 때처럼 큰 비용이 필요할 때 사용하는 알맞은 표현은 무엇이에요?",
-            "qE": "Which money expression is used when an event like a wedding or moving requires expenses?",
-            "o": [
-              "돈이 들다 (To cost money)",
-              "돈을 벌다 (To earn money)",
-              "돈을 낭비하다 (To waste money)",
-              "돈을 아끼다 (To save/conserve money)"
+              "승진하다 (To get promoted)",
+              "일자리를 찾다 (To look for a job)",
+              "취직하다 (To get a job / get employed)"
             ],
             "a": 0,
-            "eK": "'돈이 들다'는 어떤 일에 비용이 많이 필요할 때 사용해요. (예: 이사를 하면 돈이 많이 들어요.)",
-            "eE": "'돈이 들다' means 'to cost money' and is used for events requiring expenses like weddings or moving."
+            "eK": "'사표를 내다'는 회사를 그만둘 때 사직서를 제출하는 표현이에요. 승진하다·취직하다·일자리를 찾다는 입사나 승진과 관련된 표현이에요.",
+            "eE": "'사표를 내다' means submitting a formal resignation letter to a manager. The other choices refer to promotion, job hunting, or getting hired."
           },
           {
-            "qK": "형용사 '-아/어/해지다'의 활용 중 틀린 것을 고르세요.",
-            "qE": "Choose the INCORRECT conjugation of Adjective + -아/어/해지다.",
+            "qK": "다음 빈칸에 알맞은 단어를 고르세요.\n결혼을 하거나 집을 살 때는 돈이 많이 ( ).",
+            "qE": "Choose the appropriate word for the blank.\nWhen getting married or buying a house, it ( costs ) a lot of money.",
+            "o": [
+              "들어요 (costs — 돈이 들다)",
+              "아껴요 (saves/conserves — 돈을 아끼다)",
+              "벌어요 (earns — 돈을 벌다)",
+              "낭비해요 (wastes — 돈을 낭비하다)"
+            ],
+            "a": 0,
+            "eK": "주격 조사 '돈이'와 함께 쓰여 비용이 필요함을 나타내는 관용 표현은 '돈이 들다 → 돈이 들어요'예요. 아끼다·벌다·낭비하다는 '돈을'과 함께 써요.",
+            "eE": "'돈이 들다' (to cost money) pairs with the subject particle '돈이'. 아끼다, 벌다, and 낭비하다 take the object particle '돈을'."
+          },
+          {
+            "qK": "다음 어휘를 보기와 같이 바르게 바꾼 것을 고르세요.\n(보기) 날씨가 맑다 → 날씨가 맑아졌어요.",
+            "qE": "Choose the option correctly transformed like the example.\n(Example) 날씨가 맑다 → 날씨가 맑아졌어요. (The weather became clear.)",
+            "o": [
+              "길이 넓다 → 길이 넓아졌어요. (The road became wide — wrong vowel harmony)",
+              "날씨가 춥다 → 날씨가 춥어졌어요. (The weather became cold — missed ㅂ-irregular)",
+              "방이 조용하다 → 방이 조용해졌어요. (The room became quiet)",
+              "얼굴이 빨갛다 → 얼굴이 빨갛아졌어요. (The face turned red — missed ㅎ-irregular)"
+            ],
+            "a": 2,
+            "eK": "'-하다'로 끝나는 형용사는 '-해지다'로 바뀌어 '조용해졌어요'가 맞아요. 넓다→넓어졌어요, 춥다→추워졌어요(ㅂ불규칙), 빨갛다→빨개졌어요(ㅎ불규칙)가 바른 형태예요.",
+            "eE": "'-하다' adjectives take '-해지다' → '조용해졌어요'. The others should be 넓어졌어요 (-어지다), 추워졌어요 (ㅂ-irregular), and 빨개졌어요 (ㅎ-irregular)."
+          },
+          {
+            "qK": "다음 문장 중 문법적으로 바른 것을 고르세요.",
+            "qE": "Choose the grammatically and contextually correct sentence.",
+            "o": [
+              "동생의 키가 예전보다 많이 작아졌어요. (Younger sibling's height became much shorter — unnatural)",
+              "매일 운동을 해서 몸이 건강하게 되었어요. (Body became healthy — -게 되다 on adjective)",
+              "방학이 되어서 도서관이 조용아졌어요. (Library became quiet — wrong -하다 conjugation)",
+              "겨울이 되어서 날씨가 많이 추워졌어요. (Because winter arrived, the weather became very cold)"
+            ],
+            "a": 3,
+            "eK": "'춥다'는 ㅂ 불규칙 형용사로 '-어지다'와 결합하여 '추워졌어요'가 돼요. '건강하다'는 형용사이므로 '건강해졌어요', '조용하다'는 '조용해졌어요'가 맞아요.",
+            "eE": "'춥다' undergoes ㅂ-irregular conjugation to '추워졌어요'. Adjectives like 건강하다 and 조용하다 must use '-해지다' (건강해졌어요, 조용해졌어요)."
+          },
+          {
+            "qK": "[보너스 핵심] 형용사 '-아/어/해지다'의 활용 중 틀린 것을 고르세요.",
+            "qE": "[Bonus Core Rule] Choose the INCORRECT conjugation of Adjective + -아/어/해지다.",
             "o": [
               "춥다 → 추워지다 (To get cold)",
               "하얗다 → 하얘지다 (To turn white/pale)",
-              "있다 → 있어지다 (To come into existence)",
+              "있다 → 있어지다 (To come into existence — forbidden form)",
               "다르다 → 달라지다 (To become different)"
             ],
             "a": 2,
-            "eK": "'있다'는 '있어지다'로 쓸 수 없고, 대신 '생기다'를 사용해야 해요.",
-            "eE": "'있다' cannot conjugate to '있어지다'; you must substitute it with '생기다' (to appear/come into existence)."
+            "eK": "'있다'는 '있어지다'로 쓸 수 없고, 대신 '생기다'를 사용해야 해요. (예: 학교 앞에 카페가 생겼어요.)",
+            "eE": "'있다' cannot conjugate to '있어지다'; you must substitute it with '생기다' (to appear / come into existence)."
           },
           {
-            "qK": "다음 ( )에 들어갈 가장 알맞은 말을 고르세요.\n가: 어떻게 하면 한국어 발음이 ( )?\n나: 매일 연습하면 좋아질 거예요.",
-            "qE": "Choose the best fit for the blank.\nA: How can my Korean pronunciation ( improve )?\nB: If you practice every day, it will get better.",
+            "qK": "[보너스 핵심] 다음 ( )에 들어갈 가장 알맞은 말을 고르세요.\n가: 어떻게 하면 한국어 발음이 ( )?\n나: 매일 연습하면 좋아질 거예요.",
+            "qE": "[Bonus Core Rule] Choose the best fit for the blank.\nA: How can my Korean pronunciation ( improve )?\nB: If you practice every day, it will get better.",
             "o": [
               "좋아져요 (gets better / improves)",
               "좋어져요 (incorrect vowel harmony)",
@@ -165,32 +372,6 @@
             "a": 0,
             "eK": "'좋다'는 어간에 모음 'ㅗ'가 있으므로 '-아지다'와 결합하여 '좋아져요'가 돼요.",
             "eE": "'좋다' contains the bright vowel 'ㅗ', so it takes '-아지다' → '좋아져요'."
-          },
-          {
-            "qK": "불필요하게 돈을 함부로 쓰지 않고 절약한다는 뜻의 표현은 무엇이에요?",
-            "qE": "Which expression means being frugal and conserving money without spending recklessly?",
-            "o": [
-              "돈을 낭비하다 (To waste money)",
-              "돈을 내다 (To pay money)",
-              "돈을 아끼다 (To save/conserve money)",
-              "월급이 오르다 (Salary increases)"
-            ],
-            "a": 2,
-            "eK": "'돈을 아끼다'는 '절약하다'와 같은 뜻으로, 돈을 함부로 쓰지 않고 아껴 쓰는 것을 말해요.",
-            "eE": "'돈을 아끼다' (= 절약하다) means conserving/saving money by being frugal."
-          },
-          {
-            "qK": "다음 중 문법적으로 바르게 연결된 문장을 고르세요.",
-            "qE": "Choose the grammatically correct sentence expressing a change of state.",
-            "o": [
-              "날씨가 갑자기 춥어졌어요. (Weather got cold — wrong irregular)",
-              "새로 이사한 방이 아주 조용해졌어요. (The room became very quiet)",
-              "겨울 옷이 봄보다 더 싸아졌어요. (Clothes got cheaper — extra 아)",
-              "한국 생활이 이제 익숙어졌어요. (Got used to Korean life — wrong -하다)"
-            ],
-            "a": 1,
-            "eK": "'조용하다'처럼 '-하다'로 끝나는 형용사는 '-해지다'로 바뀌어 '조용해졌어요'가 맞아요. (춥다→추워졌어요, 싸다→싸졌어요, 익숙하다→익숙해졌어요)",
-            "eE": "'-하다' adjectives conjugate to '-해지다' ('조용해졌어요'). The others should be 추워졌어요, 싸졌어요, and 익숙해졌어요."
           }
         ]
       },
@@ -266,20 +447,90 @@
           ]
         },
         "flashcards": [
-          { "term": "Verb + -게 되다", "meaning": "To come to / end up doing (Verb Change)", "type": "Grammar", "desc": "Attaches directly to ANY verb stem (no irregular changes!) to show a change in action, habit, or situation." },
-          { "term": "Adjective vs. Verb\nChange of State", "meaning": "Adj → -아/어/해지다\nVerb → -게 되다", "type": "Grammar", "desc": "Core exam rule! Example: 날씨가 추워지다 (Adj) vs. 김치를 먹게 되다 (Verb)." },
-          { "term": "-게 되었어요\n(-게 됐어요)", "meaning": "Came to / ended up (Past change)", "type": "Grammar", "desc": "Completed change of habit/situation. Ex: 지방으로 이직하게 되었어요. / 이제는 아침밥을 먹게 되었어요." },
-          { "term": "-게 될 거예요", "meaning": "Will come to / will end up (Future)", "type": "Grammar", "desc": "Predicted future change. Ex: 결혼 후에는 돈을 아끼게 될 거예요." },
-          { "term": "담배를 끊다\n→ 담배를 끊게 되었어요", "meaning": "I came to quit smoking", "type": "Expression", "desc": "Attach -게 되다 directly to stem 끊-." },
-          { "term": "돈을 아끼다\n→ 돈을 아끼게 되었어요", "meaning": "I came to save money", "type": "Expression", "desc": "Never add ㄹ or -어 before -게 되다 (취직하게 되었어요, 배우게 되었어요)." },
-          { "term": "Verb + -(으)려면", "meaning": "If you intend to / want to Verb...", "type": "Grammar", "desc": "Contraction of -(으)려고 하면. Clause 1 = goal/intention; Clause 2 = required condition or method." },
-          { "term": "넣다 / 읽다 / 받다\n→ -으려면", "meaning": "넣으려면, 읽으려면, 받으려면", "type": "Grammar", "desc": "Consonant-final verb stems take -으려면 (NOT -을려면!)." },
-          { "term": "가다 / 사다 / 타다\n→ -려면", "meaning": "가려면, 사려면, 타려면", "type": "Grammar", "desc": "Vowel-final stems attach -려면 directly (NOT 살려면/탈려면!)." },
-          { "term": "살다 → 살려면\n벌다 → 벌려면", "meaning": "If you want to live / earn...", "type": "Grammar", "desc": "ㄹ-final stems attach -려면 directly while keeping ㄹ unchanged." },
-          { "term": "걷다 → 걸으려면", "meaning": "If you want to walk...", "type": "Grammar", "desc": "ㄷ-irregular verb: ㄷ changes to ㄹ before -으려면." },
-          { "term": "돕다 → 도우려면", "meaning": "If you want to help...", "type": "Grammar", "desc": "ㅂ-irregular verb: ㅂ changes to 우 before -려면." },
-          { "term": "낫다 → 나으려면", "meaning": "If you want to recover/heal...", "type": "Grammar", "desc": "ㅅ-irregular verb: ㅅ drops before -으려면 → 나으려면." },
-          { "term": "장학금을 받으려면\n성적이 우수해야 해요.", "meaning": "If you want to get a scholarship, your grades must be outstanding.", "type": "Expression", "desc": "Classic goal + prerequisite condition sentence using -(으)려면." }
+          {
+            "term": "Verb + -게 되다",
+            "meaning": "To come to / end up doing (Verb Change)",
+            "type": "Grammar",
+            "desc": "Attaches directly to ANY verb stem (no irregular changes!) to show a change in action, habit, or situation."
+          },
+          {
+            "term": "Adjective vs. Verb\nChange of State",
+            "meaning": "Adj → -아/어/해지다\nVerb → -게 되다",
+            "type": "Grammar",
+            "desc": "Core exam rule! Example: 날씨가 추워지다 (Adj) vs. 김치를 먹게 되다 (Verb)."
+          },
+          {
+            "term": "-게 되었어요\n(-게 됐어요)",
+            "meaning": "Came to / ended up (Past change)",
+            "type": "Grammar",
+            "desc": "Completed change of habit/situation. Ex: 지방으로 이직하게 되었어요. / 이제는 아침밥을 먹게 되었어요."
+          },
+          {
+            "term": "-게 될 거예요",
+            "meaning": "Will come to / will end up (Future)",
+            "type": "Grammar",
+            "desc": "Predicted future change. Ex: 결혼 후에는 돈을 아끼게 될 거예요."
+          },
+          {
+            "term": "담배를 끊다\n→ 담배를 끊게 되었어요",
+            "meaning": "I came to quit smoking",
+            "type": "Expression",
+            "desc": "Attach -게 되다 directly to stem 끊-."
+          },
+          {
+            "term": "돈을 아끼다\n→ 돈을 아끼게 되었어요",
+            "meaning": "I came to save money",
+            "type": "Expression",
+            "desc": "Never add ㄹ or -어 before -게 되다 (취직하게 되었어요, 배우게 되었어요)."
+          },
+          {
+            "term": "Verb + -(으)려면",
+            "meaning": "If you intend to / want to Verb...",
+            "type": "Grammar",
+            "desc": "Contraction of -(으)려고 하면. Clause 1 = goal/intention; Clause 2 = required condition or method."
+          },
+          {
+            "term": "넣다 / 읽다 / 받다\n→ -으려면",
+            "meaning": "넣으려면, 읽으려면, 받으려면",
+            "type": "Grammar",
+            "desc": "Consonant-final verb stems take -으려면 (NOT -을려면!)."
+          },
+          {
+            "term": "가다 / 사다 / 타다\n→ -려면",
+            "meaning": "가려면, 사려면, 타려면",
+            "type": "Grammar",
+            "desc": "Vowel-final stems attach -려면 directly (NOT 살려면/탈려면!)."
+          },
+          {
+            "term": "살다 → 살려면\n벌다 → 벌려면",
+            "meaning": "If you want to live / earn...",
+            "type": "Grammar",
+            "desc": "ㄹ-final stems attach -려면 directly while keeping ㄹ unchanged."
+          },
+          {
+            "term": "걷다 → 걸으려면",
+            "meaning": "If you want to walk...",
+            "type": "Grammar",
+            "desc": "ㄷ-irregular verb: ㄷ changes to ㄹ before -으려면."
+          },
+          {
+            "term": "돕다 → 도우려면",
+            "meaning": "If you want to help...",
+            "type": "Grammar",
+            "desc": "ㅂ-irregular verb: ㅂ changes to 우 before -려면."
+          },
+          {
+            "term": "낫다 → 나으려면",
+            "meaning": "If you want to recover/heal...",
+            "type": "Grammar",
+            "desc": "ㅅ-irregular verb: ㅅ drops before -으려면 → 나으려면."
+          },
+          {
+            "term": "장학금을 받으려면\n성적이 우수해야 해요.",
+            "meaning": "If you want to get a scholarship, your grades must be outstanding.",
+            "type": "Expression",
+            "desc": "Classic goal + prerequisite condition sentence using -(으)려면."
+          }
         ],
         "quiz": [
           {
@@ -347,53 +598,177 @@
               "heading": "1. Pattern Practice 1: Adjective + -아/어/해지다 (Dialogues)",
               "kind": "sentences",
               "items": [
-                { "ko": "머리스타일이 예전하고 달라졌네요.", "en": "Your hairstyle has changed compared to before. (다르다 → 달라지다)" },
-                { "ko": "모모 씨는 점점 예뻐지네요.", "en": "Momo, you are gradually becoming prettier. (예쁘다 → 예뻐지다)" },
-                { "ko": "얼굴이 빨개졌어요.", "en": "My face turned red / blushed. (빨갛다 ㅎ-irregular → 빨개지다)" },
-                { "ko": "회사 동료들하고 많이 친해졌겠어요.", "en": "You must have become very close with your colleagues. (친하다 → 친해지다)" },
-                { "ko": "점점 재미있어지고 있어요.", "en": "It is gradually becoming more fun. (재미있다 → 재미있어지다)" },
-                { "ko": "미리 씨 머리가 점점 짧아지네요.", "en": "Miri, your hair is gradually getting shorter. (짧다 → 짧아지다)" }
+                {
+                  "ko": "머리스타일이 예전하고 달라졌네요.",
+                  "en": "Your hairstyle has changed compared to before. (다르다 → 달라지다)"
+                },
+                {
+                  "ko": "모모 씨는 점점 예뻐지네요.",
+                  "en": "Momo, you are gradually becoming prettier. (예쁘다 → 예뻐지다)"
+                },
+                {
+                  "ko": "얼굴이 빨개졌어요.",
+                  "en": "My face turned red / blushed. (빨갛다 ㅎ-irregular → 빨개지다)"
+                },
+                {
+                  "ko": "회사 동료들하고 많이 친해졌겠어요.",
+                  "en": "You must have become very close with your colleagues. (친하다 → 친해지다)"
+                },
+                {
+                  "ko": "점점 재미있어지고 있어요.",
+                  "en": "It is gradually becoming more fun. (재미있다 → 재미있어지다)"
+                },
+                {
+                  "ko": "미리 씨 머리가 점점 짧아지네요.",
+                  "en": "Miri, your hair is gradually getting shorter. (짧다 → 짧아지다)"
+                }
               ]
             },
             {
               "heading": "2. Comparative Description: 50 Years Ago vs. Now (50년 전과 지금)",
               "kind": "vocab",
               "items": [
-                { "ko": "산이 없어졌어요 / 강이 없어졌어요", "en": "Mountains disappeared / Rivers were covered over", "note": "없다 → 없어지다" },
-                { "ko": "차가 많아졌어요 / 사람이 많아졌어요", "en": "Cars became numerous / People increased", "note": "많다 → 많아지다" },
-                { "ko": "빌딩이 생겼어요 / 큰 건물들이 생겼어요", "en": "Buildings appeared / were built", "note": "있다 → 생기다 (never 있어지다!)" },
-                { "ko": "공기가 안 좋아졌어요", "en": "The air quality worsened", "note": "안 좋다 → 안 좋아지다" }
+                {
+                  "ko": "산이 없어졌어요 / 강이 없어졌어요",
+                  "en": "Mountains disappeared / Rivers were covered over",
+                  "note": "없다 → 없어지다"
+                },
+                {
+                  "ko": "차가 많아졌어요 / 사람이 많아졌어요",
+                  "en": "Cars became numerous / People increased",
+                  "note": "많다 → 많아지다"
+                },
+                {
+                  "ko": "빌딩이 생겼어요 / 큰 건물들이 생겼어요",
+                  "en": "Buildings appeared / were built",
+                  "note": "있다 → 생기다 (never 있어지다!)"
+                },
+                {
+                  "ko": "공기가 안 좋아졌어요",
+                  "en": "The air quality worsened",
+                  "note": "안 좋다 → 안 좋아지다"
+                }
               ]
             },
             {
               "heading": "3. Pattern Practice 2: Verb + -게 되다 (Dialogues)",
               "kind": "sentences",
               "items": [
-                { "ko": "처음에는 잘 못 탔지만 많이 연습해서 지금은 잘 타게 됐어요.", "en": "At first I couldn't ski well, but after lots of practice I came to ski well now." },
-                { "ko": "올해 승진해서 예전보다 월급을 많이 받게 됐어요.", "en": "I got promoted this year, so I came to receive a higher salary than before." },
-                { "ko": "이렇게 점점 더러워지면 나중에는 이 물을 못 마시게 될 거예요.", "en": "If it keeps getting dirty like this, later we'll end up unable to drink this water." },
-                { "ko": "어떻게 서울에 살게 됐어요? — 서울에 있는 회사에 취직해서 이사 왔어요.", "en": "How did you end up living in Seoul? — I got a job at a company in Seoul and moved here." },
-                { "ko": "얼마 전에 시작해서 지금은 피아노를 조금 치게 됐어요.", "en": "I started a little while ago, so now I have come to play the piano a little." }
+                {
+                  "ko": "처음에는 잘 못 탔지만 많이 연습해서 지금은 잘 타게 됐어요.",
+                  "en": "At first I couldn't ski well, but after lots of practice I came to ski well now."
+                },
+                {
+                  "ko": "올해 승진해서 예전보다 월급을 많이 받게 됐어요.",
+                  "en": "I got promoted this year, so I came to receive a higher salary than before."
+                },
+                {
+                  "ko": "이렇게 점점 더러워지면 나중에는 이 물을 못 마시게 될 거예요.",
+                  "en": "If it keeps getting dirty like this, later we'll end up unable to drink this water."
+                },
+                {
+                  "ko": "어떻게 서울에 살게 됐어요? — 서울에 있는 회사에 취직해서 이사 왔어요.",
+                  "en": "How did you end up living in Seoul? — I got a job at a company in Seoul and moved here."
+                },
+                {
+                  "ko": "얼마 전에 시작해서 지금은 피아노를 조금 치게 됐어요.",
+                  "en": "I started a little while ago, so now I have come to play the piano a little."
+                }
               ]
             }
           ]
         },
         "flashcards": [
-          { "term": "다르다 → 달라졌네요", "meaning": "Has become different / changed", "type": "Expression", "desc": "Ex: 머리스타일이 예전하고 달라졌네요. (Your hairstyle changed compared to before.)" },
-          { "term": "예쁘다 → 예뻐지네요", "meaning": "Gradually becoming prettier", "type": "Expression", "desc": "Ex: 모모 씨는 점점 예뻐지네요. (ㅡ drops before -어지다)." },
-          { "term": "빨갛다 → 빨개졌어요", "meaning": "Turned red / blushed", "type": "Grammar", "desc": "ㅎ-irregular adjective: 빨갛다 → 빨개지다. Ex: 얼굴이 빨개졌어요." },
-          { "term": "친하다 → 친해졌겠어요", "meaning": "Must have become close", "type": "Expression", "desc": "Ex: 회사 동료들하고 많이 친해졌겠어요." },
-          { "term": "재미있다 → 재미있어지고 있어요", "meaning": "Gradually becoming more fun", "type": "Expression", "desc": "Ex: 점점 재미있어지고 있어요. (-아/어지다 + -고 있다 progressive)." },
-          { "term": "짧다 → 짧아지네요", "meaning": "Is becoming shorter (observed)", "type": "Expression", "desc": "Ex: 미리 씨 머리가 점점 짧아지네요. (점점 pairs naturally with -아/어지다)." },
-          { "term": "없다 → 없어졌어요", "meaning": "Disappeared / is gone", "type": "Vocabulary", "desc": "50 Years Ago vs. Now: 산이 없어졌어요 (Mountains disappeared), 강이 없어졌어요 (The river disappeared)." },
-          { "term": "많다 → 많아졌어요", "meaning": "Became numerous / increased", "type": "Vocabulary", "desc": "50 Years Ago vs. Now: 차가 많아졌어요 (Cars increased), 사람이 많아졌어요." },
-          { "term": "빌딩이 생겼어요", "meaning": "Buildings appeared / were built", "type": "Grammar", "desc": "Remember: 있다 → 생기다 (NEVER 있어지다!)." },
-          { "term": "공기가 안 좋아졌어요", "meaning": "The air became bad / polluted", "type": "Vocabulary", "desc": "50 Years Ago vs. Now comparison using 안 좋다 → 안 좋아지다." },
-          { "term": "타다 → 잘 타게 됐어요", "meaning": "Came to ride/ski well", "type": "Expression", "desc": "Skill gained through practice: 많이 연습해서 지금은 잘 타게 됐어요." },
-          { "term": "받다 → 많이 받게 됐어요", "meaning": "Came to receive more (salary)", "type": "Expression", "desc": "Ex: 올해 승진해서 예전보다 월급을 많이 받게 됐어요." },
-          { "term": "마시다 → 못 마시게 될 거예요", "meaning": "Will end up unable to drink", "type": "Expression", "desc": "Future warning: 이렇게 점점 더러워지면 나중에는 이 물을 못 마시게 될 거예요." },
-          { "term": "살다 → 서울에 살게 됐어요", "meaning": "Ended up living in Seoul", "type": "Expression", "desc": "External life change: 서울에 있는 회사에 취직해서 이사 왔어요." },
-          { "term": "덥다 → 더워졌어요\n(NOT 덥게 되었어요!)", "meaning": "The weather got hot", "type": "Grammar", "desc": "EXAM TRAP: 덥다 is an ADJECTIVE, so it must take -어지다 (더워졌어요), NEVER -게 되다!" }
+          {
+            "term": "다르다 → 달라졌네요",
+            "meaning": "Has become different / changed",
+            "type": "Expression",
+            "desc": "Ex: 머리스타일이 예전하고 달라졌네요. (Your hairstyle changed compared to before.)"
+          },
+          {
+            "term": "예쁘다 → 예뻐지네요",
+            "meaning": "Gradually becoming prettier",
+            "type": "Expression",
+            "desc": "Ex: 모모 씨는 점점 예뻐지네요. (ㅡ drops before -어지다)."
+          },
+          {
+            "term": "빨갛다 → 빨개졌어요",
+            "meaning": "Turned red / blushed",
+            "type": "Grammar",
+            "desc": "ㅎ-irregular adjective: 빨갛다 → 빨개지다. Ex: 얼굴이 빨개졌어요."
+          },
+          {
+            "term": "친하다 → 친해졌겠어요",
+            "meaning": "Must have become close",
+            "type": "Expression",
+            "desc": "Ex: 회사 동료들하고 많이 친해졌겠어요."
+          },
+          {
+            "term": "재미있다 → 재미있어지고 있어요",
+            "meaning": "Gradually becoming more fun",
+            "type": "Expression",
+            "desc": "Ex: 점점 재미있어지고 있어요. (-아/어지다 + -고 있다 progressive)."
+          },
+          {
+            "term": "짧다 → 짧아지네요",
+            "meaning": "Is becoming shorter (observed)",
+            "type": "Expression",
+            "desc": "Ex: 미리 씨 머리가 점점 짧아지네요. (점점 pairs naturally with -아/어지다)."
+          },
+          {
+            "term": "없다 → 없어졌어요",
+            "meaning": "Disappeared / is gone",
+            "type": "Vocabulary",
+            "desc": "50 Years Ago vs. Now: 산이 없어졌어요 (Mountains disappeared), 강이 없어졌어요 (The river disappeared)."
+          },
+          {
+            "term": "많다 → 많아졌어요",
+            "meaning": "Became numerous / increased",
+            "type": "Vocabulary",
+            "desc": "50 Years Ago vs. Now: 차가 많아졌어요 (Cars increased), 사람이 많아졌어요."
+          },
+          {
+            "term": "빌딩이 생겼어요",
+            "meaning": "Buildings appeared / were built",
+            "type": "Grammar",
+            "desc": "Remember: 있다 → 생기다 (NEVER 있어지다!)."
+          },
+          {
+            "term": "공기가 안 좋아졌어요",
+            "meaning": "The air became bad / polluted",
+            "type": "Vocabulary",
+            "desc": "50 Years Ago vs. Now comparison using 안 좋다 → 안 좋아지다."
+          },
+          {
+            "term": "타다 → 잘 타게 됐어요",
+            "meaning": "Came to ride/ski well",
+            "type": "Expression",
+            "desc": "Skill gained through practice: 많이 연습해서 지금은 잘 타게 됐어요."
+          },
+          {
+            "term": "받다 → 많이 받게 됐어요",
+            "meaning": "Came to receive more (salary)",
+            "type": "Expression",
+            "desc": "Ex: 올해 승진해서 예전보다 월급을 많이 받게 됐어요."
+          },
+          {
+            "term": "마시다 → 못 마시게 될 거예요",
+            "meaning": "Will end up unable to drink",
+            "type": "Expression",
+            "desc": "Future warning: 이렇게 점점 더러워지면 나중에는 이 물을 못 마시게 될 거예요."
+          },
+          {
+            "term": "살다 → 서울에 살게 됐어요",
+            "meaning": "Ended up living in Seoul",
+            "type": "Expression",
+            "desc": "External life change: 서울에 있는 회사에 취직해서 이사 왔어요."
+          },
+          {
+            "term": "덥다 → 더워졌어요\n(NOT 덥게 되었어요!)",
+            "meaning": "The weather got hot",
+            "type": "Grammar",
+            "desc": "EXAM TRAP: 덥다 is an ADJECTIVE, so it must take -어지다 (더워졌어요), NEVER -게 되다!"
+          }
         ],
         "quiz": [
           {
@@ -523,29 +898,113 @@
               "heading": "3. Key Integrated Expressions",
               "kind": "vocab",
               "items": [
-                { "ko": "감기에 걸리다 / 감기가 빨리 낫다", "en": "To catch a cold / recover quickly from a cold", "note": "낫다 → 나으려면" },
-                { "ko": "술을 줄이다 / 취미를 가지다", "en": "To cut down on alcohol / take up a hobby", "note": "Advice for lifestyle change" },
-                { "ko": "자격증을 따다", "en": "To earn / obtain a certificate", "note": "Career & salary advice" },
-                { "ko": "야식을 먹다", "en": "To eat late-night snacks", "note": "City life reading passage" },
-                { "ko": "목소리가 커지다", "en": "One's voice becomes louder", "note": "크다 (Adjective) → 커지다" },
-                { "ko": "쉽게 피곤해지다", "en": "To get tired easily", "note": "피곤하다 → 피곤해지다" }
+                {
+                  "ko": "감기에 걸리다 / 감기가 빨리 낫다",
+                  "en": "To catch a cold / recover quickly from a cold",
+                  "note": "낫다 → 나으려면"
+                },
+                {
+                  "ko": "술을 줄이다 / 취미를 가지다",
+                  "en": "To cut down on alcohol / take up a hobby",
+                  "note": "Advice for lifestyle change"
+                },
+                {
+                  "ko": "자격증을 따다",
+                  "en": "To earn / obtain a certificate",
+                  "note": "Career & salary advice"
+                },
+                {
+                  "ko": "야식을 먹다",
+                  "en": "To eat late-night snacks",
+                  "note": "City life reading passage"
+                },
+                {
+                  "ko": "목소리가 커지다",
+                  "en": "One's voice becomes louder",
+                  "note": "크다 (Adjective) → 커지다"
+                },
+                {
+                  "ko": "쉽게 피곤해지다",
+                  "en": "To get tired easily",
+                  "note": "피곤하다 → 피곤해지다"
+                }
               ]
             }
           ]
         },
         "flashcards": [
-          { "term": "낫다 → 나으려면", "meaning": "If you want to recover / heal", "type": "Grammar", "desc": "ㅅ-irregular verb: ㅅ drops before -으려면. Ex: 감기가 빨리 나으려면 병원에 가 보세요." },
-          { "term": "걷다 → 걸으려면\n듣다 → 들으려면", "meaning": "If you want to walk / listen", "type": "Grammar", "desc": "ㄷ-irregular verbs: ㄷ changes to ㄹ before -으려면." },
-          { "term": "-(으)려면 + -(으)세요 /\n-아야 해요 / -는 게 좋아요", "meaning": "Goal + Advice sentence formula", "type": "Grammar", "desc": "Used to give advice for achieving a desired goal or state change." },
-          { "term": "감기에 걸리다", "meaning": "To catch a cold", "type": "Vocabulary", "desc": "Ex: 옷을 얇게 입어서 감기에 걸렸어요." },
-          { "term": "술을 줄이다", "meaning": "To cut down on drinking alcohol", "type": "Vocabulary", "desc": "Ex: 술을 줄이려면 취미를 가지세요." },
-          { "term": "취미를 가지다", "meaning": "To take up / have a hobby", "type": "Vocabulary", "desc": "Common healthy lifestyle advice expression." },
-          { "term": "자격증을 따다", "meaning": "To earn / obtain a certificate", "type": "Vocabulary", "desc": "Career development expression (paired with getting a higher salary)." },
-          { "term": "야식을 먹다", "meaning": "To eat late-night snacks", "type": "Vocabulary", "desc": "Ex: 친구들이랑 야식도 먹고 재미있게 놀았거든요." },
-          { "term": "쉽게 피곤해지다", "meaning": "To become tired easily", "type": "Expression", "desc": "피곤하다 (Adj) + -해지다 → 피곤해지다." },
-          { "term": "목소리가 커지다", "meaning": "Voice becomes louder", "type": "Grammar", "desc": "크다 is an ADJECTIVE → 커지다 (NOT 크게 되다!)." },
-          { "term": "먹게 돼서\n(NOT 먹어져서!)", "meaning": "Because I came to eat (more)", "type": "Grammar", "desc": "EXAM TRAP: 먹다 is an action VERB, so it takes -게 되다 (먹게 돼서), NEVER -어지다!" },
-          { "term": "3-Way State Change\nQuick Check", "meaning": "Adj → -아/어/해지다\nVerb → -게 되다\nGoal+Advice → -(으)려면", "type": "Grammar", "desc": "Master summary for Weeks 9–10 (Change of State 1 & 2)." }
+          {
+            "term": "낫다 → 나으려면",
+            "meaning": "If you want to recover / heal",
+            "type": "Grammar",
+            "desc": "ㅅ-irregular verb: ㅅ drops before -으려면. Ex: 감기가 빨리 나으려면 병원에 가 보세요."
+          },
+          {
+            "term": "걷다 → 걸으려면\n듣다 → 들으려면",
+            "meaning": "If you want to walk / listen",
+            "type": "Grammar",
+            "desc": "ㄷ-irregular verbs: ㄷ changes to ㄹ before -으려면."
+          },
+          {
+            "term": "-(으)려면 + -(으)세요 /\n-아야 해요 / -는 게 좋아요",
+            "meaning": "Goal + Advice sentence formula",
+            "type": "Grammar",
+            "desc": "Used to give advice for achieving a desired goal or state change."
+          },
+          {
+            "term": "감기에 걸리다",
+            "meaning": "To catch a cold",
+            "type": "Vocabulary",
+            "desc": "Ex: 옷을 얇게 입어서 감기에 걸렸어요."
+          },
+          {
+            "term": "술을 줄이다",
+            "meaning": "To cut down on drinking alcohol",
+            "type": "Vocabulary",
+            "desc": "Ex: 술을 줄이려면 취미를 가지세요."
+          },
+          {
+            "term": "취미를 가지다",
+            "meaning": "To take up / have a hobby",
+            "type": "Vocabulary",
+            "desc": "Common healthy lifestyle advice expression."
+          },
+          {
+            "term": "자격증을 따다",
+            "meaning": "To earn / obtain a certificate",
+            "type": "Vocabulary",
+            "desc": "Career development expression (paired with getting a higher salary)."
+          },
+          {
+            "term": "야식을 먹다",
+            "meaning": "To eat late-night snacks",
+            "type": "Vocabulary",
+            "desc": "Ex: 친구들이랑 야식도 먹고 재미있게 놀았거든요."
+          },
+          {
+            "term": "쉽게 피곤해지다",
+            "meaning": "To become tired easily",
+            "type": "Expression",
+            "desc": "피곤하다 (Adj) + -해지다 → 피곤해지다."
+          },
+          {
+            "term": "목소리가 커지다",
+            "meaning": "Voice becomes louder",
+            "type": "Grammar",
+            "desc": "크다 is an ADJECTIVE → 커지다 (NOT 크게 되다!)."
+          },
+          {
+            "term": "먹게 돼서\n(NOT 먹어져서!)",
+            "meaning": "Because I came to eat (more)",
+            "type": "Grammar",
+            "desc": "EXAM TRAP: 먹다 is an action VERB, so it takes -게 되다 (먹게 돼서), NEVER -어지다!"
+          },
+          {
+            "term": "3-Way State Change\nQuick Check",
+            "meaning": "Adj → -아/어/해지다\nVerb → -게 되다\nGoal+Advice → -(으)려면",
+            "type": "Grammar",
+            "desc": "Master summary for Weeks 9–10 (Change of State 1 & 2)."
+          }
         ],
         "quiz": [
           {
@@ -599,6 +1058,2335 @@
             "a": 0,
             "eK": "'먹다'는 동사이므로 '-어지다'가 아니라 '-게 되다'를 써서 '먹게 돼서(먹게 되어서)'로 고쳐야 해요. (크다=형용사→커지고, 아끼다/살다=동사→-게 되다 모두 맞음)",
             "eE": "'먹다' is an action verb and must take '-게 되다' ('먹게 돼서'), not '-어지다'. The other three (커지고, 아끼게 됐어요, 살게 되어서) are already correct."
+          }
+        ]
+      }
+    },
+    "Week 11": {
+      "Lesson 1": {
+        "theme": "결심/결정 1 (Resolutions & Decisions 1) · 집 구하기 & -고 나서",
+        "summary": {
+          "overview": "Transitions into \"Resolutions and Decisions 1\" (결심/결정 1), introducing Korean housing and real-estate vocabulary (집 / 집 구하기) alongside Grammar 1: Verb + -고 나서 for sequential completed actions.",
+          "sections": [
+            {
+              "heading": "1. Types of Housing (집의 종류)",
+              "kind": "vocab",
+              "items": [
+                {
+                  "ko": "아파트",
+                  "en": "Apartment",
+                  "note": "High-rise residential complex"
+                },
+                {
+                  "ko": "빌라",
+                  "en": "Villa",
+                  "note": "Multi-unit, low-rise residential building"
+                },
+                {
+                  "ko": "주택",
+                  "en": "Detached / Single-family house",
+                  "note": "Standalone private home"
+                },
+                {
+                  "ko": "원룸",
+                  "en": "Studio apartment / One-room flat",
+                  "note": "Single-room living space popular with students & workers"
+                },
+                {
+                  "ko": "기숙사",
+                  "en": "Dormitory",
+                  "note": "School or company shared housing"
+                },
+                {
+                  "ko": "하숙집",
+                  "en": "Boarding house",
+                  "note": "Private rooms where meals are typically provided by the host"
+                }
+              ]
+            },
+            {
+              "heading": "2. House Hunting & Real Estate Terms (집 구하기 어휘)",
+              "kind": "vocab",
+              "items": [
+                {
+                  "ko": "위치",
+                  "en": "Location",
+                  "note": "Where a building or home is situated"
+                },
+                {
+                  "ko": "시설",
+                  "en": "Facilities / Amenities",
+                  "note": "Parking lot, playground, elevator, pool, etc."
+                },
+                {
+                  "ko": "관리비",
+                  "en": "Maintenance fee",
+                  "note": "Monthly building fee covering shared water, cleaning, utilities"
+                },
+                {
+                  "ko": "매매",
+                  "en": "Sale / Purchase",
+                  "note": "Buying and selling property"
+                },
+                {
+                  "ko": "전세",
+                  "en": "Lump-sum deposit lease (Jeonse)",
+                  "note": "Large refundable deposit with no monthly rent"
+                },
+                {
+                  "ko": "월세",
+                  "en": "Monthly rent",
+                  "note": "Monthly rental payment (usually paired with a deposit)"
+                },
+                {
+                  "ko": "보증금",
+                  "en": "Security deposit",
+                  "note": "Deposit held by the landlord during the lease term"
+                },
+                {
+                  "ko": "부동산",
+                  "en": "Real estate agency / Realtor",
+                  "note": "Office where people look for and sign housing contracts"
+                }
+              ]
+            },
+            {
+              "heading": "3. Grammar 1 (문법 1): Verb + -고 나서",
+              "kind": "grammar",
+              "meaning": "Expresses a clear chronological sequence where Action 1 is thoroughly completed before Action 2 begins ('after doing...', 'after finishing Verb'). Stronger emphasis on completion than simple -고.",
+              "rules": [
+                {
+                  "rule": "Direct Stem Attachment — NO Irregular Mutations!",
+                  "examples": [
+                    "Because -고 나서 starts with consonant ㄱ, attach directly to every verb stem (vowel or consonant).",
+                    "먹다 → 먹고 나서 (after eating) | 보다 → 보고 나서 (after watching)",
+                    "살다 → 살고 나서 (ㄹ does NOT drop!)",
+                    "듣다 → 듣고 나서 (ㄷ does NOT change to ㄹ!)",
+                    "돕다 → 돕고 나서 (ㅂ does NOT change to 우!)",
+                    "낫다 → 낫고 나서 (ㅅ does NOT drop!)"
+                  ]
+                },
+                {
+                  "rule": "Contrast: -고 vs. -고 나서 vs. -(으)ㄴ 후에",
+                  "examples": [
+                    "-고 simply lists events; -고 나서 highlights thorough completion of Action 1 first.",
+                    "Unlike -(으)ㄴ 후에, -고 나서 never triggers ㄷ/ㅂ/ㅅ/ㄹ irregular stem changes."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "4. Core Practice Sentences",
+              "kind": "sentences",
+              "items": [
+                {
+                  "ko": "점심 먹고 나서 집 근처 공원에서 산책했어요.",
+                  "en": "After eating lunch, I took a walk in the park near my house."
+                },
+                {
+                  "ko": "친구와 영화를 보고 나서 커피를 마셔요.",
+                  "en": "After watching a movie with a friend, I drink coffee."
+                },
+                {
+                  "ko": "손을 씻고 나서 빵을 구워요.",
+                  "en": "After washing my hands, I bake bread."
+                },
+                {
+                  "ko": "빵을 굽고 나서 빵을 먹어요.",
+                  "en": "After baking the bread, I eat it."
+                },
+                {
+                  "ko": "돈을 찾고 나서 쇼핑을 해요.",
+                  "en": "After withdrawing money, I go shopping."
+                },
+                {
+                  "ko": "집을 보고 나서 결정하기로 했어요.",
+                  "en": "We decided to make a decision after viewing the house."
+                }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          {
+            "term": "아파트",
+            "meaning": "Apartment",
+            "type": "Vocabulary",
+            "desc": "High-rise residential apartment complex (집의 종류)."
+          },
+          {
+            "term": "빌라",
+            "meaning": "Villa",
+            "type": "Vocabulary",
+            "desc": "Multi-unit, low-rise residential building (집의 종류)."
+          },
+          {
+            "term": "주택",
+            "meaning": "Detached / Single-family house",
+            "type": "Vocabulary",
+            "desc": "Standalone house for one family (집의 종류)."
+          },
+          {
+            "term": "원룸",
+            "meaning": "Studio apartment / One-room",
+            "type": "Vocabulary",
+            "desc": "Single-room flat with combined living/sleeping area (집의 종류)."
+          },
+          {
+            "term": "기숙사",
+            "meaning": "Dormitory",
+            "type": "Vocabulary",
+            "desc": "Shared housing provided by a school or company (집의 종류)."
+          },
+          {
+            "term": "하숙집",
+            "meaning": "Boarding house",
+            "type": "Vocabulary",
+            "desc": "Private room rental where meals are typically provided by the host."
+          },
+          {
+            "term": "위치",
+            "meaning": "Location",
+            "type": "Vocabulary",
+            "desc": "Real estate info: where the housing is located."
+          },
+          {
+            "term": "시설",
+            "meaning": "Facilities / Amenities",
+            "type": "Vocabulary",
+            "desc": "Real estate info: parking lot, elevator, playground, pool, etc."
+          },
+          {
+            "term": "관리비",
+            "meaning": "Maintenance fee",
+            "type": "Vocabulary",
+            "desc": "Monthly building operational fee (shared utilities, cleaning, water)."
+          },
+          {
+            "term": "매매",
+            "meaning": "Sale / Purchase (of property)",
+            "type": "Vocabulary",
+            "desc": "Buying and selling real estate."
+          },
+          {
+            "term": "전세",
+            "meaning": "Lump-sum deposit lease",
+            "type": "Vocabulary",
+            "desc": "Korean lease system: large refundable deposit with no monthly rent."
+          },
+          {
+            "term": "월세",
+            "meaning": "Monthly rent",
+            "type": "Vocabulary",
+            "desc": "Paying rent every month (usually with a smaller security deposit)."
+          },
+          {
+            "term": "보증금",
+            "meaning": "Security deposit",
+            "type": "Vocabulary",
+            "desc": "Refundable deposit held by the landlord during a lease."
+          },
+          {
+            "term": "부동산",
+            "meaning": "Real estate agency / Realtor",
+            "type": "Vocabulary",
+            "desc": "Office visited to search for and contract housing."
+          },
+          {
+            "term": "Verb + -고 나서",
+            "meaning": "After doing / After finishing Verb",
+            "type": "Grammar",
+            "desc": "Emphasizes that Action 1 is completely finished before Action 2 begins.\nAttaches directly to the stem with NO irregular changes."
+          },
+          {
+            "term": "살다 / 듣다 / 돕다 / 낫다\n+ -고 나서",
+            "meaning": "살고 나서, 듣고 나서, 돕고 나서, 낫고 나서",
+            "type": "Grammar",
+            "desc": "Exam Trap: ㄹ, ㄷ, ㅂ, and ㅅ NEVER drop or mutate before -고 나서!"
+          },
+          {
+            "term": "집을 보고 나서 결정하기로 했어요.",
+            "meaning": "We decided to decide after viewing the house.",
+            "type": "Expression",
+            "desc": "Combines -고 나서 (after viewing) + -기로 했어요 (decided to)."
+          },
+          {
+            "term": "점심 먹고 나서 공원에서 산책했어요.",
+            "meaning": "After eating lunch, I took a walk in the park.",
+            "type": "Expression",
+            "desc": "Classic chronological sequence using -고 나서."
+          },
+          {
+            "term": "돈을 찾고 나서 쇼핑을 해요.",
+            "meaning": "After withdrawing money, I go shopping.",
+            "type": "Expression",
+            "desc": "'돈을 찾다' means to withdraw money (from an ATM/bank)."
+          }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 그림에 맞는 어휘를 고르세요.\n[그림: 고층 아파트 단지 그림]",
+            "qE": "Choose the vocabulary word that matches the picture.\n[Picture: High-rise apartment complex]",
+            "o": [
+              "주택 (Detached house)",
+              "아파트 (Apartment)",
+              "빌라 (Villa)",
+              "원룸 (Studio apartment / One-room)"
+            ],
+            "a": 1,
+            "eK": "높은 고층 주거 단지는 '아파트'예요. 주택은 단독 집, 빌라는 저층 다세대 건물, 원룸은 방이 하나인 집이에요.",
+            "eE": "Tall, modern high-rise residential buildings correspond to '아파트' (apartment)."
+          },
+          {
+            "qK": "다음 부동산 안내문의 빈칸에 맞는 단어를 바르게 연결한 것을 고르세요.\n[EK 아파트 안내문: 위치, ⓐ 주차장·키즈카페·수영장, ⓑ 전기·수도·가스 포함 매달 비용 / 거래 정보: 매매, 전세, ⓒ 매달 150만원, ⓓ 2억원]",
+            "qE": "Choose the correct term match for the blanks in the apartment listing.\n[ⓐ parking/pool, ⓑ monthly utilities fee, ⓒ 1.5M KRW/month, ⓓ 200M KRW deposit]",
+            "o": [
+              "ⓓ-관리비 (ⓓ-Maintenance fee)",
+              "ⓑ-보증금 (ⓑ-Security deposit)",
+              "ⓒ-월세 (ⓒ-Monthly rent)",
+              "ⓐ-크기 (ⓐ-Size)"
+            ],
+            "a": 2,
+            "eK": "ⓐ 시설(주차장·수영장), ⓑ 관리비(수도·전기 포함), ⓒ 월세(매달 내는 집세), ⓓ 보증금이므로 'ⓒ-월세'가 맞아요.",
+            "eE": "ⓐ = 시설 (facilities), ⓑ = 관리비 (maintenance fee), ⓒ = 월세 (monthly rent), ⓓ = 보증금 (security deposit). Thus ⓒ-월세 is correct."
+          },
+          {
+            "qK": "다음 어휘를 보기와 같이 바르게 바꾼 것을 고르세요.\n(보기) 만나다 → 만나고 나서",
+            "qE": "Choose the vocabulary correctly transformed like the example.\n(Example) 만나다 → 만나고 나서",
+            "o": [
+              "돕다 → 도우고 나서 (Incorrect ㅂ mutation)",
+              "듣다 → 들고 나서 (Incorrect ㄷ mutation)",
+              "살다 → 살고 나서 (Correct — stem retains ㄹ)",
+              "낫다 → 나고 나서 (Incorrect ㅅ drop)"
+            ],
+            "a": 2,
+            "eK": "'-고 나서'는 자음 'ㄱ'으로 시작하므로 불규칙 활용이 일어나지 않고 어간에 바로 붙어요. 따라서 '살고 나서'가 맞아요. (돕고 나서, 듣고 나서, 낫고 나서)",
+            "eE": "Because '-고 나서' starts with consonant ㄱ, stems never mutate: 살다 → 살고 나서 (and 돕고 나서, 듣고 나서, 낫고 나서)."
+          },
+          {
+            "qK": "다음 두 문장을 행동의 순서를 나타내는 문장으로 바르게 연결한 것을 고르세요.\n영화를 봐요. → 커피를 마셔요.",
+            "qE": "Choose the correct sentence connecting the two actions in chronological order.\nWatch a movie. → Drink coffee.",
+            "o": [
+              "영화를 보지만 커피를 마셔요. (I watch a movie, but I drink coffee.)",
+              "영화를 보고 나서 커피를 마셔요. (After watching a movie, I drink coffee.)",
+              "영화를 보기 전에 커피를 마셔요. (Before watching a movie, I drink coffee.)",
+              "영화를 봐서 커피를 마셔요. (Because I watched a movie, I drink coffee.)"
+            ],
+            "a": 1,
+            "eK": "앞의 행동(영화를 보다)이 완전히 끝난 뒤에 다음 행동(커피를 마시다)을 할 때는 '-고 나서'를 붙여 '영화를 보고 나서 커피를 마셔요'라고 해요.",
+            "eE": "To show Action 1 finishes completely before Action 2 starts, attach '-고 나서': '영화를 보고 나서 커피를 마셔요.'"
+          }
+        ]
+      },
+      "Lesson 2": {
+        "theme": "결심/결정 1 (Resolutions & Decisions 1) · -기로 하다 & -기 + 형용사",
+        "summary": {
+          "overview": "Concludes \"Resolutions and Decisions 1\" (결심/결정 1) with Grammar 2: Verb + -기로 하다 (decisions, plans, promises) and Grammar 3: Verb + -기 + 형용사 (evaluating an action with an adjective).",
+          "sections": [
+            {
+              "heading": "1. Grammar 2 (문법 2): Verb + -기로 하다",
+              "kind": "grammar",
+              "meaning": "Expresses a decision, plan, promise, or mutual resolution made by the speaker or agreed with others ('decided to...', 'promised to...').",
+              "rules": [
+                {
+                  "rule": "Direct Stem Attachment (NO 으 or ㄹ-change!)",
+                  "examples": [
+                    "보다 → 보기로 하다 (NOT 보으기로 하다)",
+                    "먹다 → 먹기로 하다 (decided to eat)",
+                    "놀다 → 놀기로 하다 (NOT 놀리기로 하다)",
+                    "살다 → 살기로 하다 (NOT 살리기로 하다)",
+                    "만들다 → 만들기로 하다 | 시작하다 → 시작하기로 하다"
+                  ]
+                },
+                {
+                  "rule": "Past Form -기로 했어요 (Standard in Conversation)",
+                  "examples": [
+                    "Because the decision or appointment was already settled prior to speaking, past tense -기로 했어요 is most common.",
+                    "회사 동료들하고 등산 가기로 했어요. (I decided to go hiking with colleagues.)",
+                    "친구하고 요리 학원에서 일본 요리를 배우기로 했어요. (I promised to learn Japanese cooking with a friend.)"
+                  ]
+                },
+                {
+                  "rule": "Negative Forms",
+                  "examples": [
+                    "Action Negation: Verb + -지 않기로 하다 / 안 [Verb]기로 하다 (decided NOT to do Verb)",
+                    "Decision Negation: Verb + -기로 하지 않다 (did not decide to do Verb)"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "2. Grammar 3 (문법 3): Verb + -기 + 형용사 (Adjective)",
+              "kind": "grammar",
+              "meaning": "Attaching -기 turns a verb stem into a noun (nominalization), followed by an adjective describing how that action feels or is experienced ('It is Adjective to Verb' / 'Verb-ing is Adjective').",
+              "rules": [
+                {
+                  "rule": "Common Verb + -기 + Adjective Pairings",
+                  "examples": [
+                    "찾다 + 쉽다/어렵다 → 찾기 쉽다 / 어렵다 (easy / difficult to find)",
+                    "살다 + 편하다/불편하다 → 살기 편하다 / 불편하다 (convenient / uncomfortable to live in)",
+                    "걸리다 + 쉽다 → 걸리기 쉽다 (easy to catch a cold / illness)",
+                    "지내다 + 외롭다/힘들다 → 지내기 외롭다 / 힘들다 (lonely / tough to get by)",
+                    "먹다 + 좋다/나쁘다 → 먹기 좋다 / 나쁘다 (good / bad to eat)"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "3. Key Practice Sentences",
+              "kind": "sentences",
+              "items": [
+                {
+                  "ko": "친구하고 요리 학원에서 일본 요리를 배우기로 했어요.",
+                  "en": "I decided/promised to learn Japanese cooking at a cooking institute with my friend."
+                },
+                {
+                  "ko": "회사 동료들하고 등산 가기로 했어요.",
+                  "en": "I decided to go hiking with my coworkers."
+                },
+                {
+                  "ko": "새 집이 좁아서 살기 불편해요.",
+                  "en": "The new house is cramped, so it is uncomfortable to live in."
+                },
+                {
+                  "ko": "한국의 가을은 일교차가 커서 감기에 걸리기 쉬워요.",
+                  "en": "In Korea's autumn, the daily temperature gap is big, so it is easy to catch a cold."
+                },
+                {
+                  "ko": "한국에서 혼자 지내기 외로워요.",
+                  "en": "It is lonely to live alone in Korea."
+                }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          {
+            "term": "Verb + -기로 하다\n(-기로 했어요)",
+            "meaning": "Decided to / Promised to Verb",
+            "type": "Grammar",
+            "desc": "Expresses a decision, plan, or promise made personally or with others.\nAttaches directly to the verb stem (no 으, no ㄹ changes)."
+          },
+          {
+            "term": "보다 / 놀다 / 살다 / 먹다\n+ -기로 하다",
+            "meaning": "보기로 하다, 놀기로 하다, 살기로 하다, 먹기로 하다",
+            "type": "Grammar",
+            "desc": "Watch out for fake distractors like 보으기로 / 놀리기로 / 살리기로 — attach -기로 하다 straight to the stem!"
+          },
+          {
+            "term": "Verb + -지 않기로 하다\n/ 안 [Verb]기로 하다",
+            "meaning": "Decided NOT to do Verb",
+            "type": "Grammar",
+            "desc": "Negating the planned action itself (e.g., 영화는 안 보기로 했어요)."
+          },
+          {
+            "term": "Verb + -기 + 형용사",
+            "meaning": "It is [Adjective] to [Verb]",
+            "type": "Grammar",
+            "desc": "Nominalizes a verb with -기 so an evaluative adjective can describe how the activity is experienced."
+          },
+          {
+            "term": "일교차",
+            "meaning": "Daily temperature range / swing",
+            "type": "Vocabulary",
+            "desc": "Difference between daytime high and nighttime low temperatures (e.g., 일교차가 크다)."
+          },
+          {
+            "term": "찾기 쉽다 / 어렵다",
+            "meaning": "Easy / Difficult to find",
+            "type": "Expression",
+            "desc": "찾다 + -기 + 쉽다/어렵다."
+          },
+          {
+            "term": "살기 편하다 / 불편하다",
+            "meaning": "Convenient / Uncomfortable to live in",
+            "type": "Expression",
+            "desc": "살다 + -기 + 편하다/불편하다 (e.g., 새 집이 좁아서 살기 불편해요)."
+          },
+          {
+            "term": "감기에 걸리기 쉽다",
+            "meaning": "Easy to catch a cold",
+            "type": "Expression",
+            "desc": "감기에 걸리다 + -기 + 쉽다 (e.g., 일교차가 커서 감기에 걸리기 쉬워요)."
+          },
+          {
+            "term": "혼자 지내기 외롭다 / 힘들다",
+            "meaning": "Lonely / Tough to live alone",
+            "type": "Expression",
+            "desc": "지내다 + -기 + 외롭다/힘들다."
+          },
+          {
+            "term": "먹기 좋다 / 나쁘다",
+            "meaning": "Good / Bad to eat",
+            "type": "Expression",
+            "desc": "먹다 + -기 + 좋다/나쁘다."
+          },
+          {
+            "term": "친구하고 요리 학원에서\n일본 요리를 배우기로 했어요.",
+            "meaning": "I decided to learn Japanese cooking at a cooking school with my friend.",
+            "type": "Expression",
+            "desc": "Uses past -기로 했어요 for an appointment/promise already made."
+          },
+          {
+            "term": "회사 동료들하고\n등산 가기로 했어요.",
+            "meaning": "I decided to go hiking with my colleagues.",
+            "type": "Expression",
+            "desc": "Mutual weekend plan expressed with -기로 했어요."
+          }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 어휘를 보기와 같이 바르게 바꾼 것을 고르세요.\n(보기) 배우다 → 배우기로 하다",
+            "qE": "Choose the vocabulary correctly transformed like the example.\n(Example) 배우다 → 배우기로 하다",
+            "o": [
+              "보다 → 보으기로 하다 (Incorrect — extra 으)",
+              "놀다 → 놀리기로 하다 (Incorrect — altered ㄹ stem)",
+              "살다 → 살리기로 하다 (Incorrect — altered ㄹ stem)",
+              "먹다 → 먹기로 하다 (Correct — direct attachment)"
+            ],
+            "a": 3,
+            "eK": "'-기로 하다'는 받침 유무나 'ㄹ' 받침에 관계없이 동사 어간에 바로 붙어요. 따라서 '먹다 → 먹기로 하다'가 맞아요. (보기로 하다, 놀기로 하다, 살기로 하다)",
+            "eE": "'-기로 하다' attaches directly to the verb stem without adding '으' or altering ㄹ stems: 먹다 → 먹기로 하다 (and 보기로, 놀기로, 살기로 하다)."
+          },
+          {
+            "qK": "친구와 약속을 했어요. 다음 ( )에 들어갈 알맞은 것을 고르세요.\n친구하고 요리 학원에서 ( ).",
+            "qE": "You made a promise with a friend. Choose the correct expression for the blank.\nWith a friend, at a cooking academy, I ( promised/decided to learn Japanese cooking ).",
+            "o": [
+              "한국 요리를 만들었어요 (Made Korean food)",
+              "태국 요리를 만들고 싶어요 (Want to make Thai food)",
+              "일본 요리를 배우기로 했어요 (Decided/promised to learn Japanese food)",
+              "중국 요리를 배울 수 있어요 (Can learn Chinese food)"
+            ],
+            "a": 2,
+            "eK": "친구와 약속하거나 결정한 계획을 말할 때는 '동사 + -기로 했어요'를 사용해요. 따라서 '일본 요리를 배우기로 했어요'가 정답이에요.",
+            "eE": "Use 'Verb + -기로 했어요' to express an appointment or mutual promise made with someone else."
+          },
+          {
+            "qK": "다음 문장을 바르게 연결한 것을 고르세요.\n새 집이 좁아서 살다 → 불편하다",
+            "qE": "Choose the correct sentence connecting the clause.\nBecause the new house is cramped: 살다 (live) → 불편하다 (uncomfortable)",
+            "o": [
+              "새 집이 좁아서 살고 불편해요. (Lives and is uncomfortable)",
+              "새 집이 좁아서 살지만 불편해요. (Lives there, but uncomfortable)",
+              "새 집이 좁아서 살면서 불편해요. (While living there, uncomfortable)",
+              "새 집이 좁아서 살기 불편해요. (Uncomfortable to live in)"
+            ],
+            "a": 3,
+            "eK": "어떤 행동을 하기가 편한지·불편한지 평가할 때는 '동사 + -기 + 형용사'를 써서 '살기 불편해요'라고 해요.",
+            "eE": "Use 'Verb + -기 + Adjective' to describe how an activity feels: 살다 + -기 + 불편하다 → '살기 불편해요' (uncomfortable to live in)."
+          },
+          {
+            "qK": "다음 보기에서 ( )에 들어갈 알맞은 단어를 순서대로 고르세요.\n(보기) ⓐ 외롭다  ⓑ 힘들다  ⓒ 쉽다  ⓓ 어렵다\n• 한국의 가을은 일교차가 커서 감기에 걸리기 ( ).\n• 한국에서 혼자 지내기 ( ).",
+            "qE": "Choose the right words in order from the box.\n(Box) ⓐ lonely  ⓑ tough  ⓒ easy  ⓓ difficult\n• Korea's autumn has big temperature swings, so it is ( ) to catch a cold.\n• Living alone in Korea is ( ).",
+            "o": [
+              "ⓒ ⓐ (easy / lonely)",
+              "ⓐ ⓑ (lonely / tough)",
+              "ⓓ ⓐ (difficult / lonely)",
+              "ⓑ ⓒ (tough / easy)"
+            ],
+            "a": 0,
+            "eK": "일교차가 크면 '감기에 걸리기 쉽다(ⓒ)', 한국에서 혼자 지내면 '혼자 지내기 외롭다(ⓐ)'가 자연스러워요.",
+            "eE": "Big temperature swings make it easy to catch a cold (걸리기 쉽다 = ⓒ), and living alone feels lonely (지내기 외롭다 = ⓐ)."
+          }
+        ]
+      }
+    },
+    "Week 12": {
+      "Lesson 1": {
+        "theme": "결심/결정 2 (Resolutions & Decisions 2) · 문형 연습 1 & 2 (-고 나서, -기로 하다)",
+        "summary": {
+          "overview": "Continues \"Resolutions and Decisions 2\" (결심/결정 2) with applied Pattern Practice 1 (-고 나서) and Pattern Practice 2 (-기로 하다) through daily routines, house-hunting conversations, and appointment planning.",
+          "sections": [
+            {
+              "heading": "1. Pattern Practice 1 (문형 연습 1): Verb + -고 나서",
+              "kind": "grammar",
+              "meaning": "Applied conversational practice emphasizing thorough completion of Action 1 before Action 2 begins immediately afterward, plus sequencing daily routines (하루 일과).",
+              "rules": [
+                {
+                  "rule": "Real-Life Contexts Practiced",
+                  "examples": [
+                    "Exercise & Rest: 공원에서 운동하고 나서 쉬었어요. (After working out in the park, I rested.)",
+                    "House Hunting: 보통 부동산에서 알아보고 나서 집을 정해요. (Usually after checking at a realtor, we choose a house.)",
+                    "Moving Plans: 보증금을 모으고 나서 이사하려고요. (I plan to move after saving the security deposit.)",
+                    "Lending & Class Etiquette: 제가 읽고 나서 빌려드릴까요? / 선생님의 설명을 다 듣고 나서 질문하세요."
+                  ]
+                },
+                {
+                  "rule": "Daily Routine Sequencing (하루 일과)",
+                  "examples": [
+                    "아침에 일어나서 세수하고 나서 아침을 먹어요 → 아침을 먹고 나서 학교에 가요 → 수업을 듣고 나서 친구들과 점심을 먹어요."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "2. Pattern Practice 2 (문형 연습 2): Verb + -기로 하다",
+              "kind": "grammar",
+              "meaning": "Applied conversational practice for appointments, promises, and personal choices. Always use past -기로 했어요 when reporting plans already agreed upon.",
+              "rules": [
+                {
+                  "rule": "Organizing Appointment Details (약속 정하기)",
+                  "examples": [
+                    "3 Key Elements: 약속 시간 (appointment time) · 약속 장소 (meeting place) · 할 일 (activities)",
+                    "저하고 마이클 씨는 이번 주 토요일 3시에 신사역에서 만나기로 했어요. 그리고 뮤지컬을 보기로 했어요. 뮤지컬을 보고 나서 저녁 식사를 하기로 했어요."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "3. Applied Practice Dialogues",
+              "kind": "sentences",
+              "items": [
+                {
+                  "ko": "어제 수업 끝나고 뭐 했어요? — 공원에서 운동하고 나서 쉬었어요.",
+                  "en": "What did you do after class yesterday? — After exercising in the park, I rested."
+                },
+                {
+                  "ko": "한국에서는 집을 어떻게 구해요? — 보통 부동산에서 알아보고 나서 집을 정해요.",
+                  "en": "How do you find a house in Korea? — Usually, after looking into it at a real estate office, we pick a house."
+                },
+                {
+                  "ko": "언제 이사할 거예요? — 보증금을 모으고 나서 이사하려고요.",
+                  "en": "When will you move? — I plan to move after saving up the security deposit."
+                },
+                {
+                  "ko": "선생님의 설명을 다 듣고 나서 질문하세요.",
+                  "en": "Please ask your questions after listening to all of the teacher's explanation."
+                },
+                {
+                  "ko": "이번 학기에도 기숙사에서 살 거예요? — 아니요, 친구랑 원룸에서 살기로 했어요.",
+                  "en": "Will you live in the dorm this semester too? — No, I decided to live in a studio with a friend."
+                },
+                {
+                  "ko": "수업 끝나고 나서 뭐 할 거예요? — 반 친구들하고 밥을 먹기로 했어요.",
+                  "en": "What will you do after class? — I promised to eat with my classmates."
+                },
+                {
+                  "ko": "내일 한강에 누구하고 가기로 했어요? — 연아 씨랑요. 같이 갈래요?",
+                  "en": "Who did you decide to go to the Han River with tomorrow? — With Yeona. Want to join?"
+                }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          {
+            "term": "하루 일과",
+            "meaning": "Daily routine",
+            "type": "Vocabulary",
+            "desc": "Chronological sequence of daily activities from morning to night."
+          },
+          {
+            "term": "약속 시간 / 약속 장소 / 할 일",
+            "meaning": "Appointment time / Meeting place / Activities to do",
+            "type": "Vocabulary",
+            "desc": "Three core details used when organizing plans with -기로 했어요."
+          },
+          {
+            "term": "마트에 들르다",
+            "meaning": "To stop by the mart / supermarket",
+            "type": "Vocabulary",
+            "desc": "들르다 = to drop by / stop by on the way (e.g., 집에 오기 전에 마트에 들렀어요)."
+          },
+          {
+            "term": "장을 보다",
+            "meaning": "To go grocery shopping",
+            "type": "Vocabulary",
+            "desc": "Buying groceries/ingredients at a market or supermarket."
+          },
+          {
+            "term": "알아보다",
+            "meaning": "To look into / inquire / check out",
+            "type": "Vocabulary",
+            "desc": "Used for researching options (e.g., 부동산에서 알아보고 나서 집을 정해요)."
+          },
+          {
+            "term": "보증금을 모으고 나서\n이사하려고요.",
+            "meaning": "I plan to move after saving up the security deposit.",
+            "type": "Expression",
+            "desc": "Combines -고 나서 (after saving) + -(으)려고요 (intention/plan)."
+          },
+          {
+            "term": "선생님의 설명을\n다 듣고 나서 질문하세요.",
+            "meaning": "Please ask questions after listening to all of the teacher's explanation.",
+            "type": "Expression",
+            "desc": "Note: 듣다 stays 듣고 나서 (no ㄷ-irregular change!)."
+          },
+          {
+            "term": "제가 읽고 나서 빌려드릴까요?",
+            "meaning": "Shall I lend it to you after I finish reading it?",
+            "type": "Expression",
+            "desc": "Polite offer combining -고 나서 + -(으)ㄹ까요?"
+          },
+          {
+            "term": "친구랑 원룸에서 살기로 했어요.",
+            "meaning": "I decided to live in a studio apartment with a friend.",
+            "type": "Expression",
+            "desc": "Expressing a housing decision already made (-기로 했어요)."
+          },
+          {
+            "term": "뮤지컬을 보고 나서\n저녁 식사를 하기로 했어요.",
+            "meaning": "We decided to have dinner after watching the musical.",
+            "type": "Expression",
+            "desc": "Combines both Week 11–12 patterns (-고 나서 + -기로 했어요) in one sentence!"
+          },
+          {
+            "term": "미키 씨랑 학교 앞 카페에서\n만나기로 했어요.",
+            "meaning": "I promised to meet Miki at the cafe in front of school.",
+            "type": "Expression",
+            "desc": "Standard answer to '뭐 할 거예요?' when plans are already settled (-기로 했어요)."
+          },
+          {
+            "term": "집에 오기 전에\n마트에 들러서 장을 봤어요.",
+            "meaning": "Before coming home, I stopped by the mart and bought groceries.",
+            "type": "Expression",
+            "desc": "Watch timeline order in reading questions: 장을 보다 happens BEFORE 집에 오다!"
+          }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 ( )에 들어갈 알맞은 것을 고르세요.\n제이슨: 미영 씨, 생일에 뭐 했어요?\n미영: 친구들과 식사를 ( ) 노래방에 갔어요.",
+            "qE": "Choose the correct option for the blank.\nJason: Miyeong, what did you do on your birthday?\nMiyeong: ( After having ) a meal with friends, I went to karaoke.",
+            "o": [
+              "해서 (Having done / because)",
+              "하지만 (But / however)",
+              "하고 나서 (After finishing / after doing)",
+              "하는데 (Background / and)"
+            ],
+            "a": 2,
+            "eK": "친구들과 식사를 마친 뒤 다음 장소인 노래방으로 이동한 행동의 순서를 나타내므로 '식사를 하고 나서'가 맞아요.",
+            "eE": "To show completing the meal before moving on to karaoke, attach '-고 나서' → '식사를 하고 나서'."
+          },
+          {
+            "qK": "다음 문장을 읽고 행동의 순서를 맞게 쓴 것을 고르세요.\n나는 어제 친구랑 등산을 했어요. 등산을 하고 나서 맛있는 식사를 했어요. 식사를 하고 나서 집에 왔어요. 집에 오기 전에 마트에 들러서 장을 봤어요.",
+            "qE": "Read the passage and choose the correct chronological order.\nYesterday I went hiking with a friend. After hiking, I had a delicious meal. After the meal, I came home. Before coming home, I stopped by the mart and bought groceries.",
+            "o": [
+              "식사를 하다 → 등산을 하다 (Meal → Hiking)",
+              "집에 오다 → 장을 보다 (Come home → Buy groceries)",
+              "집에 오다 → 마트에 들르다 (Come home → Stop by mart)",
+              "장을 보다 → 집에 오다 (Buy groceries → Come home)"
+            ],
+            "a": 3,
+            "eK": "실제 순서는 '등산 → 식사 → 마트에 들러 장을 보다 → 집에 오다'예요. '집에 오기 전에' 장을 봤으므로 '장을 보다 → 집에 오다'가 맞아요.",
+            "eE": "The true sequence is: hiking → meal → stop by mart & buy groceries → come home. Therefore '장을 보다 → 집에 오다' is correct."
+          },
+          {
+            "qK": "다음 문장을 읽고 ( )에 들어갈 알맞은 말을 고르세요.\n가: 수업 끝나고 뭐 할 거예요?\n나: 미키 씨랑 학교 앞 카페에서 ( ).",
+            "qE": "Read the dialogue and choose the best fit for the blank.\nA: What are you going to do after class?\nB: I ( decided/promised to meet ) Miki at the cafe in front of school.",
+            "o": [
+              "만나기로 했어요 (Decided / promised to meet)",
+              "만나기로 해요. (Let's decide to meet)",
+              "만나기가 어려워요 (It is difficult to meet)",
+              "만날 줄 알아요 (I know how to meet)"
+            ],
+            "a": 0,
+            "eK": "이미 정해 둔 약속이나 계획을 말할 때는 과거형 '-기로 했어요'를 써서 '만나기로 했어요'라고 해요.",
+            "eE": "When reporting an appointment already agreed upon, use past tense '-기로 했어요' → '만나기로 했어요'."
+          },
+          {
+            "qK": "다음 대화를 읽고 내용과 맞지 않는 것을 고르세요.\n마이클: 이번 일요일에 시간 있어요? 같이 영화 볼래요?\n제니: 좋아요. 영화 보고 쇼핑할까요?\n마이클: 네, 2시에 신사역에서 만나요.",
+            "qE": "Read the dialogue and choose the statement that does NOT match.\nMichael: Are you free this Sunday? Want to watch a movie?\nJenny: Sounds good. Shall we watch a movie and shop?\nMichael: Yes, let's meet at Sinsa Station at 2:00.",
+            "o": [
+              "제니 씨와 마이클 씨는 신사역에서 만나기로 했어요. (Jenny and Michael decided to meet at Sinsa Station.)",
+              "제니 씨는 이번 일요일에 영화는 안 보기로 했어요. (Jenny decided NOT to watch a movie this Sunday.)",
+              "마이클 씨는 이번 일요일에 쇼핑 하기로 했어요. (Michael decided to go shopping this Sunday.)",
+              "마이클 씨는 이번 일요일에 영화 보기로 했어요. (Michael decided to watch a movie this Sunday.)"
+            ],
+            "a": 1,
+            "eK": "제니 씨는 '좋아요. 영화 보고 쇼핑할까요?'라고 찬성했으므로, 영화를 안 보기로 했다는 ②번이 내용과 맞지 않아요.",
+            "eE": "Jenny agreed to watch the movie ('좋아요. 영화 보고 쇼핑할까요?'), so saying she decided NOT to watch a movie is false."
+          }
+        ]
+      },
+      "Lesson 2": {
+        "theme": "결심/결정 2 (Resolutions & Decisions 2) · 문형 연습 3 (-기 + 형용사) & 통합 연습",
+        "summary": {
+          "overview": "Concludes \"Resolutions and Decisions 2\" (결심/결정 2) with Pattern Practice 3 (Verb + -기 + 형용사), integrated Speaking/Reading/Listening (New Year's Resolutions & House Hunting), and the crucial transitive/intransitive distinction 끝내다 vs. 끝나다.",
+          "sections": [
+            {
+              "heading": "1. Pattern Practice 3 (문형 연습 3): Verb + -기 + 형용사",
+              "kind": "grammar",
+              "meaning": "Nominalizes an action with -기 to describe how easy, tough, convenient, or enjoyable it is ('It is Adjective to Verb'). Often combines with -겠어요 when making an empathetic conjecture (e.g., 생활하기 편리하겠어요).",
+              "rules": [
+                {
+                  "rule": "Core Evaluative Pairings from Class",
+                  "examples": [
+                    "찾다 + 쉽다 → 찾기 쉬워요 (역에서 가까워서 찾기 쉬워요.)",
+                    "내다 + 힘들다 → 내기 힘들어요 (관리비가 비싸서 매달 관리비를 내기 힘들어요.)",
+                    "살다 + 편리하다 → 살기 편리해요 (편의 시설이 많아서 살기 편리해요.)",
+                    "이해하다 + 어렵다 → 이해하기 어려워요 (사투리를 써서 이해하기 어려워요.)",
+                    "잊어버리다 + 쉽다 → 잊어버리기 쉬워요 (메모하지 않으면 잊어버리기 쉬워요.)"
+                  ]
+                },
+                {
+                  "rule": "Exam Trap: 끝내다 (Transitive) vs. 끝나다 (Intransitive)",
+                  "examples": [
+                    "끝내다 takes object marker 을/를: 수업을 끝내고 나서 (after finishing class)",
+                    "끝나다 takes subject marker 이/가: 수업이 끝나고 나서 (after class ends)",
+                    "❌ 오늘 수업이 끝내고 나서 → ✅ 오늘 수업이 끝나고 나서"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "2. Integrated Listening & Useful Vocabulary",
+              "kind": "vocab",
+              "items": [
+                {
+                  "ko": "편의 시설",
+                  "en": "Convenience facilities / amenities",
+                  "note": "Shops, parks, transit, etc. around a residence"
+                },
+                {
+                  "ko": "사투리",
+                  "en": "Regional dialect",
+                  "note": "Local accent/dialect (e.g., 사투리를 쓰다)"
+                },
+                {
+                  "ko": "새해 계획",
+                  "en": "New Year's plans / resolutions",
+                  "note": "e.g., 담배를 끊기로 했어요, 퇴근하고 나서 운동도 하려고 해요"
+                },
+                {
+                  "ko": "야식",
+                  "en": "Late-night snack / meal",
+                  "note": "Eating late at night (야식을 먹다 → 살이 찌다)"
+                },
+                {
+                  "ko": "생활하기 편리하다",
+                  "en": "Convenient for daily living",
+                  "note": "Near restaurants, convenience stores, and bus stops"
+                }
+              ]
+            },
+            {
+              "heading": "3. Integrated Reading & Listening Sentences",
+              "kind": "sentences",
+              "items": [
+                {
+                  "ko": "역에서 가까워서 찾기 쉬워요.",
+                  "en": "It is close to the station, so it is easy to find."
+                },
+                {
+                  "ko": "관리비가 비싸서 매달 관리비를 내기 힘들어요.",
+                  "en": "The maintenance fee is expensive, so it is tough to pay every month."
+                },
+                {
+                  "ko": "아파트 주위에 편의 시설이 많아서 살기 편리해요.",
+                  "en": "There are many convenience facilities around the apartment, so it is convenient to live."
+                },
+                {
+                  "ko": "하숙집 아줌마가 사투리를 써서 이해하기 어려워요.",
+                  "en": "The boarding house landlady speaks in dialect, so it is difficult to understand."
+                },
+                {
+                  "ko": "숙제를 메모하지 않으면 잊어버리기 쉬워요.",
+                  "en": "If you do not write down the homework, it is easy to forget."
+                },
+                {
+                  "ko": "담배를 끊기로 했어요. 그리고 퇴근하고 나서 운동도 하려고 해요.",
+                  "en": "I decided to quit smoking. And I plan to exercise after getting off work too."
+                },
+                {
+                  "ko": "룸메이트하고 같이 지내기 좀 불편해서 하숙집을 알아보려고요. — 여러 집을 보고 나서 정하세요.",
+                  "en": "Living with my roommate is uncomfortable so I'm looking for a boarding house. — Decide after viewing several houses."
+                }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          {
+            "term": "편의 시설",
+            "meaning": "Convenience facilities / amenities",
+            "type": "Vocabulary",
+            "desc": "Useful facilities near a home (convenience stores, parks, transit)."
+          },
+          {
+            "term": "사투리",
+            "meaning": "Regional dialect",
+            "type": "Vocabulary",
+            "desc": "Local dialect (e.g., 사투리를 써서 이해하기 어려워요)."
+          },
+          {
+            "term": "새해 계획",
+            "meaning": "New Year's resolution / plan",
+            "type": "Vocabulary",
+            "desc": "Plans made at the end/start of a year (e.g., 담배를 끊기로 했어요)."
+          },
+          {
+            "term": "야식",
+            "meaning": "Late-night snack / meal",
+            "type": "Vocabulary",
+            "desc": "Eating food late at night (야식을 많이 먹어서 살이 쪘어요)."
+          },
+          {
+            "term": "끝내다 vs. 끝나다",
+            "meaning": "To finish sth (을/를) vs. To end (이/가)",
+            "type": "Grammar",
+            "desc": "EXAM TRAP: 수업을 끝내고 나서 (transitive) vs. 수업이 끝나고 나서 (intransitive)!"
+          },
+          {
+            "term": "Verb + -기 + 형용사 + -겠어요",
+            "meaning": "It must be [Adj] to [Verb]",
+            "type": "Grammar",
+            "desc": "Polite empathetic reaction to someone's living conditions (e.g., 생활하기 편리하겠어요)."
+          },
+          {
+            "term": "관리비를 내기 힘들어요.",
+            "meaning": "It is tough to pay the maintenance fee.",
+            "type": "Expression",
+            "desc": "내다 (to pay) + -기 + 힘들다."
+          },
+          {
+            "term": "살기 편리해요 / 산책하기 좋아요",
+            "meaning": "Convenient to live / Good for taking walks",
+            "type": "Expression",
+            "desc": "Positive housing evaluations using Verb + -기 + Adjective."
+          },
+          {
+            "term": "이해하기 어려워요",
+            "meaning": "It is difficult to understand",
+            "type": "Expression",
+            "desc": "이해하다 + -기 + 어렵다."
+          },
+          {
+            "term": "잊어버리기 쉬워요",
+            "meaning": "It is easy to forget",
+            "type": "Expression",
+            "desc": "잊어버리다 + -기 + 쉽다 (메모하지 않으면 잊어버리기 쉬워요)."
+          },
+          {
+            "term": "담배를 끊기로 했어요.",
+            "meaning": "I decided to quit smoking.",
+            "type": "Expression",
+            "desc": "Listening 1 (New Year's resolutions): 끊다 = to quit (smoking/drinking)."
+          },
+          {
+            "term": "퇴근하고 나서 운동도 하려고 해요.",
+            "meaning": "I also plan to exercise after getting off work.",
+            "type": "Expression",
+            "desc": "Combines -고 나서 + -(으)려고 해요."
+          },
+          {
+            "term": "여러 집을 보고 나서 정하세요.",
+            "meaning": "Please decide after looking at several houses.",
+            "type": "Expression",
+            "desc": "Listening 2 (House hunting): practical advice using -고 나서."
+          }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 ( )에 들어갈 알맞은 것을 고르세요.\n미리: 새로 이사 간 원룸은 어때요?\n케이: 원룸 주위에 넓은 공원이 있어서 ( ).",
+            "qE": "Choose the right expression for the blank.\nMiri: How is the new studio apartment you moved into?\nKay: There is a wide park around the studio, so ( it is good for taking walks ).",
+            "o": [
+              "산책하기 좋아요 (Good for taking walks)",
+              "걷기 힘들어요 (Hard to walk)",
+              "친구 만나기 좋아요 (Good for meeting friends)",
+              "버스 타기 편해요 (Convenient to take the bus)"
+            ],
+            "a": 0,
+            "eK": "주위에 '넓은 공원이 있다'는 이유에 가장 자연스럽게 어울리는 표현은 '산책하기 좋아요'예요.",
+            "eE": "Having a spacious park nearby naturally connects to '산책하기 좋아요' (good for taking a walk)."
+          },
+          {
+            "qK": "다음 대화를 읽고 ( )에 들어갈 알맞은 말을 고르세요.\n가: 내가 사는 아파트는 근처에 식당과 편의점이 많아요. 그리고 버스 정류장도 걸어서 5분 거리에 있어요. 내가 다니고 있는 대학교는 버스로 10분 걸려요.\n나: 네, ( ).",
+            "qE": "Read the dialogue and choose the best fit.\nA: My apartment has many restaurants and convenience stores nearby, a bus stop 5 minutes away on foot, and my university is 10 minutes by bus.\nB: Yes, ( it must be convenient for daily life ).",
+            "o": [
+              "공부하기 힘들겠어요 (It must be tough to study)",
+              "생활하기 편리하겠어요 (It must be convenient for daily life)",
+              "살기 불편하겠어요 (It must be inconvenient to live)",
+              "운동하기 좋겠어요 (It must be good for working out)"
+            ],
+            "a": 1,
+            "eK": "식당·편의점·버스 정류장·대학교가 모두 가까워 생활 환경이 좋으므로 '생활하기 편리하겠어요'가 알맞아요.",
+            "eE": "Restaurants, convenience stores, transit, and campus proximity all indicate '생활하기 편리하겠어요' (it must be convenient to live there)."
+          },
+          {
+            "qK": "다음 글을 읽고 서준이가 어떤 결심을 할지 맞는 것을 고르세요.\n서준: 나는 이직한 다음에 바빠서 점심은 거의 패스트푸드를 먹어요. 그리고 술자리가 많아서 술을 많이 마시고 야식을 많이 먹어서 살이 쪘어요. 밤 늦게 집에 오기 때문에 운동을 안 해요.",
+            "qE": "Read the passage and choose the resolution Seojun will most likely make.\nSeojun: After switching jobs I was busy, so I mostly ate fast food, drank a lot at gatherings, ate late-night snacks, gained weight, and didn't exercise.",
+            "o": [
+              "일을 열심히 하기로 했어요. (Decided to work hard.)",
+              "매일 운동을 하기로 했어요. (Decided to exercise every day.)",
+              "친구들과 밤 늦게까지 놀기로 했어요. (Decided to hang out late with friends.)",
+              "점심은 패스트푸드를 먹기로 했어요. (Decided to eat fast food for lunch.)"
+            ],
+            "a": 1,
+            "eK": "살이 찌고 운동을 안 하는 건강 문제를 해결하기 위한 결심으로 '매일 운동을 하기로 했어요'가 가장 적절해요.",
+            "eE": "To solve gaining weight and lacking exercise, the natural resolution is '매일 운동을 하기로 했어요' (decided to exercise every day)."
+          },
+          {
+            "qK": "다음 대화에서 틀린 것을 찾아 바르게 고친 것을 고르세요.\n가: 오늘 수업이 끝내고 나서 뭐 할 거예요?\n나: 친구와 영화 보기로 했어요. 집 근처에 영화관이 있어서 영화 보기 좋아요.",
+            "qE": "Find the grammatical error in the dialogue and choose the correct revision.\nA: What will you do after class ends today? (수업이 끝내고 나서)\nB: I decided to watch a movie with a friend. Since there is a theater nearby, it's good for watching movies.",
+            "o": [
+              "영화 보기 좋아요 → 영화 보는 것을 좋아해요. (Change evaluation to liking)",
+              "영화 보기로 했어요 → 영화 보고 싶어해요. (Change decision to wanting)",
+              "수업이 끝내고 → 수업이 끝나고 (Fix transitive 끝내다 to intransitive 끝나다)",
+              "영화관이 있어서 → 영화관이 있지만 (Change reason to contrast)"
+            ],
+            "a": 2,
+            "eK": "'끝내다'는 목적어(수업을 끝내다)와 쓰고, 주어 '수업이' 뒤에는 자동사 '끝나다'를 써서 '수업이 끝나고 나서'로 고쳐야 해요.",
+            "eE": "'끝내다' is transitive (수업을 끝내다), while '끝나다' is intransitive and pairs with subject particle '수업이' → '수업이 끝나고 나서'."
+          }
+        ]
+      }
+    },
+    "Week 13": {
+      "Lesson 1": {
+        "theme": "추측 1 (Conjectures 1) · 쇼핑/무늬 & 형용사 + -(으)ㄴ/(으)ㄹ 것 같다",
+        "summary": {
+          "overview": "Introduces the new overarching theme \"Conjectures 1\" (추측 1), covering Shopping & Clothing Pattern vocabulary (쇼핑 / 무늬) and Grammar 1: Adjective + -(으)ㄴ/(으)ㄹ 것 같다 for guesses and polite softened opinions.",
+          "sections": [
+            {
+              "heading": "1. Shopping Expressions (쇼핑 어휘)",
+              "kind": "vocab",
+              "items": [
+                {
+                  "ko": "고르다",
+                  "en": "To choose / select",
+                  "note": "Picking a design or item one likes"
+                },
+                {
+                  "ko": "포장하다",
+                  "en": "To wrap / pack",
+                  "note": "Gift-wrapping a purchase in paper or a box"
+                },
+                {
+                  "ko": "계산하다",
+                  "en": "To pay / calculate",
+                  "note": "Paying at the register by card or cash"
+                },
+                {
+                  "ko": "할인하다 (=세일하다)",
+                  "en": "To discount / have a sale",
+                  "note": "Selling items at a reduced price"
+                },
+                {
+                  "ko": "교환하다",
+                  "en": "To exchange",
+                  "note": "Swapping an item for another size, color, or product"
+                },
+                {
+                  "ko": "환불하다",
+                  "en": "To refund",
+                  "note": "Returning an item and getting money back"
+                },
+                {
+                  "ko": "신상품",
+                  "en": "New arrival / Brand-new product",
+                  "note": "New season item (typically not on sale)"
+                }
+              ]
+            },
+            {
+              "heading": "2. Fabric & Clothing Patterns (무늬 어휘)",
+              "kind": "vocab",
+              "items": [
+                {
+                  "ko": "꽃무늬",
+                  "en": "Floral pattern",
+                  "note": "Flowers printed on dresses or blouses"
+                },
+                {
+                  "ko": "체크무늬",
+                  "en": "Plaid / Check pattern",
+                  "note": "Crossed horizontal and vertical stripes"
+                },
+                {
+                  "ko": "물방울무늬",
+                  "en": "Polka dot pattern",
+                  "note": "Round water-droplet dot shapes"
+                },
+                {
+                  "ko": "호피무늬",
+                  "en": "Leopard print",
+                  "note": "Animal leopard-spot pattern"
+                },
+                {
+                  "ko": "줄무늬",
+                  "en": "Striped pattern",
+                  "note": "Linear stripes"
+                }
+              ]
+            },
+            {
+              "heading": "3. Grammar 1 (문법 1): Adjective + -(으)ㄴ/(으)ㄹ 것 같다",
+              "kind": "grammar",
+              "meaning": "Used to make a conjecture/guess about a state based on observation, or to soften personal opinions politely instead of speaking bluntly ('It seems...', 'I think it is/will be...').",
+              "rules": [
+                {
+                  "rule": "Present Conjecture: Adjective + -(으)ㄴ 것 같다 (Current Observation)",
+                  "examples": [
+                    "Vowel ending (받침 X) → -ㄴ 것 같다: 싸다 → 싼 것 같다, 바쁘다 → 바쁜 것 같다, 친절하다 → 친절한 것 같다",
+                    "Consonant ending (받침 O) → -은 것 같다: 밝다 → 밝은 것 같다, 작다 → 작은 것 같다",
+                    "Stems with 있다/없다 → ALWAYS -는 것 같다: 맛있다 → 맛있는 것 같다, 재미없다 → 재미없는 것 같다"
+                  ]
+                },
+                {
+                  "rule": "Irregular Adjectives in Present Conjecture (Exam Watch!)",
+                  "examples": [
+                    "ㅂ-irregular (ㅂ → 우): 춥다 → 추운 것 같다, 맵다 → 매운 것 같다 (Note: 좁다 is regular → 좁은 것 같다)",
+                    "ㅎ-irregular (ㅎ drops): 어떻다 → 어떤 것 같다",
+                    "ㄹ-drop (ㄹ drops before ㄴ): 멀다 → 먼 것 같다"
+                  ]
+                },
+                {
+                  "rule": "Future / Unrealized Conjecture: Adjective + -(으)ㄹ 것 같다",
+                  "examples": [
+                    "Vowel or ㄹ ending → -ㄹ 것 같다: 싸다 → 쌀 것 같다, 흐리다 → 흐릴 것 같다, 멀다 → 멀 것 같다",
+                    "Consonant ending → -을 것 같다: 밝다 → 밝을 것 같다, 많다 → 많을 것 같다, 맛있다 → 맛있을 것 같다"
+                  ]
+                },
+                {
+                  "rule": "Question Form Distinction",
+                  "examples": [
+                    "어떤 것 같아요? → Present state conjecture ('What does it seem like right now?')",
+                    "어떨 것 같아요? → Future / upcoming event conjecture ('How do you think it will be?')"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "4. Key Practice Sentences",
+              "kind": "sentences",
+              "items": [
+                {
+                  "ko": "선물을 예쁘게 포장해 주세요.",
+                  "en": "Please wrap the gift prettily."
+                },
+                {
+                  "ko": "이 옷이 저한테 좀 작은 것 같아요.",
+                  "en": "These clothes seem a bit small on me."
+                },
+                {
+                  "ko": "그 가게는 옷이 아주 싼 것 같아요.",
+                  "en": "Clothes at that store seem very cheap."
+                },
+                {
+                  "ko": "이 영화는 재미있는 것 같아요.",
+                  "en": "This movie seems interesting."
+                },
+                {
+                  "ko": "내일 날씨가 흐릴 것 같아요.",
+                  "en": "Tomorrow's weather seems like it will be cloudy."
+                }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          {
+            "term": "고르다",
+            "meaning": "To choose / select",
+            "type": "Vocabulary",
+            "desc": "Shopping: picking the item or design one likes (좋아하는 디자인을 고르다)."
+          },
+          {
+            "term": "포장하다",
+            "meaning": "To wrap / pack",
+            "type": "Vocabulary",
+            "desc": "Shopping: gift-wrapping a purchased item (선물을 포장하다)."
+          },
+          {
+            "term": "계산하다",
+            "meaning": "To pay / calculate",
+            "type": "Vocabulary",
+            "desc": "Shopping: paying the total amount by card or cash."
+          },
+          {
+            "term": "할인하다 (=세일하다)",
+            "meaning": "To discount / have a sale",
+            "type": "Vocabulary",
+            "desc": "Shopping: reducing prices during a sale."
+          },
+          {
+            "term": "교환하다",
+            "meaning": "To exchange",
+            "type": "Vocabulary",
+            "desc": "Shopping: swapping a product for another size, color, or item."
+          },
+          {
+            "term": "환불하다",
+            "meaning": "To refund",
+            "type": "Vocabulary",
+            "desc": "Shopping: returning an item to get your money back."
+          },
+          {
+            "term": "신상품",
+            "meaning": "New arrival / Brand-new item",
+            "type": "Vocabulary",
+            "desc": "Newly released season merchandise (usually not discounted)."
+          },
+          {
+            "term": "꽃무늬",
+            "meaning": "Floral pattern",
+            "type": "Vocabulary",
+            "desc": "Clothing pattern featuring flowers."
+          },
+          {
+            "term": "체크무늬",
+            "meaning": "Plaid / Check pattern",
+            "type": "Vocabulary",
+            "desc": "Clothing pattern with crossed lines/squares."
+          },
+          {
+            "term": "물방울무늬",
+            "meaning": "Polka dot pattern",
+            "type": "Vocabulary",
+            "desc": "Clothing pattern with round dots (lit. water-droplet pattern)."
+          },
+          {
+            "term": "호피무늬",
+            "meaning": "Leopard print",
+            "type": "Vocabulary",
+            "desc": "Clothing pattern with leopard spots."
+          },
+          {
+            "term": "줄무늬",
+            "meaning": "Striped pattern",
+            "type": "Vocabulary",
+            "desc": "Clothing pattern with stripes."
+          },
+          {
+            "term": "Adjective + -(으)ㄴ 것 같다",
+            "meaning": "It seems [Adj] (Present Conjecture)",
+            "type": "Grammar",
+            "desc": "Vowel → -ㄴ 것 같다 (싼 것 같다, 친절한 것 같다)\nConsonant → -은 것 같다 (밝은 것 같다, 작은 것 같다)"
+          },
+          {
+            "term": "맛있다 / 재미없다\n+ -는 것 같다",
+            "meaning": "맛있는 것 같다 / 재미없는 것 같다",
+            "type": "Grammar",
+            "desc": "EXAM TRAP: Adjectives ending in -있다 / -없다 ALWAYS take -는 것 같다 in the present tense (never 맛있은)!"
+          },
+          {
+            "term": "춥다 / 맵다 / 멀다 / 어떻다\n+ -(으)ㄴ 것 같다",
+            "meaning": "추운 / 매운 / 먼 / 어떤 것 같다",
+            "type": "Grammar",
+            "desc": "ㅂ-irreg (춥다→추운), ㄹ-drop (멀다→먼), ㅎ-irreg (어떻다→어떤). Note: 좁다 is regular → 좁은 것 같다."
+          },
+          {
+            "term": "Adjective + -(으)ㄹ 것 같다",
+            "meaning": "It seems it will be [Adj] (Future)",
+            "type": "Grammar",
+            "desc": "Vowel/ㄹ → -ㄹ 것 같다 (흐릴 것 같다, 쌀 것 같다)\nConsonant → -을 것 같다 (많을 것 같다, 맛있을 것 같다)"
+          },
+          {
+            "term": "어떤 것 같아요?\nvs. 어떨 것 같아요?",
+            "meaning": "How does it seem now? vs. How will it be?",
+            "type": "Grammar",
+            "desc": "어떤 것 같아요? asks about PRESENT state; 어떨 것 같아요? asks about FUTURE/upcoming events!"
+          },
+          {
+            "term": "내일 날씨가 흐릴 것 같아요.",
+            "meaning": "Tomorrow's weather seems like it will be cloudy.",
+            "type": "Expression",
+            "desc": "Future weather prediction answering '어떨 것 같아요?' with 흐리다 + -ㄹ 것 같다."
+          }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 그림에 맞는 어휘를 고르세요.\n[그림: 점원이 시계를 선물 포장지와 리본으로 싸고 있는 모습]",
+            "qE": "Choose the vocabulary expression matching the picture.\n[Picture: A store clerk wrapping a watch with gift paper and a ribbon]",
+            "o": [
+              "다른 제품으로 교환하다 (To exchange for another product)",
+              "좋아하는 디자인을 고르다 (To choose a design one likes)",
+              "선물을 포장하다 (To wrap a gift)",
+              "마음에 안 들어서 환불하다 (To refund because one dislikes it)"
+            ],
+            "a": 2,
+            "eK": "그림은 점원이 선물 포장지로 물건을 싸는 모습이므로 '선물을 포장하다'가 정답이에요.",
+            "eE": "The picture shows a clerk wrapping an item with gift paper, which matches '선물을 포장하다' (to wrap a gift)."
+          },
+          {
+            "qK": "다음 그림과 단어가 바르게 연결된 것을 고르세요.\n[그림: ⓐ 체크무늬, ⓑ 둥근 점 무늬(물방울), ⓒ 꽃 그림 무늬, ⓓ 줄 선 무늬]",
+            "qE": "Choose the option where the pattern picture and Korean word are correctly paired.\n[Pictures: ⓐ plaid, ⓑ polka dots, ⓒ floral, ⓓ stripes]",
+            "o": [
+              "ⓒ-체크무늬 (ⓒ-Plaid pattern)",
+              "ⓑ-물방울무늬 (ⓑ-Polka dot pattern)",
+              "ⓐ-줄무늬 (ⓐ-Striped pattern)",
+              "ⓓ-호피무늬 (ⓓ-Leopard print)"
+            ],
+            "a": 1,
+            "eK": "ⓑ는 둥근 점이 있는 '물방울무늬'로 바르게 연결되었어요. (ⓐ 체크무늬, ⓒ 꽃무늬, ⓓ 줄무늬)",
+            "eE": "ⓑ shows round polka dots (물방울무늬). ⓐ is 체크무늬 (plaid), ⓒ is 꽃무늬 (floral), and ⓓ is 줄무늬 (striped)."
+          },
+          {
+            "qK": "다음 어휘를 보기와 같이 바르게 바꾼 것을 고르세요.\n(보기) 밝다 → 밝은 것 같다",
+            "qE": "Choose the adjective correctly transformed like the example.\n(Example) 밝다 → 밝은 것 같다 (Present conjecture)",
+            "o": [
+              "싸다 → 싼 것 같다 (Correct — vowel stem + -ㄴ 것 같다)",
+              "맛있다 → 맛있은 것 같다 (Incorrect — -있다 takes -는 것 같다)",
+              "춥다 → 춥은 것 같다 (Incorrect — missed ㅂ-irregular 추운)",
+              "친절하다 → 친절하는 것 같다 (Incorrect — -하다 adj takes -ㄴ 것 같다)"
+            ],
+            "a": 0,
+            "eK": "'싸다'는 받침이 없는 형용사이므로 '-ㄴ 것 같다'가 붙어 '싼 것 같다'가 맞아요. (맛있는 것 같다, 추운 것 같다, 친절한 것 같다)",
+            "eE": "'싸다' ends in a vowel → '싼 것 같다'. The others should be 맛있는 것 같다 (-있다), 추운 것 같다 (ㅂ-irregular), and 친절한 것 같다 (-하다 adj)."
+          },
+          {
+            "qK": "'어떨 것 같아요?'에 대한 대답으로 가장 알맞은 문장을 고르세요.",
+            "qE": "Choose the most appropriate sentence answering '어떨 것 같아요?' (How do you think it will be?).",
+            "o": [
+              "케이크가 너무 단 것 같아요. (The cake seems too sweet — present)",
+              "방이 더러운 것 같아요. (The room seems dirty — present)",
+              "이 영화는 재미있는 것 같아요. (This movie seems interesting — present)",
+              "내일 날씨가 흐릴 것 같아요. (Tomorrow's weather seems like it will be cloudy — future)"
+            ],
+            "a": 3,
+            "eK": "'어떨 것 같아요?'는 미래에 대한 추측을 묻는 질문이므로 미래 추측 '-(으)ㄹ 것 같아요'를 쓴 '내일 날씨가 흐릴 것 같아요'가 정답이에요.",
+            "eE": "'어떨 것 같아요?' asks for a future conjecture, requiring '-(으)ㄹ 것 같다' → '내일 날씨가 흐릴 것 같아요.' (The others are present conjectures.)"
+          }
+        ]
+      },
+      "Lesson 2": {
+        "theme": "추측 1 (Conjectures 1) · 동사 -(으)ㄴ/는/(으)ㄹ 것 같다 & 명사 -인 것 같다",
+        "summary": {
+          "overview": "Concludes \"Conjectures 1\" (추측 1) by covering Grammar 2: Verb + -(으)ㄴ/는/(으)ㄹ 것 같다 across past, present, and future tenses, and Grammar 3: Noun + -인 것 같다.",
+          "sections": [
+            {
+              "heading": "1. Grammar 2 (문법 2): Verb + -(으)ㄴ/는/(으)ㄹ 것 같다",
+              "kind": "grammar",
+              "meaning": "Makes conjectures about actions across three timelines (Past, Present Ongoing, Future). Crucial contrast: -(으)ㄴ 것 같다 is PRESENT for Adjectives, but PAST for Verbs!",
+              "rules": [
+                {
+                  "rule": "Past Conjecture (과거 추측): Verb + -(으)ㄴ 것 같다 ('seems like someone did')",
+                  "examples": [
+                    "Consonant ending → -은 것 같다: 입다 → 입은 것 같다, 받다 → 받은 것 같다, 듣다 (ㄷ-irreg) → 들은 것 같다",
+                    "Vowel ending → -ㄴ 것 같다: 만나다 → 만난 것 같다, 자다 → 잔 것 같다, 끝나다 → 끝난 것 같다, 부르다 → 부른 것 같다",
+                    "ㄹ-drop before ㄴ: 살다 → 산 것 같다 (NOT 살은 것 같다!)"
+                  ]
+                },
+                {
+                  "rule": "Present Ongoing Conjecture (현재 추측): Verb + -는 것 같다 ('seems to be doing')",
+                  "examples": [
+                    "Attach -는 것 같다 directly: 입다 → 입는 것 같다, 자다 → 자는 것 같다, 마시다 → 마시는 것 같다",
+                    "ㄹ-drop before 는: 살다 → 사는 것 같다, 울다 → 우는 것 같다, 만들다 → 만드는 것 같다"
+                  ]
+                },
+                {
+                  "rule": "Future Conjecture (미래 추측): Verb + -(으)ㄹ 것 같다 ('seems like someone will do')",
+                  "examples": [
+                    "Consonant ending → -을 것 같다: 입다 → 입을 것 같다, 받다 → 받을 것 같다, 늦다 → 늦을 것 같다",
+                    "Vowel or ㄹ ending → -ㄹ 것 같다: 만나다 → 만날 것 같다, 오다 → 올 것 같다, 살다 → 살 것 같다, 도착하다 → 도착할 것 같다"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "2. Grammar 3 (문법 3): Noun + -인 것 같다",
+              "kind": "grammar",
+              "meaning": "Makes a supposition about an identity, category, event, or status, or softens an assertion politely ('It seems to be Noun'). Often pairs with adverb 아마 (probably).",
+              "rules": [
+                {
+                  "rule": "Direct Attachment (Same for Consonant & Vowel Nouns)",
+                  "examples": [
+                    "세일 → 세일인 것 같다 (It seems to be a sale)",
+                    "연예인 → 연예인인 것 같다 (It seems to be a celebrity)",
+                    "간호사 → 간호사인 것 같다 (It seems to be a nurse)",
+                    "고양이 → 고양이인 것 같다 (It seems to be a cat)"
+                  ]
+                },
+                {
+                  "rule": "Nuance Contrast: Noun + -인 것 같다 vs. Noun + 같다",
+                  "examples": [
+                    "Noun + -인 것 같다 = literal belief/guess about identity (일본 사람인 것 같아요 = I think they are Japanese).",
+                    "Noun + 같다 = metaphor/resemblance without being it (제 남편은 곰 같아요 = My husband looks/acts like a bear)."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "3. Key Practice Sentences",
+              "kind": "sentences",
+              "items": [
+                {
+                  "ko": "곧 비가 올 것 같아요.",
+                  "en": "It seems like it will rain soon."
+                },
+                {
+                  "ko": "버스가 곧 도착할 것 같아요.",
+                  "en": "It seems like the bus will arrive soon."
+                },
+                {
+                  "ko": "그림자를 보니 고양이인 것 같아요.",
+                  "en": "Looking at the shadow, it seems to be a cat."
+                },
+                {
+                  "ko": "지금 백화점에 사람이 많네요. — 아마 세일인 것 같아요.",
+                  "en": "There are many people at the department store right now. — It probably seems to be a sale."
+                },
+                {
+                  "ko": "저분은 아마 간호사인 것 같아요.",
+                  "en": "That person is probably a nurse."
+                }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          {
+            "term": "아마",
+            "meaning": "Probably / Perhaps",
+            "type": "Vocabulary",
+            "desc": "Conjecture adverb frequently paired with -(으)ㄴ/는/(으)ㄹ/인 것 같다."
+          },
+          {
+            "term": "연예인",
+            "meaning": "Celebrity / Entertainer",
+            "type": "Vocabulary",
+            "desc": "e.g., 저 사람은 연예인인 것 같아요."
+          },
+          {
+            "term": "간호사",
+            "meaning": "Nurse",
+            "type": "Vocabulary",
+            "desc": "e.g., 아마 간호사인 것 같아요."
+          },
+          {
+            "term": "그림자",
+            "meaning": "Shadow / Silhouette",
+            "type": "Vocabulary",
+            "desc": "e.g., 그림자를 보고 추측해 보세요."
+          },
+          {
+            "term": "Verb + -(으)ㄴ 것 같다\n(Past Conjecture)",
+            "meaning": "It seems someone DID Verb",
+            "type": "Grammar",
+            "desc": "Consonant → -은 것 같다 (입은, 들은) | Vowel → -ㄴ 것 같다 (잔, 부른, 끝난)\nㄹ-drop: 살다 → 산 것 같다!"
+          },
+          {
+            "term": "Verb + -는 것 같다\n(Present Conjecture)",
+            "meaning": "It seems someone IS doing Verb",
+            "type": "Grammar",
+            "desc": "Attach -는 것 같다 directly (입는, 자는, 마시는).\nㄹ-drop: 살다 → 사는, 울다 → 우는, 만들다 → 만드는 것 같다!"
+          },
+          {
+            "term": "Verb + -(으)ㄹ 것 같다\n(Future Conjecture)",
+            "meaning": "It seems someone WILL do Verb",
+            "type": "Grammar",
+            "desc": "Consonant → -을 것 같다 (입을, 늦을)\nVowel/ㄹ → -ㄹ 것 같다 (올, 도착할, 살 것 같다)."
+          },
+          {
+            "term": "Key Contrast:\n-(으)ㄴ 것 같다 (Adj vs. Verb)",
+            "meaning": "Adjective = PRESENT | Verb = PAST",
+            "type": "Grammar",
+            "desc": "작은 것 같다 (Adj) = seems small NOW.\n입은 것 같다 (Verb) = seems to have worn (PAST)!"
+          },
+          {
+            "term": "살다 (ㄹ-drop) across tenses\n+ 것 같다",
+            "meaning": "Past: 산 / Pres: 사는 / Fut: 살 것 같다",
+            "type": "Grammar",
+            "desc": "EXAM FAVORITE: Never say '살은 것 같다' — ㄹ drops before ㄴ and 는!"
+          },
+          {
+            "term": "Noun + -인 것 같다",
+            "meaning": "It seems to be [Noun]",
+            "type": "Grammar",
+            "desc": "Attaches to any noun regardless of batchim (세일인 것 같다, 고양이인 것 같다)."
+          },
+          {
+            "term": "Noun + -인 것 같다\nvs. Noun + 같다",
+            "meaning": "Literal guess vs. Metaphor/resemblance",
+            "type": "Grammar",
+            "desc": "일본 사람인 것 같아요 (I guess they ARE Japanese) vs. 곰 같아요 (resembles a bear, not literally one)."
+          },
+          {
+            "term": "지금 백화점에 사람이 많네요.\n— 아마 세일인 것 같아요.",
+            "meaning": "The department store is crowded. — It's probably a sale.",
+            "type": "Expression",
+            "desc": "Classic pairing of adverb 아마 + Noun + -인 것 같다."
+          },
+          {
+            "term": "곧 비가 올 것 같아요.",
+            "meaning": "It seems like it will rain soon.",
+            "type": "Expression",
+            "desc": "Future verb conjecture with time adverb 곧 (soon)."
+          },
+          {
+            "term": "버스가 도착할 것 같아요.",
+            "meaning": "It seems like the bus will arrive.",
+            "type": "Expression",
+            "desc": "도착하다 (vowel stem) + -ㄹ 것 같아요."
+          }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 어휘를 보기와 같이 바르게 바꾼 것을 고르세요.\n(보기) 입다 → 입은 것 같다",
+            "qE": "Choose the verb correctly transformed like the example.\n(Example) 입다 → 입은 것 같다 (Past verb conjecture)",
+            "o": [
+              "부르다 → 부른 것 같다 (Correct — vowel stem + -ㄴ 것 같다)",
+              "자다 → 자는 것 같다 (Incorrect — present tense, past is 잔 것 같다)",
+              "살다 → 살은 것 같다 (Incorrect — ㄹ drops → 산 것 같다)",
+              "끝나다 → 끝나는 것 같다 (Incorrect — present tense, past is 끝난 것 같다)"
+            ],
+            "a": 0,
+            "eK": "'입은 것 같다'는 동사의 과거 추측이에요. '부르다'는 받침이 없으므로 '-ㄴ 것 같다'가 붙어 '부른 것 같다'가 맞아요. (잔 것 같다, 산 것 같다, 끝난 것 같다)",
+            "eE": "The example shows past verb conjecture (-(으)ㄴ 것 같다). 부르다 → 부른 것 같다 is correct. (②④ are present; ③ misses ㄹ-drop → 산 것 같다.)"
+          },
+          {
+            "qK": "다음 보기와 같이 문장을 만드세요. 올바른 것을 고르세요.\n(보기) 곧 비가 오다 → 곧 비가 올 것 같아요.",
+            "qE": "Form a sentence following the example.\n(Example) 곧 비가 오다 → 곧 비가 올 것 같아요. (Future verb conjecture)",
+            "o": [
+              "결혼을 하다 → 결혼을 하는 것 같아요. (Present tense — should be 할 것 같아요)",
+              "사장이 되다 → 사장이 된 것 같아요. (Past tense — should be 될 것 같아요)",
+              "파티에 못 가다 → 파티에 못 가는 것 같아요. (Present tense — should be 갈 것 같아요)",
+              "버스가 도착하다 → 버스가 도착할 것 같아요. (Correct — future conjecture)"
+            ],
+            "a": 3,
+            "eK": "보기는 미래 추측 '동사 + -(으)ㄹ 것 같아요'예요. '도착하다'에 '-ㄹ 것 같아요'를 붙인 '버스가 도착할 것 같아요'가 정답이에요.",
+            "eE": "The example uses future verb conjecture (-(으)ㄹ 것 같아요). Only '버스가 도착할 것 같아요' matches the future form."
+          },
+          {
+            "qK": "무엇인 것 같아요? 그림자를 보고 추측해 보세요.\n[그림: 고양이 실루엣 그림자]",
+            "qE": "What does it seem to be? Make a conjecture from the shadow.\n[Picture: Silhouette of a cat]",
+            "o": [
+              "고양이입니다. (It is a cat — definitive formal statement)",
+              "고양이인 것 같아요. (It seems to be a cat — noun conjecture)",
+              "고양이예요. (It is a cat — definitive polite statement)",
+              "고양이세요. (Honorific — inappropriate for an animal)"
+            ],
+            "a": 1,
+            "eK": "그림자를 보고 추측할 때는 명사에 '-인 것 같다'를 붙여 '고양이인 것 같아요'라고 해요.",
+            "eE": "To express a conjecture about a noun from a silhouette, attach '-인 것 같다' → '고양이인 것 같아요'."
+          },
+          {
+            "qK": "다음 대화를 읽고 ( )에 들어갈 알맞은 것을 고르세요.\n가: 지금 백화점에 사람이 많네요.\n나: 아마 ( ).",
+            "qE": "Read the dialogue and choose the right expression for the blank.\nA: There are a lot of people in the department store right now.\nB: Probably ( it seems to be a sale ).",
+            "o": [
+              "세일인 줄 알았어요 (I thought it was a sale)",
+              "세일인 것 같아요 (It seems to be a sale)",
+              "세일하세요 (Please have a sale)",
+              "세일일까요 (Could it be a sale?)"
+            ],
+            "a": 1,
+            "eK": "추측 부사 '아마'와 명사 '세일'이 만나면 '아마 세일인 것 같아요'로 추측을 표현해요.",
+            "eE": "The conjecture adverb '아마' pairs naturally with Noun + '-인 것 같아요' → '아마 세일인 것 같아요'."
+          }
+        ]
+      }
+    },
+    "Week 14": {
+      "Lesson 1": {
+        "theme": "추측 2 (Conjectures 2) · 문형 연습 1 & 2 (형용사·동사 추측)",
+        "summary": {
+          "overview": "Transitions into \"Conjectures 2\" (추측 2), reinforcing Adjective and Verb conjecture patterns across time adverbs (어제 / 지금·요즘 / 내일·곧) through realistic everyday dialogues.",
+          "sections": [
+            {
+              "heading": "1. Pattern Practice 1 (문형 연습 1): Adjective + -(으)ㄴ/(으)ㄹ 것 같다",
+              "kind": "grammar",
+              "meaning": "Softening personal impressions/opinions in the present (-(으)ㄴ 것 같다) and predicting upcoming conditions in the future (-(으)ㄹ 것 같다).",
+              "rules": [
+                {
+                  "rule": "Present Softened Opinion (-(으)ㄴ 것 같다)",
+                  "examples": [
+                    "착하다 → 착한 것 같다: 정숙 씨가 생각보다 착한 것 같아요. (Jeongsuk seems nicer than I thought.)",
+                    "바쁘다 → 바쁜 것 같다: 흐엉 씨가 바쁜 것 같아요. 오늘 하루 종일 자리에 없네요.",
+                    "작다 → 작은 것 같다: 어제 입어 봤는데 저한테 작은 것 같아요.",
+                    "맑다 → 맑은 것 같다: 어제는 비가 왔는데 오늘은 맑은 것 같아요."
+                  ]
+                },
+                {
+                  "rule": "Future State Prediction (-(으)ㄹ 것 같다)",
+                  "examples": [
+                    "어렵다 (ㅂ-irregular) → 어려울 것 같다: 분명히 시험도 어려울 것 같아요.",
+                    "빠르다 → 빠를 것 같다: 길이 많이 막혀서 자전거로 가는 것이 더 빠를 것 같아요.",
+                    "춥다 / 맑다 → 내일은 아주 추울 것 같아요. / 내일은 맑을 것 같아요."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "2. Pattern Practice 2 (문형 연습 2): Verb + -(으)ㄴ/는/(으)ㄹ 것 같다",
+              "kind": "grammar",
+              "meaning": "Matching the exact tense modifier on 것 같다 to explicit time adverbs (어젯밤 → Past, 지금/요즘 → Present, 내일/곧 → Future).",
+              "rules": [
+                {
+                  "rule": "The 'Rain' Tense Triad (Must-Know Model!)",
+                  "examples": [
+                    "Past (어젯밤): 길이 젖었어요. 어젯밤에 비가 온 것 같아요. (It seems it rained last night.)",
+                    "Present (지금): 지금 밖에 비가 오는 것 같아요. (It seems it is raining right now.)",
+                    "Future (곧): 날씨가 흐려요. 곧 비가 올 것 같아요. (It seems it will rain soon.)"
+                  ]
+                },
+                {
+                  "rule": "More Applied Verb Conjectures",
+                  "examples": [
+                    "Past: 아까 본 줄무늬 원피스는 다른 손님이 산 것 같아요. / 선생님께 잔소리를 들은 것 같아요. (ㄷ-irregular)",
+                    "Present: 맛있는 냄새가 나요. 지금 엄마가 요리를 하는 것 같아요.",
+                    "Future: 내일 일이 있어서 못 갈 것 같아요."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "3. Applied Conversation Examples",
+              "kind": "sentences",
+              "items": [
+                {
+                  "ko": "어제 입어 봤는데 이 옷이 저한테 작은 것 같아요. 그래서 환불하고 싶어요.",
+                  "en": "I tried these clothes on yesterday, and they seem small on me. So I want a refund."
+                },
+                {
+                  "ko": "이번 달 수업 너무 어려워요. 분명히 시험도 어려울 것 같아요.",
+                  "en": "This month's class is so hard. Surely the exam will be hard too."
+                },
+                {
+                  "ko": "길이 많이 막혀서 차보다 자전거로 가는 것이 더 빠를 것 같아요.",
+                  "en": "Traffic is heavily jammed, so going by bicycle will likely be faster than by car."
+                },
+                {
+                  "ko": "숙제를 안 해서 선생님께 잔소리를 들은 것 같아요.",
+                  "en": "He didn't do homework, so it seems he got scolded by the teacher."
+                },
+                {
+                  "ko": "맛있는 냄새가 나요. 지금 엄마가 요리를 하는 것 같아요.",
+                  "en": "There's a delicious smell. Mom seems to be cooking right now."
+                },
+                {
+                  "ko": "내일 같이 영화 보러 갈까요? — 저는 일이 있어서 못 갈 것 같아요.",
+                  "en": "Shall we go see a movie tomorrow? — I have work, so I probably won't be able to go."
+                }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          {
+            "term": "잔소리를 듣다",
+            "meaning": "To get nagged / scolded",
+            "type": "Vocabulary",
+            "desc": "Past conjecture uses ㄷ-irregular: 잔소리를 들은 것 같아요."
+          },
+          {
+            "term": "길이 막히다",
+            "meaning": "Traffic is jammed / congested",
+            "type": "Vocabulary",
+            "desc": "e.g., 길이 많이 막혀서 자전거로 가는 것이 더 빠를 것 같아요."
+          },
+          {
+            "term": "길이 젖다",
+            "meaning": "The road is wet",
+            "type": "Vocabulary",
+            "desc": "Visual clue leading to past conjecture: 어젯밤에 비가 온 것 같아요."
+          },
+          {
+            "term": "분명히",
+            "meaning": "Surely / Certainly / Definitely",
+            "type": "Vocabulary",
+            "desc": "e.g., 분명히 시험도 어려울 것 같아요."
+          },
+          {
+            "term": "어렵다 → 어려울 것 같다",
+            "meaning": "It seems it will be difficult",
+            "type": "Grammar",
+            "desc": "ㅂ-irregular adjective in future conjecture: ㅂ → 우 + -ㄹ 것 같다."
+          },
+          {
+            "term": "비가 온 / 오는 / 올 것 같아요",
+            "meaning": "Rained (Past) / Raining (Pres) / Will rain (Fut)",
+            "type": "Grammar",
+            "desc": "Master 3-tense verb model: 어젯밤(온) · 지금(오는) · 곧(올)."
+          },
+          {
+            "term": "Time Adverb Alignment\n(Exam Trap!)",
+            "meaning": "어제→-(으)ㄴ | 지금·요즘→-는 | 내일→-(으)ㄹ",
+            "type": "Grammar",
+            "desc": "Always check time adverbs! 내일은 맑을 것 같아요 (NOT 맑은); 요즘 하는 것 같아요 (NOT 할)."
+          },
+          {
+            "term": "정숙 씨가 생각보다 착한 것 같아요.",
+            "meaning": "Jeongsuk seems nicer than I thought.",
+            "type": "Expression",
+            "desc": "Softening a personal impression using Adjective + -(으)ㄴ 것 같아요."
+          },
+          {
+            "term": "이 옷이 저한테 작은 것 같아요.",
+            "meaning": "These clothes seem small on me.",
+            "type": "Expression",
+            "desc": "Present evaluation of clothing fit (작다 + -은 것 같아요)."
+          },
+          {
+            "term": "다른 손님이 산 것 같아요.",
+            "meaning": "Another customer seems to have bought it.",
+            "type": "Expression",
+            "desc": "Past verb conjecture (사다 → 산 것 같아요)."
+          },
+          {
+            "term": "지금 엄마가 요리를 하는 것 같아요.",
+            "meaning": "Mom seems to be cooking right now.",
+            "type": "Expression",
+            "desc": "Present ongoing verb conjecture paired with 지금 + sensory clue (맛있는 냄새가 나요)."
+          },
+          {
+            "term": "내일 일이 있어서 못 갈 것 같아요.",
+            "meaning": "I have work tomorrow, so it seems I can't go.",
+            "type": "Expression",
+            "desc": "Polite refusal using future inability: 못 + Verb + -(으)ㄹ 것 같아요."
+          }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 ( )에 들어갈 알맞은 것을 고르세요.\n가: 이 옷이 저한테 ( ). 그래서 환불하고 싶어요.\n나: 네, 손님. 환불해 드리겠습니다.",
+            "qE": "Choose the correct option for the blank.\nA: These clothes ( seem small ) on me. So I'd like a refund.\nB: Yes, customer. I will process your refund.",
+            "o": [
+              "작은 것 같아요 (Seem small — present adjective conjecture)",
+              "작을 것 같아요 (Will seem small — future)",
+              "작는 것 같아요 (Incorrect — -는 is for verbs, not 작다)",
+              "작인 것 같아요 (Incorrect — -인 is for nouns)"
+            ],
+            "a": 0,
+            "eK": "현재 입어 본 옷의 상태를 평가하는 형용사 '작다'(받침 O)의 현재 추측은 '-은 것 같아요'를 붙여 '작은 것 같아요'가 맞아요.",
+            "eE": "For a consonant-final adjective evaluating current fit ('작다'), attach '-은 것 같아요' → '작은 것 같아요'."
+          },
+          {
+            "qK": "다음 대화를 읽고 틀린 부분을 바르게 고친 것을 고르세요.\n가: 어제는 비가 왔는데 내일은 ⓐ 맑은 것 같아요.\n나: 그러네요. 오늘은 하늘이 ⓑ 맑은 것 같네요. 그런데 날씨는 맑지만 지금은 좀 ⓒ 더운 거 같아요.\n가: 내일 우리 같이 등산 갈까요? ⓓ 재미있을 것 같아요.\n나: 좋아요.",
+            "qE": "Read the dialogue and choose the correct revision for the tense error.\nA: It rained yesterday, but tomorrow ( ⓐ seems clear — present ).\nB: Indeed. Today the sky ( ⓑ seems clear ), though right now it ( ⓒ seems hot ).\nA: Shall we go hiking tomorrow? It ( ⓓ will be fun ).",
+            "o": [
+              "ⓒ 더운 거 같아요 → 더울 거 같아요 (Change 'right now' to future)",
+              "ⓑ 맑은 것 같네요 → 맑을 것 같네요 (Change 'today' to future)",
+              "ⓐ 맑은 것 같아요 → 맑을 것 같아요 (Fix 'tomorrow' from present to future)",
+              "ⓓ 재미있을 것 같아요 → 재미있는 것 같아요 (Change tomorrow's hike to present)"
+            ],
+            "a": 2,
+            "eK": "ⓐ 앞에 미래 시간 표현 '내일은'이 있으므로 형용사의 미래 추측 '-(으)ㄹ 것 같아요'를 써서 '맑을 것 같아요'로 고쳐야 해요.",
+            "eE": "Because ⓐ follows '내일은' (tomorrow), it requires future conjecture '맑을 것 같아요' instead of present '맑은 것 같아요'."
+          },
+          {
+            "qK": "다음 대화를 읽고 ( )에 들어갈 알맞은 말을 고르세요.\n가: 내일 같이 영화 보러 갈까요?\n나: 저는 일이 있어서 못 ( ).",
+            "qE": "Read the dialogue and choose the best fit for the blank.\nA: Shall we go watch a movie together tomorrow?\nB: I have work, so it seems I won't be able to ( go ).",
+            "o": [
+              "가을 것 같아요 (Incorrect conjugation — extra 을)",
+              "가는 것 같아요 (Present — seems I am going)",
+              "간 것 같아요 (Past — seems I went)",
+              "갈 것 같아요 (Future — seems I will be able to go)"
+            ],
+            "a": 3,
+            "eK": "'내일'의 일을 거절하는 미래 추측이므로 받침이 없는 동사 '가다'에 '-ㄹ 것 같아요'를 붙여 '못 갈 것 같아요'가 맞아요.",
+            "eE": "Declining an invitation for '내일' (tomorrow) uses future verb conjecture: 가다 + -ㄹ 것 같아요 → '못 갈 것 같아요'."
+          },
+          {
+            "qK": "다음 대화를 읽고 틀린 부분을 바르게 고친 것을 고르세요.\n가: 지연 씨가 요즘 ⓐ 식사를 잘 못하는 것 같아요.\n나: 맞아요. 오늘도 점심을 ⓑ 잘 못 먹은 것 같아요. 왜 그럴까요?\n가: 다음 주가 한국어 시험이라서 요즘 한국어 공부를 밤 늦게까지 ⓒ 할 거 같아요. 시험이 끝나면 다시 ⓓ 식사를 잘 할 것 같아요.",
+            "qE": "Read the dialogue and choose the correct revision for the tense error.\nA: Jiyeon ( ⓐ seems not to eat well ) these days.\nB: Right. Today too she ( ⓑ didn't seem to eat lunch well ). Why?\nA: Because next week is the Korean exam, these days she ( ⓒ will study late — wrong tense ). After the exam she ( ⓓ will eat well again ).",
+            "o": [
+              "ⓐ 식사를 잘 못하는 것 같아요. → 식사를 잘 못할 것 같아요. (Change 'these days' to future)",
+              "ⓓ 식사를 잘 할 것 같아요. → 식사를 잘 하는 것 같아요. (Change 'after exam' to present)",
+              "ⓑ 잘 못 먹은 것 같아요. → 잘 못 먹을 것 같아요. (Change completed lunch to future)",
+              "ⓒ 할 거 같아요. → 하는 것 같아요. (Fix 'these days' from future to present)"
+            ],
+            "a": 3,
+            "eK": "ⓒ 앞에 현재 진행 중인 습관을 뜻하는 '요즘'이 있으므로 동사의 현재 추측 '-는 것 같아요'를 써서 '하는 것 같아요'로 고쳐야 해요.",
+            "eE": "Clause ⓒ follows '요즘' (these days), which describes a current ongoing habit and requires present verb conjecture '하는 것 같아요'."
+          }
+        ]
+      },
+      "Lesson 2": {
+        "theme": "추측 2 (Conjectures 2) · 문형 연습 3 (-인 것 같다) & 통합 연습",
+        "summary": {
+          "overview": "Concludes \"Conjectures 2\" (추측 2) with Pattern Practice 3 (Noun + -인 것 같다), room observation deductions, store policy comprehension, and justifying conjectures using -거든요.",
+          "sections": [
+            {
+              "heading": "1. Pattern Practice 3 (문형 연습 3): Noun + -인 것 같다",
+              "kind": "grammar",
+              "meaning": "Attaches directly to any noun (vowel or consonant ending) to guess a trend, identity, special day, relationship, or character trait. Often pairs with 아마 (probably).",
+              "rules": [
+                {
+                  "rule": "Key Noun Conjecture Patterns",
+                  "examples": [
+                    "유행 → 요즘엔 이런 줄무늬가 유행인 것 같아요. (This stripe pattern seems to be in fashion nowadays.)",
+                    "세일 중 → 백화점에 사람이 많네요. 아마 세일 중인 것 같아요.",
+                    "좋은 분 → 좋은 분인 것 같아요. | 신상품 → 신상품인 것 같다. | 부자 → 부자인 것 같다."
+                  ]
+                },
+                {
+                  "rule": "Contextual Suppositions (이야기하기)",
+                  "examples": [
+                    "Occasions: 오늘 기분이 좋은 것 같아요. → 생일인 것 같아요 / 시험에 합격한 날인 것 같아요.",
+                    "Relationships: 두 명은 아주 닮았어요. → 쌍둥이인 것 같아요 / 형제인 것 같아요.",
+                    "Character Traits: 저는 어떤 사람인 것 같아요? → 친절한 사람인 것 같아요 / 재미있는 사람인 것 같아요."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "2. Useful Vocabulary & Store Notice Terms",
+              "kind": "vocab",
+              "items": [
+                {
+                  "ko": "유행",
+                  "en": "Trend / Fashion",
+                  "note": "e.g., 요즘엔 이런 줄무늬가 유행인 것 같아요."
+                },
+                {
+                  "ko": "세일 중",
+                  "en": "On sale / Having a sale",
+                  "note": "Noun phrase + -인 것 같다 → 세일 중인 것 같아요"
+                },
+                {
+                  "ko": "부자",
+                  "en": "Wealthy / Rich person",
+                  "note": "e.g., 그 사람은 부자인 것 같아요."
+                },
+                {
+                  "ko": "쌍둥이 / 형제",
+                  "en": "Twins / Brothers (siblings)",
+                  "note": "Used when two people look very alike (닮았어요)"
+                },
+                {
+                  "ko": "하품을 하다",
+                  "en": "To yawn",
+                  "note": "Clue for guessing who sleeps late (-거든요)"
+                },
+                {
+                  "ko": "불가 (교환·환불 불가)",
+                  "en": "Not allowed / Prohibited",
+                  "note": "Store sign term: exchanges and refunds are not permitted"
+                }
+              ]
+            },
+            {
+              "heading": "3. Integrated Deductions & Justifications (-거든요)",
+              "kind": "sentences",
+              "items": [
+                {
+                  "ko": "방을 보니까 남자인 것 같아요. 라면을 자주 먹는 것 같고 청소를 잘 안 하는 것 같아요.",
+                  "en": "Looking at the room, it seems to be a man. He seems to eat ramen often and rarely cleans."
+                },
+                {
+                  "ko": "방에 피아노가 있어서 피아노를 칠 수 있는 것 같아요.",
+                  "en": "There is a piano in the room, so he seems able to play the piano."
+                },
+                {
+                  "ko": "누가 제일 늦게 자는 것 같아요? — 알프레도 씨인 것 같아요. 자주 하품을 하거든요.",
+                  "en": "Who seems to sleep latest? — Alfredo. Because he yawns often, you see."
+                },
+                {
+                  "ko": "누가 어제 한국어 공부를 오래 한 것 같아요? — 라울 씨요. 수업 시간에 대답을 잘 했거든요.",
+                  "en": "Who seems to have studied Korean long yesterday? — Raul. Because he answered well in class, you see."
+                },
+                {
+                  "ko": "생일 케이크 정말 맛있을 것 같아요! 그런데 배가 아파서 못 먹을 것 같아요.",
+                  "en": "The birthday cake looks like it'll be really delicious! But I have a stomach ache so it seems I won't be able to eat it."
+                }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          {
+            "term": "유행",
+            "meaning": "Trend / Fashion",
+            "type": "Vocabulary",
+            "desc": "Noun: 요즘엔 이런 줄무늬가 유행인 것 같아요 (It seems to be trending)."
+          },
+          {
+            "term": "세일 중",
+            "meaning": "Currently on sale",
+            "type": "Vocabulary",
+            "desc": "Noun phrase: 아마 세일 중인 것 같아요."
+          },
+          {
+            "term": "부자",
+            "meaning": "Rich / Wealthy person",
+            "type": "Vocabulary",
+            "desc": "e.g., 저 사람은 부자인 것 같아요."
+          },
+          {
+            "term": "쌍둥이",
+            "meaning": "Twins",
+            "type": "Vocabulary",
+            "desc": "두 사람이 아주 닮아서 쌍둥이인 것 같아요."
+          },
+          {
+            "term": "하품을 하다",
+            "meaning": "To yawn",
+            "type": "Vocabulary",
+            "desc": "Used with -거든요 as evidence: 자주 하품을 하거든요."
+          },
+          {
+            "term": "교환, 환불 불가",
+            "meaning": "No exchanges or refunds allowed",
+            "type": "Vocabulary",
+            "desc": "불가 = impossible / not allowed (common on Korean store signs)."
+          },
+          {
+            "term": "Clause + -거든요",
+            "meaning": "Because... (giving a reason/evidence)",
+            "type": "Grammar",
+            "desc": "Provides new background evidence to justify a conjecture (e.g., 자주 하품을 하거든요)."
+          },
+          {
+            "term": "맛있을 것 같아요\n(Before tasting!)",
+            "meaning": "It looks like it WILL be delicious",
+            "type": "Grammar",
+            "desc": "EXAM TRAP: When looking at food you have NOT eaten yet (like an uncut cake), use future 맛있을 것 같아요, not present 맛있는 것 같아요!"
+          },
+          {
+            "term": "못 먹을 것 같아요",
+            "meaning": "It seems I won't be able to eat it",
+            "type": "Grammar",
+            "desc": "Future inability: 못 + Verb + -(으)ㄹ 것 같아요."
+          },
+          {
+            "term": "요즘엔 이런 줄무늬가\n유행인 것 같아요.",
+            "meaning": "This kind of stripe pattern seems to be in fashion nowadays.",
+            "type": "Expression",
+            "desc": "유행 (noun) + -인 것 같아요."
+          },
+          {
+            "term": "시험에 합격한 날인 것 같아요.",
+            "meaning": "It seems to be the day they passed the exam.",
+            "type": "Expression",
+            "desc": "Guessing why someone is in a great mood today."
+          },
+          {
+            "term": "청소를 잘 안 하는 것 같아요.",
+            "meaning": "He seems not to clean often.",
+            "type": "Expression",
+            "desc": "Room observation deduction using present verb conjecture (-는 것 같아요)."
+          },
+          {
+            "term": "민수 씨는 지금 운동을 하는 것 같아요.",
+            "meaning": "Minsu seems to be working out right now.",
+            "type": "Expression",
+            "desc": "Exact tense match: 지금 (now) + Verb -는 것 같아요."
+          }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 ( )에 들어갈 알맞은 것을 고르세요.\n가: 이 원피스 어때요?\n나: 예쁘네요. 요즘엔 이런 줄무늬가 유행( ).",
+            "qE": "Choose the correct option for the blank.\nA: How about this dress?\nB: It's pretty. Nowadays this stripe pattern ( seems to be in fashion ).",
+            "o": [
+              "을 것 같아요 (Future verb/adj ending)",
+              "인 것 같아요 (Noun conjecture ending)",
+              "이 것 같아요 (Incorrect spelling)",
+              "는 것 같아요 (Present verb ending)"
+            ],
+            "a": 1,
+            "eK": "'유행'은 명사이므로 명사 추측 표현 '-인 것 같아요'를 붙여 '유행인 것 같아요'가 맞아요.",
+            "eE": "'유행' (fashion/trend) is a noun, so attach '-인 것 같아요' → '유행인 것 같아요'."
+          },
+          {
+            "qK": "다음 글을 읽고 내용과 맞는 것을 고르세요.\n[영진 옷가게] 신상품을 세일하지 않아요.\n- 교환, 환불 불가\n- 카드, 현금 OK\n- 10만원 이상 구매 고객께는 예쁜 꽃무늬 손수건을 드려요.",
+            "qE": "Read the store notice and choose the matching statement.\n[Yeungjin Clothing Store] New arrivals are not on sale. Exchange & refund NOT allowed. Card & cash OK. Free floral handkerchief for purchases of 100,000+ KRW.",
+            "o": [
+              "현금으로 지불할 수 없을 것 같아요. (Seems you cannot pay with cash.)",
+              "옷을 산 후에 환불할 수 있을 것 같아요. (Seems you can refund after buying.)",
+              "꽃무늬 손수건을 살 수 있을 것 같아요. (Seems you can buy the floral handkerchief.)",
+              "옷을 산 후에 교환할 수 없을 것 같아요. (Seems you cannot exchange after buying.)"
+            ],
+            "a": 3,
+            "eK": "안내문에 '교환, 환불 불가'라고 되어 있으므로 '옷을 산 후에 교환할 수 없을 것 같아요'가 맞아요. 현금은 OK이고, 손수건은 10만원 이상 구매 사은품이에요.",
+            "eE": "The sign explicitly says '교환, 환불 불가' (no exchanges/refunds). Cash IS accepted, and the handkerchief is a complimentary gift, not for sale."
+          },
+          {
+            "qK": "다음 중 시제와 추측 표현이 올바르게 쓰인 문장을 고르세요.",
+            "qE": "Choose the sentence with grammatically consistent time adverb and conjecture tense.",
+            "o": [
+              "민수 씨는 지금 운동을 하는 것 같아요. (Minsu seems to be working out right now.)",
+              "맛있는 냄새가 나요. 지금 엄마가 요리를 할 것 같아요. (Now + future — should be 하는 것 같아요)",
+              "내일 비가 많이 오는 것 같아요. (Tomorrow + present — should be 올 것 같아요)",
+              "타오 씨는 예전에 부산에 사는 것 같아요. (In the past + present — should be 산 것 같아요)"
+            ],
+            "a": 0,
+            "eK": "'지금'은 현재 진행 중인 동작이므로 동사 '-는 것 같아요'를 쓴 ①번이 맞아요. (② 지금 요리를 하는, ③ 내일 비가 올, ④ 예전에 산 것 같아요)",
+            "eE": "'지금' (now) pairs correctly with present '-는 것 같아요' in ①. ② needs 하는, ③ needs 올 (내일), and ④ needs 산 (예전에)."
+          },
+          {
+            "qK": "다음 글을 읽고 ( ⓐ )( ⓑ )에 들어갈 말을 고르세요.\n한스: 알렉스 씨, 오늘은 생일이지요? 생일 축하해요. 이거 생일 케이크예요.\n알렉스: 고마워요. 진짜 ( ⓐ ). 그런데 저는 배가 아파서 ( ⓑ ). 미안해요.",
+            "qE": "Read the dialogue and choose the expressions for (ⓐ) and (ⓑ).\nHans: Happy birthday, Alex! Here's a birthday cake.\nAlex: Thanks! It really ( ⓐ looks like it'll be delicious ). But I have a stomach ache so ( ⓑ it seems I won't be able to eat it ).",
+            "o": [
+              "ⓐ 맛있는 것 같아요 ⓑ 못 먹는 것 같아요 (Pres / Pres)",
+              "ⓐ 맛있을 것 같아요 ⓑ 못 먹은 것 같아요 (Fut / Past)",
+              "ⓐ 맛있는 것 같아요 ⓑ 못 먹은 것 같아요 (Pres / Past)",
+              "ⓐ 맛있을 것 같아요 ⓑ 못 먹을 것 같아요 (Fut / Fut)"
+            ],
+            "a": 3,
+            "eK": "케이크를 아직 먹기 전에 맛을 예상하므로 ⓐ는 미래 추측 '맛있을 것 같아요', 앞으로 먹지 못할 상황이므로 ⓑ도 미래 추측 '못 먹을 것 같아요'가 정답이에요.",
+            "eE": "Anticipating taste BEFORE eating uses future '맛있을 것 같아요' (ⓐ), and predicting future inability to eat it uses '못 먹을 것 같아요' (ⓑ)."
+          }
+        ]
+      }
+    },
+    "Week 15": {
+      "Finals Review": {
+        "theme": "종합 정리 및 기말고사 대비 (Comprehensive Final Review · Weeks 9–14)",
+        "summary": {
+          "overview": "Capstone synthesis integrating all 12 core grammar patterns from Weeks 9–14, the 5 highest-yield final exam pitfalls/traps, and active recall diagnostic drills.",
+          "sections": [
+            {
+              "heading": "1. Change of State (상태의 변화 · Weeks 9 & 10)",
+              "kind": "grammar",
+              "meaning": "Describing gradual shifts in states/conditions (Adjectives), shifts in habits/circumstances (Verbs), and setting goals with prerequisite conditions.",
+              "rules": [
+                {
+                  "rule": "Adjective + -아/어/해지다 ('to become / get...')",
+                  "examples": [
+                    "ㅏ/ㅗ → -아지다 | other vowels → -어지다 | -하다 → -해지다",
+                    "Irregulars: 춥다 → 추워지다 (ㅂ) | 빨갛다 → 빨개지다 (ㅎ) | 다르다 → 달라지다 (르) | 있다 → 생기다!",
+                    "날씨가 따뜻해지고 길이 넓어졌어요."
+                  ]
+                },
+                {
+                  "rule": "Verb + -게 되다 ('ended up doing / came to do...')",
+                  "examples": [
+                    "Attaches directly to Action Verb stems (no vowel/consonant mutations). Past: -게 되었어요 / Future: -게 될 거예요.",
+                    "한국에 와서 매운 김치를 먹게 되었어요."
+                  ]
+                },
+                {
+                  "rule": "Verb + -(으)려면 ('If you intend/want to Verb...')",
+                  "examples": [
+                    "Consonant → -으려면 | Vowel/ㄹ → -려면 | ㅅ-irreg: 낫다 → 나으려면 | ㄷ-irreg: 걷다 → 걸으려면",
+                    "Pairs with -아야/어야 해요, -(으)세요, or -는 게 좋아요: 장학금을 받으려면 성적이 우수해야 해요."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "2. Resolutions & Decisions (결심/결정 · Weeks 11 & 12)",
+              "kind": "grammar",
+              "meaning": "Sequencing thoroughly completed actions, stating decisions/appointments, and evaluating how an action feels.",
+              "rules": [
+                {
+                  "rule": "Verb + -고 나서 ('after thoroughly finishing...')",
+                  "examples": [
+                    "Attaches directly to verb stem — NO irregular mutations (살고 나서, 듣고 나서, 돕고 나서, 낫고 나서).",
+                    "부동산에서 집을 보고 나서 결정하세요."
+                  ]
+                },
+                {
+                  "rule": "Verb + -기로 하다 ('decided / promised to...')",
+                  "examples": [
+                    "Attaches directly to verb stem. Past -기로 했어요 is standard for set plans/appointments.",
+                    "주말에 친구와 영화관에서 만나기로 했어요."
+                  ]
+                },
+                {
+                  "rule": "Verb + -기 + 형용사 ('It is Adjective to Verb')",
+                  "examples": [
+                    "Nominalizes an action to describe ease, comfort, or feeling (쉽다, 어렵다, 편리하다, 외롭다, 힘들다).",
+                    "역에서 가까워서 회사를 찾기 쉬워요."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "3. Conjectures & Softened Opinions (추측 · Weeks 13 & 14)",
+              "kind": "grammar",
+              "meaning": "Expressing observation-based guesses and polite opinions across Adjectives, Verbs (Past/Present/Future), and Nouns.",
+              "rules": [
+                {
+                  "rule": "Adjective Conjectures: -(으)ㄴ 것 같다 (Present) / -(으)ㄹ 것 같다 (Future)",
+                  "examples": [
+                    "Present: 작은 것 같다, 싼 것 같다, 추운 것 같다 (ㅂ-irreg), 맛있는 것 같다 (-있다/-없다 takes -는!)",
+                    "Future: 내일은 날씨가 아주 맑을 것 같아요. / 시험이 어려울 것 같아요."
+                  ]
+                },
+                {
+                  "rule": "Verb Conjectures: -(으)ㄴ (Past) / -는 (Present) / -(으)ㄹ (Future) 것 같다",
+                  "examples": [
+                    "Past (어제): 어젯밤에 비가 온 것 같아요. (ㄹ-drop: 살다 → 산 것 같다)",
+                    "Present (지금/요즘): 민수 씨는 지금 운동을 하는 것 같아요. (ㄹ-drop: 사는 것 같다)",
+                    "Future (내일/곧): 내일 일이 있어서 파티에 못 갈 것 같아요."
+                  ]
+                },
+                {
+                  "rule": "Noun Conjecture: Noun + -인 것 같다",
+                  "examples": [
+                    "Attaches directly regardless of batchim; often pairs with 아마.",
+                    "백화점에 사람이 많은 걸 보니 아마 세일인 것 같아요."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "4. High-Yield Final Exam Traps (기말고사 핵심 함정 5가지)",
+              "kind": "grammar",
+              "meaning": "Final exams deliberately test boundary confusions between similar patterns. Review these 5 traps before test day!",
+              "rules": [
+                {
+                  "rule": "Trap 1: Adjective (-아/어/해지다) vs. Action Verb (-게 되다)",
+                  "examples": [
+                    "❌ 날씨가 덥게 되었어요 → ✅ 날씨가 더워졌어요 (덥다 = Adjective)",
+                    "❌ 김치를 많이 먹어졌어요 → ✅ 김치를 많이 먹게 되었어요 (먹다 = Action Verb)"
+                  ]
+                },
+                {
+                  "rule": "Trap 2: Deliberate Voluntary Action vs. Circumstantial -게 되다",
+                  "examples": [
+                    "Use -게 되다 for shifts caused by external circumstances/natural progression, NOT deliberate salon/personal choices.",
+                    "❌ 염색도 밝게 하게 되었어요 → ✅ 염색도 밝게 했어요."
+                  ]
+                },
+                {
+                  "rule": "Trap 3: Time Adverb & Conjecture Tense Alignment",
+                  "examples": [
+                    "어제 / 예전에 → Verb -(으)ㄴ 것 같다 (어제 비가 온 것 같아요)",
+                    "지금 / 요즘 → Verb -는 것 같다 (요즘 공부를 하는 것 같아요 — NOT 할 거 같아요!)",
+                    "내일 / 곧 → -(으)ㄹ 것 같다 (내일 맑을 것 같아요 — NOT 맑은 것 같아요!)"
+                  ]
+                },
+                {
+                  "rule": "Trap 4: Transitive 끝내다 (을/를) vs. Intransitive 끝나다 (이/가)",
+                  "examples": [
+                    "❌ 오늘 수업이 끝내고 나서 → ✅ 오늘 수업이 끝나고 나서 (or 수업을 끝내고 나서)"
+                  ]
+                },
+                {
+                  "rule": "Trap 5: Sequential -기 전에 vs. -(으)ㄴ 후에",
+                  "examples": [
+                    "Before: ALWAYS Verb + -기 전에 (식사하기 전에, 영화를 보기 전에 — NEVER 본 전에!)",
+                    "After: ALWAYS Verb + -(으)ㄴ 후에 (수업을 들은 후에, 운동한 후에 — NEVER 듣기 후에 / 운동하는 후에!)"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "5. Active Recall Final Exam Drills (실전 핵심 정리 문장)",
+              "kind": "sentences",
+              "items": [
+                {
+                  "ko": "예전에는 방이 더러웠지만 청소해서 지금은 방이 깨끗해졌어요.",
+                  "en": "Before the room was dirty, but after cleaning it has become clean. (Adj + -해지다)"
+                },
+                {
+                  "ko": "예전에는 운전을 못 했지만 면허를 따서 지금은 운전을 하게 되었어요.",
+                  "en": "Before I couldn't drive, but after getting my license I came to drive. (Verb + -게 되다)"
+                },
+                {
+                  "ko": "새 아파트를 구하려면 부동산에서 관리비와 시설을 꼼꼼하게 확인하세요.",
+                  "en": "If you want to find a new apartment, carefully check the maintenance fee and facilities at a real estate office."
+                },
+                {
+                  "ko": "선생님의 설명을 다 듣고 나서 질문을 하세요.",
+                  "en": "Please ask questions after listening to all of the teacher's explanation."
+                },
+                {
+                  "ko": "어제 땅이 젖은 것을 보니 어제 비가 온 것 같아요. 지금 창밖을 보니 비가 오는 것 같아요. 하늘이 흐려서 곧 비가 올 것 같아요.",
+                  "en": "Seeing the wet ground, it seems it rained yesterday (Past). Looking outside now, it's raining (Present). The sky is cloudy, so it will rain soon (Future)."
+                },
+                {
+                  "ko": "식사하기 전에 손을 씻어요. / 수업을 들은 후에 복습을 해요.",
+                  "en": "Wash your hands before eating (-기 전에). / Review after taking class (-(으)ㄴ 후에)."
+                }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          {
+            "term": "Adjective + -아/어/해지다\n(Weeks 9–10)",
+            "meaning": "Gradual state change ('to become...')",
+            "type": "Grammar",
+            "desc": "ADJECTIVES ONLY! ㅏ/ㅗ→-아지다, other→-어지다, 하다→-해지다.\nWatch: 춥다→추워지다, 빨갛다→빨개지다, 있다→생기다."
+          },
+          {
+            "term": "Verb + -게 되다\n(Weeks 9–10)",
+            "meaning": "Circumstantial/habit shift ('came to do...')",
+            "type": "Grammar",
+            "desc": "ACTION VERBS ONLY! No stem mutations. Don't use for deliberate personal choices like dyeing hair."
+          },
+          {
+            "term": "Verb + -(으)려면\n(Weeks 9–10)",
+            "meaning": "Goal + prerequisite ('If you want to...')",
+            "type": "Grammar",
+            "desc": "Consonant→-으려면, Vowel/ㄹ→-려면. Watch: 낫다→나으려면, 걷다→걸으려면.\nPairs with -아야/어야 해요 or -(으)세요."
+          },
+          {
+            "term": "Verb + -고 나서\n(Weeks 11–12)",
+            "meaning": "Thoroughly completed sequence ('after doing...')",
+            "type": "Grammar",
+            "desc": "Direct attachment — ZERO irregular mutations! Retains ㄹ, ㄷ, ㅂ, ㅅ (살고, 듣고, 돕고, 낫고 나서)."
+          },
+          {
+            "term": "Verb + -기로 하다\n(Weeks 11–12)",
+            "meaning": "Plans, promises, resolutions ('decided to...')",
+            "type": "Grammar",
+            "desc": "Direct attachment (보기로, 놀기로, 살기로). Standard past form for set plans: -기로 했어요."
+          },
+          {
+            "term": "Verb + -기 + 형용사\n(Weeks 11–12)",
+            "meaning": "Evaluating an action ('It is Adj to Verb')",
+            "type": "Grammar",
+            "desc": "Nominalizes verb + adjective (찾기 쉽다, 살기 편리하다, 혼자 지내기 외롭다, 내기 힘들다)."
+          },
+          {
+            "term": "Adj + -(으)ㄴ / -(으)ㄹ 것 같다\n(Weeks 13–14)",
+            "meaning": "Present / Future adjective conjecture",
+            "type": "Grammar",
+            "desc": "Present: -(으)ㄴ (있다/없다 → -는!). Future: -(으)ㄹ (내일 맑을 것 같아요, 맛있을 것 같아요 before tasting)."
+          },
+          {
+            "term": "Verb + -(으)ㄴ / -는 / -(으)ㄹ 것 같다\n(Weeks 13–14)",
+            "meaning": "Past / Present / Future verb conjecture",
+            "type": "Grammar",
+            "desc": "Past: 온 것 같아요 (ㄹ-drop: 산) | Pres: 오는 것 같아요 (사는) | Fut: 올 것 같아요 (살)."
+          },
+          {
+            "term": "Noun + -인 것 같다\n(Weeks 13–14)",
+            "meaning": "Identity/category conjecture ('seems to be N')",
+            "type": "Grammar",
+            "desc": "Direct attachment regardless of batchim (세일인, 유행인, 고양이인 것 같다). Pairs with 아마."
+          },
+          {
+            "term": "Verb + -기 전에\nvs. Verb + -(으)ㄴ 후에",
+            "meaning": "Before doing vs. After doing",
+            "type": "Grammar",
+            "desc": "EXAM TRAP: Always -기 전에 (식사하기 전에 — never 본 전에) and -(으)ㄴ 후에 (들은 후에, 운동한 후에 — never 듣기 후에!)."
+          },
+          {
+            "term": "Verb + -(으)ㄹ래요?",
+            "meaning": "Would you like to...? (Suggestion/Invitation)",
+            "type": "Grammar",
+            "desc": "Polite suggestion to a friend/peer: 내일 등산 갈래요? (가다 → 갈래요?)."
+          },
+          {
+            "term": "Trap 1: Adj vs. Verb\nState Change",
+            "meaning": "더워졌어요 (Adj) vs. 먹게 되었어요 (Verb)",
+            "type": "Expression",
+            "desc": "NEVER put -게 되다 on an adjective (❌ 덥게 되었어요) or -아/어지다 on a verb (❌ 먹어졌어요)!"
+          },
+          {
+            "term": "Trap 2: Deliberate Choice\nvs. -게 되다",
+            "meaning": "염색도 밝게 했어요 (NOT 하게 되었어요)",
+            "type": "Expression",
+            "desc": "Deliberately choosing to dye your hair at a salon takes normal past tense (-했어요), not circumstantial -게 되었어요."
+          },
+          {
+            "term": "Trap 3: Time Adverb\nTense Alignment",
+            "meaning": "어제(온) · 지금/요즘(하는) · 내일/곧(맑을/올)",
+            "type": "Expression",
+            "desc": "Always check time adverbs! 내일은 맑을 것 같아요 (not 맑은), 요즘 하는 것 같아요 (not 할)."
+          },
+          {
+            "term": "Trap 4: 끝내다 vs. 끝나다",
+            "meaning": "수업을 끝내고 vs. 수업이 끝나고",
+            "type": "Expression",
+            "desc": "Check the particle! Subject '이/가' requires intransitive 끝나다; object '을/를' requires transitive 끝내다."
+          },
+          {
+            "term": "체크무늬 원피스가 너무 커서\n교환하려고 해요.",
+            "meaning": "The plaid dress is too big, so I plan to exchange it.",
+            "type": "Expression",
+            "desc": "Conjecture summary: 원피스가 큰 것 같아요. 신상품이라서 교환이 될 것 같아요."
+          },
+          {
+            "term": "내일 등산 갈래요?\n— 좋아요. 내일 날씨가 맑을 것 같아요.",
+            "meaning": "Want to go hiking tomorrow? — Sure, the weather looks like it'll be clear.",
+            "type": "Expression",
+            "desc": "Combines suggestion -(으)ㄹ래요? with future weather conjecture -(으)ㄹ 것 같아요."
+          },
+          {
+            "term": "새 아파트를 구하려면 관리비와\n시설을 꼼꼼하게 확인하세요.",
+            "meaning": "To find a new apartment, carefully check the maintenance fee and facilities.",
+            "type": "Expression",
+            "desc": "Capstone synthesis combining Week 10 (-(으)려면) + Week 11 housing vocab!"
+          }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 중 올바른 문장을 고르세요.",
+            "qE": "Choose the grammatically correct sentence.",
+            "o": [
+              "영화를 본 전에 친구를 만났어요. (Incorrect — should be 보기 전에)",
+              "수업을 듣기 후에 복습을 했어요. (Incorrect — should be 들은 후에)",
+              "운동하는 후에 샤워를 했어요. (Incorrect — should be 운동한 후에)",
+              "식사하기 전에 손을 씻어요. (Wash your hands before having a meal.)"
+            ],
+            "a": 3,
+            "eK": "'동사 + -기 전에'가 바른 형태이므로 '식사하기 전에 손을 씻어요'가 정답이에요. (① 영화를 보기 전에, ② 수업을 들은 후에, ③ 운동한 후에)",
+            "eE": "Verbs take '-기 전에' (식사하기 전에) and '-(으)ㄴ 후에' (수업을 들은 후에, 운동한 후에). Only ④ is grammatically correct."
+          },
+          {
+            "qK": "다음 대화를 읽고 틀린 부분을 바르게 고친 것을 고르세요.\n가: 머리스타일이 예전하고 ⓐ 달라졌네요.\n나: 네, 머리를 짧게 ⓑ 잘랐거든요. 그리고 염색도 ⓒ 밝게 하게 되었어요.\n가: 정말 잘 어울려요. ⓓ 예뻐졌어요.\n나: 고마워요.",
+            "qE": "Read the dialogue and choose the correct revision for the unnatural expression.\nA: Your hairstyle ( ⓐ has changed ).\nB: Yes, ( ⓑ because I cut it short ). And I also ( ⓒ came to dye it brightly — unnatural ).\nA: It suits you well. ( ⓓ You've become pretty ).",
+            "o": [
+              "ⓐ 달라졌네요. → 달라지겠네요. (ⓐ is already correct)",
+              "ⓑ 잘랐거든요. → 자르거든요. (ⓑ is already correct)",
+              "ⓒ 밝게 하게 되었어요. → 밝게 했어요. (Fix deliberate choice from -게 되었어요 to active past)",
+              "ⓓ 예뻐졌어요. → 예쁘게 되었어요. (ⓓ is correct — 예쁘다 is an adjective)"
+            ],
+            "a": 2,
+            "eK": "'-게 되다'는 외부 상황이나 자연스러운 변화에 써요. 스스로 미용실에서 밝게 염색한 것은 의도적인 행동이므로 '밝게 했어요'로 고쳐야 해요.",
+            "eE": "'-게 되다' is for circumstantial/involuntary shifts. Choosing to dye one's hair brightly is a deliberate personal action, so it must be '밝게 했어요'."
+          },
+          {
+            "qK": "다음 글을 읽고 내용과 맞는 것을 고르세요.\n체크무늬 원피스를 샀는데 집에서 입어 보니까 너무 커요. 그래서 작은 사이즈로 교환하려고 해요. 신상품이라서 교환이 될 것 같아요.",
+            "qE": "Read the passage and choose the matching statement.\nI bought a plaid dress, but when I tried it on at home it's too big. So I plan to exchange it for a smaller size. Since it's a new arrival, an exchange should be possible.",
+            "o": [
+              "원피스가 작은 것 같아요. (The dress seems small.)",
+              "원피스가 큰 것 같아요. (The dress seems big.)",
+              "원피스를 환불할 것 같아요. (Seems she will refund the dress.)",
+              "원피스를 교환하지 않을 것 같아요. (Seems she will not exchange it.)"
+            ],
+            "a": 1,
+            "eK": "'집에서 입어 보니까 너무 커요'라고 했으므로 형용사 현재 추측 '원피스가 큰 것 같아요'가 내용과 일치해요.",
+            "eE": "The text states it is too big ('너무 커요') and she plans to exchange (not refund) it. Thus '원피스가 큰 것 같아요' matches."
+          },
+          {
+            "qK": "다음 대화를 읽고 ( ⓐ )( ⓑ )에 들어갈 말을 고르세요.\n가: 내일 등산 ( ⓐ )?\n나: 좋아요. 내일 날씨가 ( ⓑ ).",
+            "qE": "Read the dialogue and choose the right words for (ⓐ) and (ⓑ).\nA: ( ⓐ Would you like to go ) hiking tomorrow?\nB: Sounds good. Tomorrow the weather ( ⓑ seems like it will be clear ).",
+            "o": [
+              "ⓐ 갈래요 ⓑ 맑은 것 같아요 (Invitation / Present conjecture)",
+              "ⓐ 갈래요 ⓑ 맑을 것 같아요 (Invitation / Future conjecture)",
+              "ⓐ 갔는데 ⓑ 맑은 것 같아요 (Past / Present)",
+              "ⓐ 갔는데 ⓑ 맑을 것 같아요 (Past / Future)"
+            ],
+            "a": 1,
+            "eK": "내일 함께 가자고 제안할 때는 '-(으)ㄹ래요?(갈래요?)', 내일 날씨에 대한 미래 추측은 '-(으)ㄹ 것 같아요(맑을 것 같아요)'가 맞아요.",
+            "eE": "Polite invitation uses '-(으)ㄹ래요?' (갈래요?), and predicting tomorrow's weather ('내일') requires future '-(으)ㄹ 것 같아요' (맑을 것 같아요)."
+          },
+          {
+            "qK": "[종합 진단 1] 다음 두 문장의 빈칸에 알맞은 변화 표현을 순서대로 고르세요.\n• 예전에는 방이 더러웠지만 청소해서 지금은 방이 (깨끗하다 → ).\n• 예전에는 운전을 못 했지만 면허를 따서 지금은 운전을 (하다 → ).",
+            "qE": "[Synthesis Drill 1] Choose the correct state-change forms for both blanks.\n• The room was dirty before, but after cleaning it has ( become clean ).\n• I couldn't drive before, but after getting my license I ( came to drive ).",
+            "o": [
+              "깨끗해졌어요 / 하게 되었어요 (Adj -해지다 / Verb -게 되다)",
+              "깨끗하게 되었어요 / 해졌어요 (Reversed categories)",
+              "깨끗아졌어요 / 하아졌어요 (Wrong conjugations)",
+              "깨끗해졌어요 / 해졌어요 (Used -해지다 for action verb)"
+            ],
+            "a": 0,
+            "eK": "'깨끗하다'는 형용사이므로 '깨끗해졌어요', '운전을 하다'는 동작 동사이므로 '하게 되었어요'를 써야 해요.",
+            "eE": "Adjectives take '-아/어/해지다' (깨끗해졌어요) while action verbs take '-게 되다' (하게 되었어요)."
+          },
+          {
+            "qK": "[종합 진단 2] 다음 목표와 조언을 '-(으)려면'을 사용해 바르게 연결한 문장을 고르세요.\n[목표] 새 아파트를 구하다  +  [조언] 부동산에서 관리비와 시설을 꼼꼼하게 확인하세요.",
+            "qE": "[Synthesis Drill 2] Combine the goal and advice using '-(으)려면'.\n[Goal] Find a new apartment + [Advice] Carefully check maintenance fees and facilities at a real estate agency.",
+            "o": [
+              "새 아파트를 구으려면 부동산에서 관리비와 시설을 꼼꼼하게 확인하세요. (Extra 으 on vowel stem)",
+              "새 아파트를 구하려면 부동산에서 관리비와 시설을 꼼꼼하게 확인하세요. (Correct vowel stem + -려면)",
+              "새 아파트를 구고 나서 부동산에서 관리비와 시설을 꼼꼼하게 확인하세요. (Wrong order — checking comes before signing)",
+              "새 아파트를 구기로 하면 부동산에서 관리비와 시설을 꼼꼼하게 확인하세요. (Incorrect pattern)"
+            ],
+            "a": 1,
+            "eK": "'구하다'는 받침이 없는 동사이므로 '-려면'을 붙여 '새 아파트를 구하려면'으로 연결해야 해요.",
+            "eE": "'구하다' ends in a vowel, so it attaches '-려면' directly → '새 아파트를 구하려면...'."
+          },
+          {
+            "qK": "[종합 진단 3] 다음 두 행동을 '-고 나서'로 바르게 연결한 문장을 고르세요.\n선생님의 설명을 다 듣다  →  질문을 하세요.",
+            "qE": "[Synthesis Drill 3] Connect the two sequential actions correctly using '-고 나서'.\nListen to all of the teacher's explanation → Ask questions.",
+            "o": [
+              "선생님의 설명을 다 들고 나서 질문을 하세요. (Incorrect ㄷ→ㄹ mutation)",
+              "선생님의 설명을 다 들으고 나서 질문을 하세요. (Incorrect ㄷ→ㄹ + 으)",
+              "선생님의 설명을 다 듣고 나서 질문을 하세요. (Correct — no irregular change before -고 나서)",
+              "선생님의 설명을 다 들기 나서 질문을 하세요. (Incorrect -기 나서)"
+            ],
+            "a": 2,
+            "eK": "'-고 나서'는 자음 'ㄱ'으로 시작해 ㄷ 불규칙이 적용되지 않으므로 '듣고 나서'가 맞아요.",
+            "eE": "'-고 나서' begins with consonant ㄱ, so ㄷ-irregular verbs do NOT mutate: 듣다 → 듣고 나서."
+          },
+          {
+            "qK": "[종합 진단 4] 시간 부사에 맞게 '비가 오다'의 추측 표현을 순서대로 바르게 짝지은 것을 고르세요.\n• 어제 땅이 젖은 것을 보니 어제 비가 ( ).\n• 지금 창밖을 보니 비가 ( ).\n• 하늘이 흐려서 곧 비가 ( ).",
+            "qE": "[Synthesis Drill 4] Match the exact Past / Present / Future conjecture forms of '비가 오다'.\n• Seeing wet ground, it rained yesterday ( ).\n• Looking outside now, it's raining ( ).\n• Cloudy sky, it will rain soon ( ).",
+            "o": [
+              "온 것 같아요 / 오는 것 같아요 / 올 것 같아요 (Past / Present / Future)",
+              "오는 것 같아요 / 온 것 같아요 / 올 것 같아요 (Present / Past / Future)",
+              "온 것 같아요 / 올 것 같아요 / 오는 것 같아요 (Past / Future / Present)",
+              "올 것 같아요 / 오는 것 같아요 / 온 것 같아요 (Future / Present / Past)"
+            ],
+            "a": 0,
+            "eK": "동사 추측은 과거(어제) '-(으)ㄴ 것 같아요(온)', 현재(지금) '-는 것 같아요(오는)', 미래(곧) '-(으)ㄹ 것 같아요(올)'로 시제를 맞춰요.",
+            "eE": "Verb conjectures align strictly with time adverbs: 어제 (Past) → 온 것 같아요, 지금 (Present) → 오는 것 같아요, 곧 (Future) → 올 것 같아요."
           }
         ]
       }
