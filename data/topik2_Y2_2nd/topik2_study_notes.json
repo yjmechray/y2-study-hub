@@ -80,7 +80,7 @@
             "kind": "writing",
             "items": [
               {
-                "title": "✍️ Q51 · 수미 씨에게 보내는 작별 인사 (Formal Letter — -(스)ㅂ니다체 필수!)",
+                "title": "Q51 · 수미 씨에게 보내는 작별 인사 (Formal Letter — -(스)ㅂ니다체 필수!)",
                 "context": "Moving to Hong Kong next month for a job at a desired company and leaving a farewell gift for Sumi.",
                 "model": "㉠ 홍콩으로 일을 하러 갑니다 (또는 하게 되었습니다)\n㉡ 선물이 수미 씨 마음에 들었으면 좋겠습니다 (또는 들기를 바랍니다)",
                 "patterns": [
@@ -90,7 +90,7 @@
                 ]
               },
               {
-                "title": "✍️ Q52 · 별빛이 지구에 도달하는 시간 (Expository — -(느)ㄴ다/다체 필수!)",
+                "title": "Q52 · 별빛이 지구에 도달하는 시간 (Expository — -(느)ㄴ다/다체 필수!)",
                 "context": "Because stars are far from Earth, light from even the closest star takes 400 million years; we see its past, and if it disappears, we only find out after a very long time.",
                 "model": "㉠ 4억 년 전의 모습을 보는 것이다 (또는 모습이다)\n㉡ 아주 오랜 시간이 지나야 알 수 있다 (또는 지난 후에야 알 수 있다)",
                 "patterns": [
@@ -370,7 +370,7 @@
             "kind": "writing",
             "items": [
               {
-                "title": "📊 자료 요약: 온라인 쇼핑 시장의 변화 (2014 → 2018)",
+                "title": "자료 요약: 온라인 쇼핑 시장의 변화 (2014 → 2018)",
                 "context": "• 전체 매출액: 46조 원(2014) → 92조 원(2018) [4년 만에 크게 증가]\n• 컴퓨터: 32조 원 → 39조 원 [소폭 증가] vs. 스마트폰: 14조 원 → 53조 원 [큰 폭으로 증가]\n• 변화 원인: ① 온라인으로 다양한 상품 구매 가능 ② 쇼핑 접근성(스마트폰 > 컴퓨터)",
                 "model": "온라인 쇼핑 시장의 변화에 대해 조사한 결과, 온라인 쇼핑 시장의 전체 매출액은 2014년에는 46조 원, 2018년에는 92조 원으로 4년 만에 크게 증가한 것으로 나타났다. 사용 기기에 따른 매출액은 컴퓨터의 경우 2014년에 32조 원, 2018년 39조 원으로 소폭 증가한 반면 스마트폰은 2014년에 14조 원, 2018년에 53조 원으로 매출액이 큰 폭으로 증가하였다. 이와 같이 온라인 쇼핑 시장이 변화한 원인은 온라인으로 다양한 상품 구매가 가능해졌고 스마트폰이 컴퓨터에 비해 쇼핑 접근성이 높아졌기 때문이다.",
                 "patterns": [
@@ -589,7 +589,7 @@
                 "title": "Q21–22 · 소방관 정신 건강과 인주시의 대책 (Firefighters' Mental Health)",
                 "summary": "Firefighters face horrific disaster scenes (끔찍한 상황, 재난 현장), endangering their mental health. Inju City stepped forward proactively with surveys, professional counselors (전문 상담사), psychological stability programs (심리 안정 프로그램), and budget funding (예산 확보).",
                 "answer": "Q21 ③ 발 벗고 나섰다 · Q22 ③ 인주시는 소방관 심리 안정 프로그램을 운영할 계획이다",
-                "tip": "Trap Check: The city secured funding to PREPARE the program—it has NOT finished all surveys (모두 마쳤다 ❌), nor have firefighters' difficulties been fully resolved (해소되었다 ❌)."
+                "tip": "Trap Check: The city secured funding to PREPARE the program—it has NOT finished all surveys (모두 마쳤다 [X]), nor have firefighters' difficulties been fully resolved (해소되었다 [X])."
               },
               {
                 "title": "Q23–24 · 돌아가신 아버지의 30년 된 일기장 (Father's 30-Year-Old Diary)",
@@ -804,7 +804,7 @@
                 "title": "① 한국 편의점의 해외 진출 전략 (빈칸 채우기)",
                 "summary": "Unlike supermarkets that adapt to local tastes (현지인의 취향에 맞추다), Korean convenience stores succeeded abroad by bringing authentic Korean store interiors and products straight to local consumers.",
                 "answer": "한국 편의점을 그대로 재현하는 (reproducing Korean convenience stores as they are)",
-                "tip": "Look for the contrast cue ('반대로 / exact opposite'): adapting locally ❌ → 그대로 재현하다 ✅."
+                "tip": "Look for the contrast cue ('반대로 / exact opposite'): adapting locally [X] → 그대로 재현하다 [O]."
               },
               {
                 "title": "② 이집트 피라미드 거석 운반 비법 (빈칸 채우기)",
@@ -893,7 +893,7 @@
             "kind": "writing",
             "items": [
               {
-                "title": "📊 자료 요약: 인주시의 가구 수 변화 (인주시 사회연구소, 2001 → 2021)",
+                "title": "자료 요약: 인주시의 가구 수 변화 (인주시 사회연구소, 2001 → 2021)",
                 "context": "• 전체 가구 수: 15만 가구(2001) → 21만 가구(2021) [1.4배 증가]\n• 인원수별 비율: 1인 가구 15%→30%(크게 증가) · 2~3인 45%→50%(증가) · 4인 이상 40%→20%(큰 폭으로 감소)\n• 원인: 20대 독립, 노인 가구 증가 | 전망: 2040년 1인 가구 43% 이상",
                 "model": "인주시 사회연구소에서 인주시의 가구 수 변화를 조사하였다. 조사 결과 인주시의 가구 수는 2001년에 15만 가구에서 2021년에는 21만 가구로, 1.4배 증가하였다. 이는 인원수별 가구의 비율이 1인 가구는 2001년에 15%에서 2021년에는 30%로 크게 증가하였고 2~3인 가구는 45%에서 50%로 증가한 반면, 4인 이상 가구는 40%에서 20%로 큰 폭으로 감소하였기 때문이다. 이러한 변화는 독립한 20대와 노인 가구 증가의 결과로 보인다. 2040년에는 1인 가구가 43% 이상이 될 전망이다.",
                 "patterns": [
