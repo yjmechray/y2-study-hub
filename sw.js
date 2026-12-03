@@ -1,5 +1,5 @@
 // Offline-First Service Worker for Y2 2nd Semester Study Hub
-const CACHE_NAME = "y2-study-hub-20261203071345";
+const CACHE_NAME = "y2-study-hub-20261203103101";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -26,6 +26,7 @@ const PRECACHE_URLS = [
   "./data/Precision_Measurement/Precision_Measurement_Midterms.json",
   "./data/Precision_Measurement/Precision_Measurement_Finals.json",
   "./engines/topik2-master.html",
+  "./data/topik2_Y2_2nd/topik2_study_notes.json",
   "./data/topik2_Y2_2nd/tab1_quiz_ox.json",
   "./data/topik2_Y2_2nd/tab2_quiz_vocab.json",
   "./data/topik2_Y2_2nd/tab3_lesson_vocab.json",

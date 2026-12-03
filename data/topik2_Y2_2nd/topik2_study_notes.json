@@ -1,0 +1,1003 @@
+{
+  "9주차 (제64회)": {
+    "1강": {
+      "theme": "제64회 기출 · 관용어·심정·신문기사 & 쓰기 51·52번",
+      "summary": {
+        "overview": "Analyzes past exam questions from the 64th TOPIK II Exam (제64회 기출문항): Reading Q21–22 (Navigation & Brain Memory), Q23–24 (Amusement Park Ticket Booth), Q27 (Space Tourism Headline), Writing Q51 & Q52 formulas, plus the Week 9 Lesson 1 synonym O/X review.",
+        "sections": [
+          {
+            "heading": "1. 읽기 기출 지문 핵심 분석 (Reading Passages Q21–24, Q27)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q21–22 · 내비게이션과 뇌 기억력 (Navigation & Brain Memory)",
+                "summary": "Navigation systems make finding destinations convenient, but the brain retains information longer when we search for it independently. Over-relying on digital devices gradually weakens cognitive ability.",
+                "answer": "Q21 ② 진땀을 흘려 (breaking into a cold sweat) · Q22 ③ 스스로 정보를 찾고 기억하려는 노력을 해야 한다",
+                "tip": "Contrast idioms carefully: 진땀을 흘리다 (panic/struggle) vs. 앞뒤를 재다 (calculate pros/cons) vs. 발목을 잡다 (hold back) vs. 귀를 기울이다 (listen closely)."
+              },
+              {
+                "title": "Q23–24 · 놀이공원 매표소 아르바이트 실수 (Amusement Park Ticket Booth)",
+                "summary": "A part-time worker accidentally overcharges a family for an extra ticket. Unable to contact them directly due to privacy policy, the worker leaves contact info with the card company and waits nervously all day until the customer calls back kindly at closing time.",
+                "answer": "Q23 ① 걱정스럽다 (anxious / worried)",
+                "tip": "Focus on the worker's state all day fearing the customer would be angry: 걱정스럽다 (worried), not 불만스럽다 (dissatisfied) or 후회스럽다 (regretful)."
+              },
+              {
+                "title": "Q27 · 신문 기사 제목: 민간 우주선 무사 귀환, 우주여행 시대 '성큼'",
+                "summary": "Safe return of a commercial spacecraft brings the era of space tourism rapidly closer.",
+                "answer": "③ 민간 우주선이 무사히 돌아오면서 우주여행의 가능성이 더욱 높아졌다",
+                "tip": "Decode headline keywords: 귀환 (safe return) + 성큼 (advancing in big strides → 가능성이 더욱 높아졌다)."
+              }
+            ]
+          },
+          {
+            "heading": "2. 핵심 관용어 · 심정 · 신문기사 어휘 해부 (Vocab & Idioms)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "진땀을 흘리다",
+                "en": "To break out in a cold sweat / struggle anxiously",
+                "note": "Q21 Answer: 길을 못 찾아 진땀을 흘려 본 적이 있는 사람"
+              },
+              {
+                "ko": "앞뒤를 재다",
+                "en": "To weigh pros and cons / calculate carefully",
+                "note": "Q21 Distractor idiom"
+              },
+              {
+                "ko": "발목을 잡다",
+                "en": "To hold someone back / obstruct progress",
+                "note": "Q21 Distractor idiom"
+              },
+              {
+                "ko": "귀를 기울이다",
+                "en": "To listen attentively / pay close attention",
+                "note": "Q21 Distractor idiom"
+              },
+              {
+                "ko": "걱정스럽다",
+                "en": "Anxious / worried",
+                "note": "Q23 Answer — worried all day about a mistake"
+              },
+              {
+                "ko": "불만스럽다 / 후회스럽다 / 당황스럽다",
+                "en": "Dissatisfied / Regretful / Flustered",
+                "note": "Q23 Emotion distractors (know the exact nuance of each -스럽다 adjective!)"
+              },
+              {
+                "ko": "무사 귀환",
+                "en": "Safe return",
+                "note": "Headline noun: 무사히 돌아오다"
+              },
+              {
+                "ko": "성큼",
+                "en": "With big strides / rapidly advancing",
+                "note": "Headline adverb: 우주여행 시대 '성큼' → 가능성이 높아지다"
+              }
+            ]
+          },
+          {
+            "heading": "3. 쓰기 51·52번 핵심 패턴 & 모범 답안 (Writing Q51 & Q52)",
+            "kind": "writing",
+            "items": [
+              {
+                "title": "✍️ Q51 · 수미 씨에게 보내는 작별 인사 (Formal Letter — -(스)ㅂ니다체 필수!)",
+                "context": "Moving to Hong Kong next month for a job at a desired company and leaving a farewell gift for Sumi.",
+                "model": "㉠ 홍콩으로 일을 하러 갑니다 (또는 하게 되었습니다)\n㉡ 선물이 수미 씨 마음에 들었으면 좋겠습니다 (또는 들기를 바랍니다)",
+                "patterns": [
+                  "Formal polite ending -(스)ㅂ니다 / -습니다 is mandatory in Q51 (avoid -어요).",
+                  "Purpose of going: Verb + -(으)러 갑니다 | Circumstantial change: Verb + -게 되었습니다.",
+                  "Expressing a warm wish for a gift: 마음에 들었으면 좋겠습니다 / 들기를 바랍니다."
+                ]
+              },
+              {
+                "title": "✍️ Q52 · 별빛이 지구에 도달하는 시간 (Expository — -(느)ㄴ다/다체 필수!)",
+                "context": "Because stars are far from Earth, light from even the closest star takes 400 million years; we see its past, and if it disappears, we only find out after a very long time.",
+                "model": "㉠ 4억 년 전의 모습을 보는 것이다 (또는 모습이다)\n㉡ 아주 오랜 시간이 지나야 알 수 있다 (또는 지난 후에야 알 수 있다)",
+                "patterns": [
+                  "Plain written style (-ㄴ/는다, -이다) is mandatory in Q52.",
+                  "Defining/explaining a fact: -는 것이다 / Noun + 이다.",
+                  "Necessary prerequisite condition ('only after passing'): Verb + -아야/어야 알 수 있다 / -(으)ㄴ 후에야 알 수 있다."
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "4. 주간 복습 유의어 O/X 정리 (Week 9 Lesson 1 Review Synonyms)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "나타내다 = 표현하다",
+                "en": "To express / indicate",
+                "note": "O (True synonym pair)"
+              },
+              {
+                "ko": "변화 = 변동",
+                "en": "Change / fluctuation",
+                "note": "O (True synonym pair)"
+              },
+              {
+                "ko": "노력하다 = 애쓰다",
+                "en": "To make an effort / strive hard",
+                "note": "O (True synonym pair)"
+              },
+              {
+                "ko": "눈에 띄다 = 두드러지다",
+                "en": "To stand out / be prominent",
+                "note": "O (True synonym pair)"
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "앞뒤를 재다",
+          "pos": "9주차 1강 읽기 Q21 · 관용어",
+          "meaningEn": "to weigh pros and cons / calculate carefully",
+          "partnerKo": "Q21 선택지 관용어 (정답은 '진땀을 흘리다')",
+          "explainEn": "Evaluating benefits and risks carefully before acting.",
+          "mem": "앞(front) + 뒤(back) + 재다(measure) = measure every angle"
+        },
+        {
+          "wordKo": "발목을 잡다",
+          "pos": "9주차 1강 읽기 Q21 · 관용어",
+          "meaningEn": "to hold someone back / hinder progress",
+          "partnerKo": "유의 표현: 방해하다, 발전을 막다",
+          "explainEn": "Literally grabbing someone's ankle so they cannot move forward.",
+          "mem": "발목(ankle) + 잡다(grab) = trip up / hold back"
+        },
+        {
+          "wordKo": "귀를 기울이다",
+          "pos": "9주차 1강 읽기 Q21 · 관용어",
+          "meaningEn": "to listen attentively / lend an ear",
+          "partnerKo": "유의 표현: 경청하다, 집중해서 듣다",
+          "explainEn": "Leaning one's ear toward someone to listen very carefully.",
+          "mem": "귀(ear) + 기울이다(lean/tilt) = lean in to listen"
+        },
+        {
+          "wordKo": "걱정스럽다",
+          "pos": "9주차 1강 읽기 Q23 정답 · 심정 형용사",
+          "meaningEn": "to be anxious / worried",
+          "partnerKo": "비교: 불만스럽다(dissatisfied), 후회스럽다(regretful), 당황스럽다(flustered)",
+          "explainEn": "Describes the part-time worker worrying all day after accidentally overcharging a customer.",
+          "mem": "걱정(worry) + -스럽다(-ful)"
+        },
+        {
+          "wordKo": "불만스럽다 / 후회스럽다",
+          "pos": "9주차 1강 읽기 Q23 · 심정 형용사",
+          "meaningEn": "dissatisfied / regretful",
+          "partnerKo": "불만(dissatisfaction) · 후회(regret) + -스럽다",
+          "explainEn": "Frequent TOPIK II Q23 emotion distractors—always check whether the speaker feels worry, regret, or dissatisfaction.",
+          "mem": "불만 = complaint/dissatisfaction | 후회 = regret"
+        },
+        {
+          "wordKo": "나타내다 = 표현하다",
+          "pos": "9주차 1강 복습 퀴즈 · 유의어 (O)",
+          "meaningEn": "to express / indicate / show",
+          "partnerKo": "유의어(O): 나타내다 = 표현하다",
+          "explainEn": "Both verbs convey showing or expressing thoughts, feelings, or data.",
+          "mem": "나타내다(reveal/show) = 표현하다(express)"
+        },
+        {
+          "wordKo": "변화 = 변동",
+          "pos": "9주차 1강 복습 퀴즈 · 유의어 (O)",
+          "meaningEn": "change / fluctuation / shift",
+          "partnerKo": "유의어(O): 변화 = 변동",
+          "explainEn": "Common in both reading passages and Q53 graph descriptions (가격 변동, 시장 변화).",
+          "mem": "변(變 change) + 화/동 = shift/fluctuation"
+        },
+        {
+          "wordKo": "노력하다 = 애쓰다",
+          "pos": "9주차 1강 복습 퀴즈 · 유의어 (O)",
+          "meaningEn": "to strive / make an effort",
+          "partnerKo": "유의어(O): 노력하다 = 애쓰다",
+          "explainEn": "Pure-Korean verb 애쓰다 equals Sino-Korean 노력하다.",
+          "mem": "애(effort/heart) + 쓰다(use) = 노력하다"
+        },
+        {
+          "wordKo": "눈에 띄다 = 두드러지다",
+          "pos": "9주차 1강 복습 퀴즈 · 유의어 (O)",
+          "meaningEn": "to stand out / be noticeable / prominent",
+          "partnerKo": "유의어(O): 눈에 띄다 = 두드러지다",
+          "explainEn": "High-frequency TOPIK II paraphrase for noticeable trends or features.",
+          "mem": "눈에 띄다(catch the eye) = 두드러지다(stand out sharply)"
+        },
+        {
+          "wordKo": "마음에 들었으면 좋겠습니다",
+          "pos": "9주차 1강 쓰기 Q51 · 필수 격식 표현",
+          "meaningEn": "I hope you like it (formal polite)",
+          "partnerKo": "대체 표현: 마음에 들기를 바랍니다",
+          "explainEn": "Standard polite closing when giving a gift in Q51 formal letters.",
+          "mem": "마음에 들다 + -었으면 좋겠습니다 (-습니다체 필수!)"
+        },
+        {
+          "wordKo": "-아야/어야 알 수 있다",
+          "pos": "9주차 1강 쓰기 Q52 · 필수 문형",
+          "meaningEn": "can only know after doing Verb",
+          "partnerKo": "예문: 아주 오랜 시간이 지나야 알 수 있다 (= 지난 후에야 알 수 있다)",
+          "explainEn": "Expresses a necessary condition before a result becomes possible in Q52 expository writing.",
+          "mem": "시간이 지나야(only after time passes) + 알 수 있다"
+        }
+      ],
+      "extraOX": [
+        {
+          "qKo": "1. 나타내다 = 표현하다",
+          "qEn": "나타내다 (to show/indicate) = 표현하다 (to express)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — '나타내다'와 '표현하다'는 생각·감정·현상을 겉으로 드러낸다는 뜻의 유의어입니다.",
+          "expEn": "True (O): Both verbs mean to express or indicate.",
+          "mem": "나타내다 = 표현하다 (O)"
+        },
+        {
+          "qKo": "2. 변화 = 변동",
+          "qEn": "변화 (change) = 변동 (fluctuation/change)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — '변화'와 '변동'은 상태나 수치가 달라진다는 뜻의 유의어입니다.",
+          "expEn": "True (O): Both nouns refer to change or fluctuation.",
+          "mem": "변화 = 변동 (O) — Q53 그래프 필수 어휘!"
+        },
+        {
+          "qKo": "3. 노력하다 = 애쓰다",
+          "qEn": "노력하다 (to make an effort) = 애쓰다 (to strive/try hard)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — '애쓰다'는 '노력하다'의 순우리말 유의어입니다.",
+          "expEn": "True (O): 애쓰다 is the native Korean synonym of 노력하다.",
+          "mem": "노력하다(한자어) = 애쓰다(고유어) (O)"
+        },
+        {
+          "qKo": "4. 눈에 띄다 = 두드러지다",
+          "qEn": "눈에 띄다 (to catch the eye) = 두드러지다 (to stand out prominently)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — 두 표현 모두 다른 것보다 유난히 잘 보인다는 뜻의 유의어입니다.",
+          "expEn": "True (O): Both mean to stand out noticeably.",
+          "mem": "눈에 띄다 = 두드러지다 (O)"
+        }
+      ]
+    },
+    "2강": {
+      "theme": "제64회 기출 · 병원 약값·가로/세로 저축·3D 문화재 & 쓰기 53번",
+      "summary": {
+        "overview": "Covers three 64th TOPIK II reading passages (Tiered Hospital Prescriptions, Vertical vs. Horizontal Saving, 3D Cultural Heritage Restoration), professor-highlighted antonym pairs, a complete Writing Q53 masterclass (Online Shopping Market), and Week 9 Lesson 2 synonym O/X review.",
+        "sections": [
+          {
+            "heading": "1. 읽기 기출 3지문 핵심 정리 (Reading Comprehension Passages)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "① 병원 규모별 약값 차등제 (Tiered Prescription Copayments — 빈칸 채우기)",
+                "summary": "To stop patients with minor colds from overcrowding large general hospitals (종합병원), the system charges higher prescription copayments at general hospitals and lower costs at neighborhood clinics (동네 의원).",
+                "answer": "환자가 약값을 조금 더 내게 (so that patients pay a little more for medication)",
+                "tip": "Link policy purpose to context: 가벼운 병(감기) + 종합병원 → 약값을 조금 더 내게 만들어 동네 의원 이용을 유도."
+              },
+              {
+                "title": "② 세로 저축 vs. 가로 저축 (Vertical vs. Horizontal Saving — 내용 일치)",
+                "summary": "Vertical saving (세로 저축) focuses money into one account for a single short-term lump-sum goal (목돈, 단기적). Horizontal saving (가로 저축) distributes funds across multiple accounts for diverse long-term goals like retirement (노후 준비, 장기적).",
+                "answer": "저축의 목적이 다양하면 가로 저축이 유용하다",
+                "tip": "Trap check: Don't confuse 세로 (1 goal, short-term, 집중) with 가로 (diverse goals, long-term, 분산, 노후 준비)!"
+              },
+              {
+                "title": "③ 3D 첨단 장비와 문화재 복원 (3D Cultural Heritage Restoration — 주제 찾기)",
+                "summary": "Cultural heritage restoration requires natural appearance, no secondary damage (손상), and identical precision (동일하게). 3D scanners and printers satisfy (충족하다) these prerequisites (요건), making restoration smoother and easier (수월하다).",
+                "answer": "첨단 장비 덕분에 문화재 복원이 수월해졌다",
+                "tip": "Paraphrase mapping: 3D 스캐너·프린터 = 첨단 장비 | 조건을 충족하여 정밀하고 안전하게 복원 = 복원이 수월해졌다."
+              }
+            ]
+          },
+          {
+            "heading": "2. 교수님 강조 어휘 · 반의어 짝꿍 (Key Vocabulary & Antonym Pairs)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "집중하다 ↔ 분산하다",
+                "en": "To concentrate / focus ↔ To disperse / distribute",
+                "note": "세로 저축(집중) vs. 가로 저축(분산)"
+              },
+              {
+                "ko": "단기적 ↔ 장기적",
+                "en": "Short-term ↔ Long-term",
+                "note": "단기적 목돈 마련 vs. 장기적 노후 준비"
+              },
+              {
+                "ko": "유리하다 ↔ 불리하다",
+                "en": "Advantageous / favorable ↔ Disadvantageous",
+                "note": "Frequent TOPIK II reading antonym pair"
+              },
+              {
+                "ko": "유용하다",
+                "en": "Useful / practical (= 쓸 수 있다 / 유익하다)",
+                "note": "목적이 다양하면 가로 저축이 유용하다"
+              },
+              {
+                "ko": "목돈",
+                "en": "Lump sum of money",
+                "note": "Large amount saved up for a car or house"
+              },
+              {
+                "ko": "문화재 / 복원하다",
+                "en": "Cultural heritage / To restore to original state",
+                "note": "문화재 복원 = restoring damaged historic assets"
+              },
+              {
+                "ko": "손상되다",
+                "en": "To get damaged / impaired",
+                "note": "2차 손상 없이 원형 그대로 복원"
+              },
+              {
+                "ko": "동일하다 (= 똑같다)",
+                "en": "Identical / exactly the same",
+                "note": "Also tested in the Week 9 Lesson 2 O/X quiz!"
+              },
+              {
+                "ko": "요건 (= 필요한 조건)",
+                "en": "Essential requirements / prerequisites",
+                "note": "결정적인 요건을 충족하다"
+              },
+              {
+                "ko": "충족하다",
+                "en": "To satisfy / fulfill 100% (= 충분히 만족하다)",
+                "note": "요건/조건을 충족하다"
+              },
+              {
+                "ko": "수월하다 (= 쉬워지다)",
+                "en": "To be smooth / easy / untroublesome",
+                "note": "첨단 장비 덕분에 복원이 수월해졌다"
+              },
+              {
+                "ko": "첨단 장비",
+                "en": "Cutting-edge / high-tech equipment",
+                "note": "Paraphrase for 3D scanners & 3D printers"
+              }
+            ]
+          },
+          {
+            "heading": "3. 쓰기 53번 마스터 공식 (온라인 쇼핑 시장의 변화)",
+            "kind": "writing",
+            "items": [
+              {
+                "title": "📊 자료 요약: 온라인 쇼핑 시장의 변화 (2014 → 2018)",
+                "context": "• 전체 매출액: 46조 원(2014) → 92조 원(2018) [4년 만에 크게 증가]\n• 컴퓨터: 32조 원 → 39조 원 [소폭 증가] vs. 스마트폰: 14조 원 → 53조 원 [큰 폭으로 증가]\n• 변화 원인: ① 온라인으로 다양한 상품 구매 가능 ② 쇼핑 접근성(스마트폰 > 컴퓨터)",
+                "model": "온라인 쇼핑 시장의 변화에 대해 조사한 결과, 온라인 쇼핑 시장의 전체 매출액은 2014년에는 46조 원, 2018년에는 92조 원으로 4년 만에 크게 증가한 것으로 나타났다. 사용 기기에 따른 매출액은 컴퓨터의 경우 2014년에 32조 원, 2018년 39조 원으로 소폭 증가한 반면 스마트폰은 2014년에 14조 원, 2018년에 53조 원으로 매출액이 큰 폭으로 증가하였다. 이와 같이 온라인 쇼핑 시장이 변화한 원인은 온라인으로 다양한 상품 구매가 가능해졌고 스마트폰이 컴퓨터에 비해 쇼핑 접근성이 높아졌기 때문이다.",
+                "patterns": [
+                  "Opening: [주제]에 대해 조사한 결과, ~ (으)로 크게 증가한 것으로 나타났다.",
+                  "Contrast: A의 경우 ~ 소폭 증가한 반면, B는 ~ 큰 폭으로(대폭) 증가하였다.",
+                  "Cause: 이와 같이 ~ 변화한 원인은 ~ (아/어)졌고 ~ (에 비해) ~ 높아졌기 때문이다."
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "4. 주간 복습 유의어 O/X 정리 (Week 9 Lesson 2 Review Synonyms)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "똑같다 = 동일하다",
+                "en": "Identical / exactly alike",
+                "note": "O (True synonym pair)"
+              },
+              {
+                "ko": "피하다 = 모면하다",
+                "en": "To avoid / evade / narrowly escape",
+                "note": "O (True synonym pair)"
+              },
+              {
+                "ko": "정리하다 = 치우다",
+                "en": "To clean up / tidy / organize",
+                "note": "O (True synonym pair)"
+              },
+              {
+                "ko": "자르다 = 끊다",
+                "en": "To cut / sever",
+                "note": "O (True synonym pair)"
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "집중하다 ↔ 분산하다",
+          "pos": "9주차 2강 읽기 · 핵심 반의어",
+          "meaningEn": "to concentrate/focus ↔ to disperse/distribute",
+          "partnerKo": "세로 저축(집중) ↔ 가로 저축(분산)",
+          "explainEn": "Essential contrast pair from the saving methods passage.",
+          "mem": "집중(focus into 1) ↔ 분산(spread across many)"
+        },
+        {
+          "wordKo": "단기적 ↔ 장기적",
+          "pos": "9주차 2강 읽기 · 핵심 반의어",
+          "meaningEn": "short-term ↔ long-term",
+          "partnerKo": "단기적(목돈 마련) ↔ 장기적(노후 준비)",
+          "explainEn": "Short-term vs. long-term planning contrast.",
+          "mem": "단(短 short) ↔ 장(長 long)"
+        },
+        {
+          "wordKo": "유리하다 ↔ 불리하다",
+          "pos": "9주차 2강 읽기 · 핵심 반의어",
+          "meaningEn": "advantageous ↔ disadvantageous",
+          "partnerKo": "유의어: 유용하다(useful/beneficial)",
+          "explainEn": "Very common in TOPIK II content-match options (유리하다 vs. 불리하다).",
+          "mem": "유(有 have advantage) ↔ 불(不 no advantage)"
+        },
+        {
+          "wordKo": "유용하다",
+          "pos": "9주차 2강 읽기 정답 키워드 · 형용사",
+          "meaningEn": "useful / practical / beneficial",
+          "partnerKo": "유의 표현: 쓸 수 있다, 유익하다",
+          "explainEn": "Appears in the correct answer: 저축의 목적이 다양하면 가로 저축이 유용하다.",
+          "mem": "유용(有用) = having good use"
+        },
+        {
+          "wordKo": "목돈",
+          "pos": "9주차 2강 읽기 · 경제 어휘",
+          "meaningEn": "a lump sum / large sum of money",
+          "partnerKo": "연어: 목돈을 마련하다 (to build up a lump sum)",
+          "explainEn": "A substantial sum saved for big purchases like a car or house.",
+          "mem": "목돈 = lump sum goal for 세로 저축"
+        },
+        {
+          "wordKo": "복원하다",
+          "pos": "9주차 2강 읽기 · 핵심 동사",
+          "meaningEn": "to restore (to original condition)",
+          "partnerKo": "연어: 문화재를 복원하다",
+          "explainEn": "Returning damaged cultural heritage back to its original form.",
+          "mem": "복(復 return) + 원(原 original)"
+        },
+        {
+          "wordKo": "손상되다",
+          "pos": "9주차 2강 읽기 · 핵심 동사",
+          "meaningEn": "to be damaged / impaired",
+          "partnerKo": "예문: 원본이 손상되지 않다 / 머릿결이 손상되다",
+          "explainEn": "Physical or structural damage (e.g., historic relics or hair from perms).",
+          "mem": "손(損 loss) + 상(傷 hurt) = damaged"
+        },
+        {
+          "wordKo": "요건 / 충족하다",
+          "pos": "9주차 2강 읽기 · 고급 한자어",
+          "meaningEn": "prerequisite requirement / to satisfy completely",
+          "partnerKo": "요건 = 필요한 조건 | 충족하다 = 충분히 만족하다",
+          "explainEn": "3D tech satisfies (충족하다) the exact requirements (요건) of heritage restoration.",
+          "mem": "요건을 충족하다 = 100% meet the requirements"
+        },
+        {
+          "wordKo": "수월하다 / 첨단 장비",
+          "pos": "9주차 2강 읽기 정답 키워드",
+          "meaningEn": "easy & smooth / cutting-edge equipment",
+          "partnerKo": "수월하다 = 쉬워지다 | 첨단 장비 = 3D 스캐너·프린터",
+          "explainEn": "Directly maps the passage to the main theme answer: 첨단 장비 덕분에 문화재 복원이 수월해졌다.",
+          "mem": "수월하다(smooth/easy) + 첨단(bleeding-edge tech)"
+        },
+        {
+          "wordKo": "소폭 증가한 반면",
+          "pos": "9주차 2강 쓰기 Q53 · 필수 대비 공식",
+          "meaningEn": "while increasing slightly, on the other hand...",
+          "partnerKo": "짝꿍: 큰 폭으로(대폭) 증가하였다",
+          "explainEn": "Core Q53 sentence frame contrasting a small rise (컴퓨터 32→39조) with a sharp surge (스마트폰 14→53조).",
+          "mem": "소폭(small margin) + -ㄴ 반면 ↔ 큰 폭으로(large margin)"
+        },
+        {
+          "wordKo": "똑같다 = 동일하다",
+          "pos": "9주차 2강 복습 퀴즈 · 유의어 (O)",
+          "meaningEn": "identical / exactly the same",
+          "partnerKo": "유의어(O): 똑같다 = 동일하다",
+          "explainEn": "Used in the 3D restoration passage (원본과 동일하게) and tested in the O/X review.",
+          "mem": "동(同 same) + 일(一 one) = 똑같다"
+        },
+        {
+          "wordKo": "피하다 = 모면하다",
+          "pos": "9주차 2강 복습 퀴즈 · 유의어 (O)",
+          "meaningEn": "to avoid / evade / escape",
+          "partnerKo": "유의어(O): 피하다 = 모면하다",
+          "explainEn": "모면하다 means avoiding or narrowly escaping danger, blame, or crisis.",
+          "mem": "위기를 모면하다 = 위기를 피하다"
+        },
+        {
+          "wordKo": "정리하다 = 치우다",
+          "pos": "9주차 2강 복습 퀴즈 · 유의어 (O)",
+          "meaningEn": "to tidy up / clean / put away",
+          "partnerKo": "유의어(O): 정리하다 = 치우다",
+          "explainEn": "Everyday synonym pair for tidying or clearing things up.",
+          "mem": "방을 정리하다 = 방을 치우다"
+        },
+        {
+          "wordKo": "자르다 = 끊다",
+          "pos": "9주차 2강 복습 퀴즈 · 유의어 (O)",
+          "meaningEn": "to cut / sever",
+          "partnerKo": "유의어(O): 자르다 = 끊다",
+          "explainEn": "Both express cutting or severing (a string, connection, habit).",
+          "mem": "줄을 자르다 = 줄을 끊다"
+        }
+      ],
+      "extraOX": [
+        {
+          "qKo": "1. 똑같다 = 동일하다",
+          "qEn": "똑같다 (exactly the same) = 동일하다 (identical)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — '똑같다'(고유어)와 '동일하다'(한자어)는 완전히 같다는 뜻의 유의어입니다.",
+          "expEn": "True (O): Both mean identical / exactly the same.",
+          "mem": "똑같다 = 동일하다 (O)"
+        },
+        {
+          "qKo": "2. 피하다 = 모면하다",
+          "qEn": "피하다 (to avoid) = 모면하다 (to evade/escape)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — '모면하다'는 위기나 곤란한 상황을 겨우 피한다는 뜻으로 '피하다'와 유의어입니다.",
+          "expEn": "True (O): 모면하다 means to evade or narrowly avoid a problem.",
+          "mem": "피하다 = 모면하다 (O)"
+        },
+        {
+          "qKo": "3. 정리하다 = 치우다",
+          "qEn": "정리하다 (to organize/tidy) = 치우다 (to clear/clean up)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — 어지러운 물건을 정돈한다는 뜻의 유의어 관계입니다.",
+          "expEn": "True (O): Both mean to tidy up or put away.",
+          "mem": "정리하다 = 치우다 (O)"
+        },
+        {
+          "qKo": "4. 자르다 = 끊다",
+          "qEn": "자르다 (to cut) = 끊다 (to sever/cut off)",
+          "o": [
+            "O (맞다)",
+            "X (틀리다)"
+          ],
+          "a": 0,
+          "expKo": "정답: O — 이어진 것을 나누거나 절단한다는 뜻의 유의어 관계입니다.",
+          "expEn": "True (O): Both verbs mean to cut or sever.",
+          "mem": "자르다 = 끊다 (O)"
+        }
+      ]
+    }
+  },
+  "10주차 (제83회)": {
+    "1강": {
+      "theme": "제83회 기출 · 소방관 심리지원·아버지 일기장 & 신문기사 Q25–27",
+      "summary": {
+        "overview": "Analyzes the 83rd TOPIK II Exam (제83회 기출문항) Reading Q21–27: Firefighters' Mental Health & Municipal Support (idioms + main idea trap checks), Father's 30-Year-Old Diary (emotions + content match), and three Newspaper Headlines (Q25–27).",
+        "sections": [
+          {
+            "heading": "1. 읽기 기출 지문 분석 (Q21–24)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q21–22 · 소방관 정신 건강과 인주시의 대책 (Firefighters' Mental Health)",
+                "summary": "Firefighters face horrific disaster scenes (끔찍한 상황, 재난 현장), endangering their mental health. Inju City stepped forward proactively with surveys, professional counselors (전문 상담사), psychological stability programs (심리 안정 프로그램), and budget funding (예산 확보).",
+                "answer": "Q21 ③ 발 벗고 나섰다 · Q22 ③ 인주시는 소방관 심리 안정 프로그램을 운영할 계획이다",
+                "tip": "Trap Check: The city secured funding to PREPARE the program—it has NOT finished all surveys (모두 마쳤다 ❌), nor have firefighters' difficulties been fully resolved (해소되었다 ❌)."
+              },
+              {
+                "title": "Q23–24 · 돌아가신 아버지의 30년 된 일기장 (Father's 30-Year-Old Diary)",
+                "summary": "While pulling down an old bag from a storage shelf (창고 선반), a 30-year-old yellowed diary (누렇게 변한 일기장) of the narrator's late father falls out, densely filled (빼곡히) with memories. Nearly bursting into tears (눈물이 왈칵 나올 뻔했다), the narrator looks up the noodle shop and bakery online to visit this weekend.",
+                "answer": "Q23 ① 반갑고 감격스럽다 · Q24 ④ 나는 아버지가 자주 가시던 빵집에 가 보려고 한다",
+                "tip": "Pay attention to '눈물이 왈칵 나올 뻔했다' (overwhelmingly moved/touched → 반갑고 감격스럽다) and the narrator's weekend plan (흔적을 찾아 빵집에 가 보려고 한다)."
+              }
+            ]
+          },
+          {
+            "heading": "2. 신문 기사 제목 해독 (Newspaper Headlines Q25–27)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "Q25 · 드라마 '진실' 인기 효과, 원작 베스트셀러 1위",
+                "summary": "Popularity of the drama 'Truth' boosted sales of its original novel (원작) to #1 bestseller.",
+                "answer": "① 드라마 '진실'이 인기를 얻으면서 원작이 판매량 1위를 차지했다",
+                "tip": "원작 = original book/work | 베스트셀러 1위 = 판매량 1위를 차지하다."
+              },
+              {
+                "title": "Q26 · 기습 폭우에 차량 '엉금엉금'...",
+                "summary": "A sudden heavy downpour caused cars to crawl slowly like turtles, jamming the morning commute.",
+                "answer": "③ 갑자기 많이 쏟아진 비로 차들이 천천히 운행하면서 출근길이 막혔다",
+                "tip": "기습 폭우 = 갑자기 많이 쏟아진 비 | 엉금엉금 = 거북이처럼 천천히 운행."
+              },
+              {
+                "title": "Q27 · 온라인 거래 사기 급증, 정부 대책 마련은 미흡",
+                "summary": "Online transaction scams surged sharply, while government countermeasures remain insufficient.",
+                "answer": "① 온라인 거래 사기가 늘었지만 정부의 대책 마련은 충분하지 않다",
+                "tip": "급증 = 갑자기 크게 늘어남 | 미흡하다 = 충분하지 않다 / 부족하다."
+              }
+            ]
+          },
+          {
+            "heading": "3. 핵심 관용어 · 부사 · 신문기사 어휘 해부 (Vocab & Idioms)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "발 벗고 나서다",
+                "en": "To roll up one's sleeves / step forward proactively",
+                "note": "Q21 Answer: 적극적으로 행동하다 (literally stepping out barefoot in eagerness)"
+              },
+              {
+                "ko": "등 떠밀다",
+                "en": "To push / force someone into doing something",
+                "note": "Q21 Distractor idiom (forcing someone else)"
+              },
+              {
+                "ko": "눈을 맞추다",
+                "en": "To make eye contact / reach mutual understanding",
+                "note": "Q21 Distractor idiom"
+              },
+              {
+                "ko": "손에 땀을 쥐다",
+                "en": "To be on the edge of one's seat (gripping suspense)",
+                "note": "Q21 Distractor idiom (tension/urgency)"
+              },
+              {
+                "ko": "예산 확보 / 해소되다",
+                "en": "Securing a budget / To be resolved or relieved",
+                "note": "Q22 Policy vocab & distractor trap"
+              },
+              {
+                "ko": "창고",
+                "en": "Storage room / warehouse",
+                "note": "Room for storing items not used daily"
+              },
+              {
+                "ko": "왈칵",
+                "en": "Suddenly bursting out all at once",
+                "note": "눈물이 왈칵 나올 뻔했다"
+              },
+              {
+                "ko": "누렇게 변하다",
+                "en": "To turn yellowish (with age)",
+                "note": "30-year-old paper turning yellow"
+              },
+              {
+                "ko": "빼곡히 (= 꼼꼼하게)",
+                "en": "Densely / packed tightly without gaps",
+                "note": "일기장에 빼곡히 적혀 있었다"
+              },
+              {
+                "ko": "흔적",
+                "en": "Traces / footsteps left behind",
+                "note": "아버지의 흔적을 따라가다"
+              },
+              {
+                "ko": "원작",
+                "en": "Original work / source novel",
+                "note": "Q25 Headline keyword"
+              },
+              {
+                "ko": "미흡하다 (= 부족하다)",
+                "en": "Inadequate / insufficient",
+                "note": "Q27 Headline keyword → 충분하지 않다"
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "등 떠밀다",
+          "pos": "10주차 1강 읽기 Q21 · 관용어",
+          "meaningEn": "to push / force someone else into a task",
+          "partnerKo": "비교: 발 벗고 나서다 (스스로 적극적으로 나서다)",
+          "explainEn": "Literally pushing someone's back to make them do something reluctantly.",
+          "mem": "등(back) + 떠밀다(shove) = push someone unwillingly"
+        },
+        {
+          "wordKo": "눈을 맞추다",
+          "pos": "10주차 1강 읽기 Q21 · 관용어",
+          "meaningEn": "to make eye contact / share mutual agreement",
+          "partnerKo": "문맥: 서로 마음을 맞추고 공감하다",
+          "explainEn": "Used for connecting empathetically or syncing up with someone.",
+          "mem": "눈(eyes) + 맞추다(align) = lock eyes / align hearts"
+        },
+        {
+          "wordKo": "손에 땀을 쥐다",
+          "pos": "10주차 1강 읽기 Q21 · 관용어",
+          "meaningEn": "to be on the edge of one's seat (suspenseful)",
+          "partnerKo": "비교: 진땀을 흘리다 (곤란해서 땀을 흘리다)",
+          "explainEn": "Clenching sweaty fists from thrilling tension or suspense (e.g., watching a tight sports match).",
+          "mem": "손(hand) + 땀(sweat) + 쥐다(clench) = white-knuckle suspense"
+        },
+        {
+          "wordKo": "예산 확보",
+          "pos": "10주차 1강 읽기 Q22 · 행정 어휘",
+          "meaningEn": "securing budget / funding",
+          "partnerKo": "문맥: 치료비 지원을 위한 예산 확보",
+          "explainEn": "Securing government or organizational funds for a planned project.",
+          "mem": "예산(budget) + 확보(secure)"
+        },
+        {
+          "wordKo": "해소되다",
+          "pos": "10주차 1강 읽기 Q22 함정 어휘 · 동사",
+          "meaningEn": "to be resolved / relieved / eliminated",
+          "partnerKo": "함정 체크: 아직 '해소되었다'가 아니라 '운영할 계획이다'!",
+          "explainEn": "Used when stress, conflict, or difficulty is completely lifted.",
+          "mem": "해(解 untie/solve) + 소(消 disappear) = stress/problem resolved"
+        },
+        {
+          "wordKo": "반갑고 감격스럽다",
+          "pos": "10주차 1강 읽기 Q23 정답 · 심정 형용사",
+          "meaningEn": "delighted and deeply moved / touched",
+          "partnerKo": "문맥: 돌아가신 아버지의 일기장을 발견해 눈물이 왈칵 나올 뻔했다",
+          "explainEn": "Describes overwhelming emotional warmth and gratitude upon a joyful surprise.",
+          "mem": "감격(deep emotion) + -스럽다"
+        },
+        {
+          "wordKo": "왈칵",
+          "pos": "10주차 1강 읽기 Q23 · 의태어/부사",
+          "meaningEn": "all of a sudden / bursting out at once",
+          "partnerKo": "연어: 눈물이 왈칵 쏟아지다 / 화가 왈칵 나다",
+          "explainEn": "Emotions or tears gushing out uncontrollably in an instant.",
+          "mem": "눈물이 왈칵! = instant flood of tears"
+        },
+        {
+          "wordKo": "빼곡히",
+          "pos": "10주차 1강 읽기 Q23–24 · 부사",
+          "meaningEn": "densely / packed closely without empty space",
+          "partnerKo": "유의 표현: 꼼꼼하게, 빈틈없이",
+          "explainEn": "Every page of the father's diary was densely filled with daily notes.",
+          "mem": "빼곡히 = tightly packed line by line"
+        },
+        {
+          "wordKo": "누렇게 변하다",
+          "pos": "10주차 1강 읽기 Q23–24 · 표현",
+          "meaningEn": "to turn yellow (from age)",
+          "partnerKo": "문맥: 30년 된 일기장 종이가 누렇게 변하다",
+          "explainEn": "Describes old paper or photographs yellowing over decades.",
+          "mem": "누렇다(yellowish) + 변하다(change)"
+        },
+        {
+          "wordKo": "흔적",
+          "pos": "10주차 1강 읽기 Q24 · 명사",
+          "meaningEn": "traces / footsteps / remains",
+          "partnerKo": "연어: 흔적을 찾다 / 흔적을 남기다",
+          "explainEn": "Remaining signs or memories of someone's past life.",
+          "mem": "아버지의 흔적 = father's footprints/memories"
+        },
+        {
+          "wordKo": "원작",
+          "pos": "10주차 1강 신문기사 Q25 · 명사",
+          "meaningEn": "original work / source novel",
+          "partnerKo": "문맥: 드라마 인기 효과로 원작 베스트셀러 1위",
+          "explainEn": "The original book or script on which a drama or film adaptation is based.",
+          "mem": "원(原 original) + 작(作 work)"
+        },
+        {
+          "wordKo": "창고",
+          "pos": "10주차 1강 읽기 Q23 · 명사",
+          "meaningEn": "storage room / warehouse",
+          "partnerKo": "문맥: 창고 선반에서 오래된 가방을 내리다",
+          "explainEn": "Space where rarely used belongings are stored.",
+          "mem": "창고 선반 = storage shelf"
+        }
+      ],
+      "extraOX": []
+    },
+    "2강": {
+      "theme": "제83회 기출 · 빈칸 4지문·지시어 내용일치 & 쓰기 53번 (인주시 가구 수)",
+      "summary": {
+        "overview": "Covers five 83rd TOPIK II reading questions (Korean Convenience Stores Overseas, Pyramid Stone Transport, Orange Basketballs, Impostor Syndrome, Infant Demonstratives) plus a complete Writing Q53 walkthrough on Inju City Household Changes (인주시의 가구 수 변화).",
+        "sections": [
+          {
+            "heading": "1. 읽기 기출 5지문 핵심 정리 (Blank-Fill & Content Match)",
+            "kind": "passages",
+            "items": [
+              {
+                "title": "① 한국 편의점의 해외 진출 전략 (빈칸 채우기)",
+                "summary": "Unlike supermarkets that adapt to local tastes (현지인의 취향에 맞추다), Korean convenience stores succeeded abroad by bringing authentic Korean store interiors and products straight to local consumers.",
+                "answer": "한국 편의점을 그대로 재현하는 (reproducing Korean convenience stores as they are)",
+                "tip": "Look for the contrast cue ('반대로 / exact opposite'): adapting locally ❌ → 그대로 재현하다 ✅."
+              },
+              {
+                "title": "② 이집트 피라미드 거석 운반 비법 (빈칸 채우기)",
+                "summary": "Ancient tomb murals (벽화) show workers pouring water in front of sleds. Keeping moisture (수분) in sand hardened the path and made dragging massive blocks much easier (수월하다).",
+                "answer": "적정량의 물을 뿌리는 (sprinkling an appropriate amount of water)",
+                "tip": "Key causal link: 모래에 수분 유지 → 단단해짐 → 운반이 수월함 = 적정량의 물을 뿌리다."
+              },
+              {
+                "title": "③ 프로 농구 경기의 주황색 공 (빈칸 채우기)",
+                "summary": "Because basketballs constantly bounce off wooden floors, a color that contrasts too sharply with wood causes visual strain to players and spectators—hence orange balls are mandated.",
+                "answer": "눈의 피로감을 줄이려는 (to reduce eye fatigue)",
+                "tip": "Eliminate traps like '잘 보이게 하려는'—the passage stresses matching the wood tone to prevent visual strain (눈의 피로감)."
+              },
+              {
+                "title": "④ 가면 증후군 (Impostor Syndrome — 빈칸 채우기)",
+                "summary": "Socially successful people with impostor syndrome (가면 증후군) fear their 'mask' will be exposed and suffer despite great results, often due to lacking parental praise or excessive humility pressure.",
+                "answer": "자신의 능력을 의심하면서 (while doubting one's own abilities)",
+                "tip": "Core definition of 가면 증후군: real talent isn't trusted → 자신의 능력을 의심하다."
+              },
+              {
+                "title": "⑤ 아기의 지시어 습득 (Demonstratives in Infants — 내용 일치)",
+                "summary": "After 'Mom' (엄마), demonstratives (지시어, like '이것') are learned early (12–18 months). Because demonstratives point to objects in real time, speaker and listener must share the situation (상황을 공유하다).",
+                "answer": "지시어는 상대방과 상황을 공유해야 의미를 전달할 수 있다",
+                "tip": "Distinguish 습득하다 (acquire/master: 배워서 알게 되다) vs. 학습하다 (study/learn: 배우다). Also note '엄마' comes BEFORE 지시어!"
+              }
+            ]
+          },
+          {
+            "heading": "2. 핵심 어휘 · 유사어 비교 해부 (Key Vocabulary & Distinctions)",
+            "kind": "vocab",
+            "items": [
+              {
+                "ko": "현지인의 취향에 맞추다",
+                "en": "To adapt to local residents' tastes",
+                "note": "Typical localization strategy contrasted with 그대로 재현하다"
+              },
+              {
+                "ko": "재현하다",
+                "en": "To reproduce / recreate faithfully",
+                "note": "인테리어에서 상품까지 한국 편의점을 그대로 재현하다"
+              },
+              {
+                "ko": "수분 / 적정량",
+                "en": "Moisture / An optimal (appropriate) amount",
+                "note": "모래에 적정량의 물을 뿌려 수분을 유지하다"
+              },
+              {
+                "ko": "벽화",
+                "en": "Wall mural / tomb painting",
+                "note": "고대 이집트 무덤 벽화"
+              },
+              {
+                "ko": "수월하다",
+                "en": "Smooth / easy (= 쉬워지다)",
+                "note": "Appeared in BOTH Week 9 L2 & Week 10 L2!"
+              },
+              {
+                "ko": "눈의 피로감",
+                "en": "Eye fatigue / visual strain",
+                "note": "눈의 피로감을 줄이다 (to reduce eye fatigue)"
+              },
+              {
+                "ko": "가면 증후군",
+                "en": "Impostor syndrome",
+                "note": "가면(mask) + 증후군(syndrome)"
+              },
+              {
+                "ko": "지시어",
+                "en": "Demonstrative word (this/that: 이것, 저것)",
+                "note": "Requires sharing the context (상황을 공유하다)"
+              },
+              {
+                "ko": "상황을 공유하다",
+                "en": "To share the context / situation",
+                "note": "상대방과 상황을 공유해야 의미를 전달할 수 있다"
+              },
+              {
+                "ko": "습득하다 vs. 학습하다",
+                "en": "To acquire/master vs. To study/learn",
+                "note": "Professor's key distinction: 습득 = 배워서 내 것으로 알게 되다 | 학습 = 배우다"
+              }
+            ]
+          },
+          {
+            "heading": "3. 쓰기 53번 마스터 공식 (인주시의 가구 수 변화)",
+            "kind": "writing",
+            "items": [
+              {
+                "title": "📊 자료 요약: 인주시의 가구 수 변화 (인주시 사회연구소, 2001 → 2021)",
+                "context": "• 전체 가구 수: 15만 가구(2001) → 21만 가구(2021) [1.4배 증가]\n• 인원수별 비율: 1인 가구 15%→30%(크게 증가) · 2~3인 45%→50%(증가) · 4인 이상 40%→20%(큰 폭으로 감소)\n• 원인: 20대 독립, 노인 가구 증가 | 전망: 2040년 1인 가구 43% 이상",
+                "model": "인주시 사회연구소에서 인주시의 가구 수 변화를 조사하였다. 조사 결과 인주시의 가구 수는 2001년에 15만 가구에서 2021년에는 21만 가구로, 1.4배 증가하였다. 이는 인원수별 가구의 비율이 1인 가구는 2001년에 15%에서 2021년에는 30%로 크게 증가하였고 2~3인 가구는 45%에서 50%로 증가한 반면, 4인 이상 가구는 40%에서 20%로 큰 폭으로 감소하였기 때문이다. 이러한 변화는 독립한 20대와 노인 가구 증가의 결과로 보인다. 2040년에는 1인 가구가 43% 이상이 될 전망이다.",
+                "patterns": [
+                  "Survey Intro: [기관]에서 [주제]를 조사하였다. 조사 결과 ~ (으)로, 1.4배 증가하였다.",
+                  "Breakdown Link: 이는 ~ 증가한 반면, ~ 큰 폭으로 감소하였기 때문이다.",
+                  "Cause: 이러한 변화는 [원인]의 결과로 보인다.",
+                  "Outlook / Projection: [연도]에는 ~ (으)ㄹ 전망이다."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "extraVocab": [
+        {
+          "wordKo": "현지인의 취향에 맞추다",
+          "pos": "10주차 2강 읽기 ① · 핵심 표현",
+          "meaningEn": "to cater to / match local tastes",
+          "partnerKo": "대조: 한국 편의점을 그대로 재현하다",
+          "explainEn": "Standard localization approach contrasted with authentic Korean replication.",
+          "mem": "현지인(locals) + 취향(taste/preference) + 맞추다"
+        },
+        {
+          "wordKo": "벽화 / 수분",
+          "pos": "10주차 2강 읽기 ② · 명사",
+          "meaningEn": "wall mural / moisture",
+          "partnerKo": "문맥: 고대 벽화에 모래의 수분을 유지하는 모습이 그려져 있다",
+          "explainEn": "Key nouns from the ancient Egyptian pyramid stone transport passage.",
+          "mem": "벽(wall) + 화(畫 painting) | 수(水 water) + 분(content)"
+        },
+        {
+          "wordKo": "눈의 피로감",
+          "pos": "10주차 2강 읽기 ③ 정답 키워드",
+          "meaningEn": "eye fatigue / visual strain",
+          "partnerKo": "연어: 눈의 피로감을 줄이다",
+          "explainEn": "Explains why orange basketballs match wooden courts.",
+          "mem": "피로(fatigue) + 감(feeling) = feeling of eye strain"
+        },
+        {
+          "wordKo": "가면 증후군",
+          "pos": "10주차 2강 읽기 ④ · 심리 용어",
+          "meaningEn": "impostor syndrome",
+          "partnerKo": "핵심 문구: 자신의 능력을 의심하면서",
+          "explainEn": "Believing one's success is undeserved and fearing one's 'mask' will be uncovered.",
+          "mem": "가면(mask) + 증후군(syndrome)"
+        },
+        {
+          "wordKo": "지시어",
+          "pos": "10주차 2강 읽기 ⑤ · 언어학 어휘",
+          "meaningEn": "demonstrative (this / that: 이것, 저것)",
+          "partnerKo": "조건: 상대방과 상황을 공유해야 의미를 전달할 수 있다",
+          "explainEn": "Pointing words infants acquire around 12–18 months right after '엄마'.",
+          "mem": "지시(pointing) + 어(word)"
+        },
+        {
+          "wordKo": "상황을 공유하다",
+          "pos": "10주차 2강 읽기 ⑤ 정답 키워드",
+          "meaningEn": "to share a situation / context",
+          "partnerKo": "문맥: 상대방과 상황을 공유하다",
+          "explainEn": "Prerequisite for demonstratives ('this', 'that') to carry clear meaning.",
+          "mem": "공유(共有) = share together"
+        },
+        {
+          "wordKo": "습득하다 vs. 학습하다",
+          "pos": "10주차 2강 읽기 ⑤ · 교수님 강조 비교",
+          "meaningEn": "to acquire/master vs. to study/learn",
+          "partnerKo": "습득하다 = 배워서 알게 되다 | 학습하다 = 배우다",
+          "explainEn": "Professor Oh highlighted this distinction: infants acquire (습득) language naturally, students study (학습).",
+          "mem": "습득(得 obtain/master) vs. 학습(study)"
+        },
+        {
+          "wordKo": "이는 ~ 때문이다",
+          "pos": "10주차 2강 쓰기 Q53 · 연결 공식",
+          "meaningEn": "This is because...",
+          "partnerKo": "전체 추세를 세부 항목으로 설명할 때 필수 연결어",
+          "explainEn": "Links the overall graph change (1.4배 증가) cleanly to the detailed breakdown.",
+          "mem": "이는(this) + [세부 이유] + 때문이다"
+        },
+        {
+          "wordKo": "큰 폭으로 감소하였다",
+          "pos": "10주차 2강 쓰기 Q53 · 하락 공식",
+          "meaningEn": "decreased by a large margin",
+          "partnerKo": "반의 공식: 큰 폭으로(대폭) 증가하였다 / 소폭 증가하였다",
+          "explainEn": "Describes sharp drops like 4+ person households falling from 40% to 20%.",
+          "mem": "40% → 20% (반토막) = 큰 폭으로 감소하였다"
+        },
+        {
+          "wordKo": "~의 결과로 보인다",
+          "pos": "10주차 2강 쓰기 Q53 · 원인 공식",
+          "meaningEn": "appears to be the result of...",
+          "partnerKo": "예문: 독립한 20대와 노인 가구 증가의 결과로 보인다",
+          "explainEn": "Polite, academic way to present survey causes in Q53.",
+          "mem": "[명사 원인] + 의 결과로 보인다"
+        },
+        {
+          "wordKo": "~(으)ㄹ 전망이다",
+          "pos": "10주차 2강 쓰기 Q53 · 전망 공식",
+          "meaningEn": "is projected / expected to...",
+          "partnerKo": "예문: 2040년에는 1인 가구가 43% 이상이 될 전망이다",
+          "explainEn": "Standard closing sentence formula whenever a Q53 prompt includes a '전망' (outlook) bullet!",
+          "mem": "전망(projection) → -(으)ㄹ 전망이다"
+        }
+      ],
+      "extraOX": []
+    }
+  }
+}
