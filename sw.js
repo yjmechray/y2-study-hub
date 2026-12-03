@@ -1,5 +1,5 @@
 // Offline-First Service Worker for Y2 2nd Semester Study Hub
-const CACHE_NAME = "y2-study-hub-20261201223059";
+const CACHE_NAME = "y2-study-hub-20261203064811";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -35,6 +35,7 @@ const PRECACHE_URLS = [
   "./data/korean_conv_data/korean_conv_data.json",
   "./engines/adv-korean-main.html",
   "./data/Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json",
+  "./data/Advanced_Korean_2nd_sem/Advance_Korean_Finals.json",
   "./data/maia_inbox.json"
 ];
 

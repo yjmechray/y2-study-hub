@@ -1,0 +1,607 @@
+{
+  "Advanced Korean 2": {
+    "Week 9": {
+      "Lesson 1": {
+        "theme": "상태의 변화 1 (Change of State 1) · 일/돈 & -아/어/해지다",
+        "summary": {
+          "overview": "Begins the theme \"Change of State 1\" (상태의 변화 1), focusing on Work & Money vocabulary (일/돈) and Grammar 1: Adjective + -아/어/해지다.",
+          "sections": [
+            {
+              "heading": "1. Work / Job Expressions (일 관련 어휘)",
+              "kind": "vocab",
+              "items": [
+                { "ko": "구인 광고를 보다", "en": "To look at job advertisements", "note": "Browsing job openings" },
+                { "ko": "일자리를 찾다", "en": "To look for / search for a job", "note": "Searching for employment opportunities" },
+                { "ko": "취직하다", "en": "To get a job / get employed", "note": "After submitting a resume and passing an interview" },
+                { "ko": "승진하다", "en": "To get promoted", "note": "Moving up from employee to manager/director" },
+                { "ko": "월급이 오르다", "en": "To get a pay raise / salary increase", "note": "Monthly salary goes up" },
+                { "ko": "사표를 내다", "en": "To submit a letter of resignation", "note": "Formally quitting a company" },
+                { "ko": "이직하다", "en": "To change jobs / switch companies", "note": "Moving to a different company" }
+              ]
+            },
+            {
+              "heading": "2. Money Expressions (돈 관련 어휘)",
+              "kind": "vocab",
+              "items": [
+                { "ko": "돈을 아끼다 (=절약하다)", "en": "To save / conserve money", "note": "Not spending recklessly; being frugal" },
+                { "ko": "돈을 모으다 (=저축하다 / 적금하다)", "en": "To save up money", "note": "Accumulating funds for a goal (e.g., car, house)" },
+                { "ko": "돈을 벌다", "en": "To earn / make money", "note": "Working and receiving a salary" },
+                { "ko": "돈을 낭비하다", "en": "To waste / squander money", "note": "Spending money carelessly" },
+                { "ko": "돈을 내다", "en": "To pay money", "note": "Paying for a meal, clothes, or bills" },
+                { "ko": "돈이 들다", "en": "To cost money", "note": "Used when an event requires expenses (wedding, moving)" }
+              ]
+            },
+            {
+              "heading": "3. Grammar 1 (문법 1): Adjective + -아/어/해지다",
+              "kind": "grammar",
+              "meaning": "Expresses a change of state or condition over time ('to become...', 'to get...', 'to turn into...'). Attaches to Adjectives (형용사).",
+              "rules": [
+                {
+                  "rule": "Stems ending in ㅏ, ㅗ → -아지다",
+                  "examples": [
+                    "맑다 → 맑아지다 (to clear up)",
+                    "좋다 → 좋아지다 (to improve / get better)",
+                    "싸다 → 싸지다 (to get cheaper)",
+                    "밝다 → 밝아지다 (to become bright)"
+                  ]
+                },
+                {
+                  "rule": "Stems ending in other vowels → -어지다",
+                  "examples": [
+                    "길다 → 길어지다 (to become long)",
+                    "나쁘다 → 나빠지다 (to get worse)",
+                    "다르다 → 달라지다 (to become different)",
+                    "춥다 (ㅂ-irregular) → 추워지다 (to get cold)",
+                    "부끄럽다 (ㅂ-irregular) → 부끄러워지다 (to become shy)"
+                  ]
+                },
+                {
+                  "rule": "Stems ending in -하다 → -해지다",
+                  "examples": [
+                    "날씬하다 → 날씬해지다 (to get slim)",
+                    "통통하다 → 통통해지다 (to become chubby)",
+                    "따뜻하다 → 따뜻해지다 (to become warm)",
+                    "조용하다 → 조용해지다 (to become quiet)",
+                    "깨끗하다 → 깨끗해지다 (to become clean)"
+                  ]
+                },
+                {
+                  "rule": "Special Irregular & Substitution Rules (Exam Watch!)",
+                  "examples": [
+                    "하얗다 (ㅎ-irregular) → 하얘지다 (to turn white/pale)",
+                    "있다 (cannot use 있어지다!) → 생기다 (to appear / come into existence)"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "4. Key Practice Sentences",
+              "kind": "sentences",
+              "items": [
+                { "ko": "한국 생활이 익숙해졌어요.", "en": "I have gotten used to Korean life." },
+                { "ko": "옷이 싸졌어요.", "en": "The clothes became cheaper." },
+                { "ko": "날씨가 흐려졌어요.", "en": "The weather became overcast/cloudy." },
+                { "ko": "남자가 날씬해졌어요.", "en": "The man became slim." },
+                { "ko": "날씨가 추워졌어요.", "en": "The weather became cold." },
+                { "ko": "길이 넓어졌어요.", "en": "The road became wide." },
+                { "ko": "방이 조용해졌어요.", "en": "The room became quiet." },
+                { "ko": "어떻게 하면 한국어 발음이 좋아져요? — 매일 연습하면 좋아질 거예요.", "en": "How can my Korean pronunciation improve? — If you practice every day, it will get better." }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          { "term": "구인 광고를 보다", "meaning": "To look at job advertisements", "type": "Vocabulary", "desc": "Work expression: checking job postings to find open positions." },
+          { "term": "일자리를 찾다", "meaning": "To look for / search for a job", "type": "Vocabulary", "desc": "Work expression: actively searching for a job." },
+          { "term": "취직하다", "meaning": "To get a job / get employed", "type": "Vocabulary", "desc": "Work expression: getting hired after submitting a resume and passing an interview." },
+          { "term": "승진하다", "meaning": "To get promoted", "type": "Vocabulary", "desc": "Work expression: moving up positions (e.g., employee → manager/director)." },
+          { "term": "월급이 오르다", "meaning": "To get a pay raise / salary increase", "type": "Vocabulary", "desc": "Work expression: monthly salary rises." },
+          { "term": "사표를 내다", "meaning": "To submit a letter of resignation", "type": "Vocabulary", "desc": "Work expression: formally resigning from a job." },
+          { "term": "이직하다", "meaning": "To change jobs / switch companies", "type": "Vocabulary", "desc": "Work expression: moving from one company to another." },
+          { "term": "돈을 아끼다\n(=절약하다)", "meaning": "To save / conserve money", "type": "Vocabulary", "desc": "Money expression: being frugal and not spending recklessly." },
+          { "term": "돈을 모으다\n(=저축하다 / 적금하다)", "meaning": "To save up money", "type": "Vocabulary", "desc": "Money expression: accumulating money toward a specific goal (a car, house, etc.)." },
+          { "term": "돈을 벌다", "meaning": "To earn / make money", "type": "Vocabulary", "desc": "Money expression: working and earning a salary." },
+          { "term": "돈을 낭비하다", "meaning": "To waste / squander money", "type": "Vocabulary", "desc": "Money expression: spending money carelessly on unnecessary things." },
+          { "term": "돈을 내다", "meaning": "To pay money", "type": "Vocabulary", "desc": "Money expression: paying at a restaurant, store, etc." },
+          { "term": "돈이 들다", "meaning": "To cost money", "type": "Vocabulary", "desc": "Money expression: used when an event requires expenses (e.g., marriage, moving)." },
+          { "term": "Adjective + -아/어/해지다", "meaning": "To become / get (Change of State)", "type": "Grammar", "desc": "Attaches to adjectives to show a gradual change in condition over time.\nㅏ/ㅗ → -아지다 | other vowels → -어지다 | -하다 → -해지다" },
+          { "term": "맑다 / 좋다 / 싸다 / 밝다\n→ -아지다", "meaning": "맑아지다, 좋아지다, 싸지다, 밝아지다", "type": "Grammar", "desc": "Adjective stems with ㅏ or ㅗ attach -아지다 (clear up, improve, get cheaper, brighten)." },
+          { "term": "다르다 → 달라지다\n나쁘다 → 나빠지다", "meaning": "To become different / get worse", "type": "Grammar", "desc": "르-irregular (다르다 → 달라지다) and ㅡ-drop (나쁘다 → 나빠지다) with -아/어지다." },
+          { "term": "춥다 → 추워지다\n부끄럽다 → 부끄러워지다", "meaning": "To get cold / become shy", "type": "Grammar", "desc": "ㅂ-irregular adjectives change ㅂ → 우 before -어지다." },
+          { "term": "날씬하다 / 조용하다 / 깨끗하다\n→ -해지다", "meaning": "날씬해지다, 조용해지다, 깨끗해지다", "type": "Grammar", "desc": "Adjectives ending in -하다 change to -해지다 (get slim, become quiet, become clean)." },
+          { "term": "하얗다 → 하얘지다", "meaning": "To turn white / pale", "type": "Grammar", "desc": "ㅎ-irregular adjective: ㅎ drops and combines to form 하얘지다." },
+          { "term": "있다 → 생기다", "meaning": "To appear / come into existence", "type": "Grammar", "desc": "SPECIAL RULE: Never say '있어지다'! Always substitute with 생기다 (e.g., 빌딩이 생겼어요)." },
+          { "term": "한국 생활이 익숙해졌어요.", "meaning": "I have gotten used to Korean life.", "type": "Expression", "desc": "익숙하다 (familiar) + -해지다 + past tense → 익숙해졌어요." }
+        ],
+        "quiz": [
+          {
+            "qK": "회사를 그만두기 위해 회사에 제출하는 행동과 가장 알맞은 어휘는 무엇이에요?",
+            "qE": "Which vocabulary expression matches submitting a resignation to quit a company?",
+            "o": [
+              "승진하다 (To get promoted)",
+              "취직하다 (To get employed)",
+              "사표를 내다 (To submit a letter of resignation)",
+              "구인 광고를 보다 (To look at job ads)"
+            ],
+            "a": 2,
+            "eK": "'사표를 내다'는 회사를 그만둘 때 사직서를 제출하는 표현이에요.",
+            "eE": "'사표를 내다' means submitting a formal letter of resignation when leaving a job."
+          },
+          {
+            "qK": "결혼을 하거나 이사를 할 때처럼 큰 비용이 필요할 때 사용하는 알맞은 표현은 무엇이에요?",
+            "qE": "Which money expression is used when an event like a wedding or moving requires expenses?",
+            "o": [
+              "돈이 들다 (To cost money)",
+              "돈을 벌다 (To earn money)",
+              "돈을 낭비하다 (To waste money)",
+              "돈을 아끼다 (To save/conserve money)"
+            ],
+            "a": 0,
+            "eK": "'돈이 들다'는 어떤 일에 비용이 많이 필요할 때 사용해요. (예: 이사를 하면 돈이 많이 들어요.)",
+            "eE": "'돈이 들다' means 'to cost money' and is used for events requiring expenses like weddings or moving."
+          },
+          {
+            "qK": "형용사 '-아/어/해지다'의 활용 중 틀린 것을 고르세요.",
+            "qE": "Choose the INCORRECT conjugation of Adjective + -아/어/해지다.",
+            "o": [
+              "춥다 → 추워지다 (To get cold)",
+              "하얗다 → 하얘지다 (To turn white/pale)",
+              "있다 → 있어지다 (To come into existence)",
+              "다르다 → 달라지다 (To become different)"
+            ],
+            "a": 2,
+            "eK": "'있다'는 '있어지다'로 쓸 수 없고, 대신 '생기다'를 사용해야 해요.",
+            "eE": "'있다' cannot conjugate to '있어지다'; you must substitute it with '생기다' (to appear/come into existence)."
+          },
+          {
+            "qK": "다음 ( )에 들어갈 가장 알맞은 말을 고르세요.\n가: 어떻게 하면 한국어 발음이 ( )?\n나: 매일 연습하면 좋아질 거예요.",
+            "qE": "Choose the best fit for the blank.\nA: How can my Korean pronunciation ( improve )?\nB: If you practice every day, it will get better.",
+            "o": [
+              "좋아져요 (gets better / improves)",
+              "좋어져요 (incorrect vowel harmony)",
+              "좋해져요 (incorrect -하다 form)",
+              "좋게 됐어요 (incorrect verb-only form)"
+            ],
+            "a": 0,
+            "eK": "'좋다'는 어간에 모음 'ㅗ'가 있으므로 '-아지다'와 결합하여 '좋아져요'가 돼요.",
+            "eE": "'좋다' contains the bright vowel 'ㅗ', so it takes '-아지다' → '좋아져요'."
+          },
+          {
+            "qK": "불필요하게 돈을 함부로 쓰지 않고 절약한다는 뜻의 표현은 무엇이에요?",
+            "qE": "Which expression means being frugal and conserving money without spending recklessly?",
+            "o": [
+              "돈을 낭비하다 (To waste money)",
+              "돈을 내다 (To pay money)",
+              "돈을 아끼다 (To save/conserve money)",
+              "월급이 오르다 (Salary increases)"
+            ],
+            "a": 2,
+            "eK": "'돈을 아끼다'는 '절약하다'와 같은 뜻으로, 돈을 함부로 쓰지 않고 아껴 쓰는 것을 말해요.",
+            "eE": "'돈을 아끼다' (= 절약하다) means conserving/saving money by being frugal."
+          },
+          {
+            "qK": "다음 중 문법적으로 바르게 연결된 문장을 고르세요.",
+            "qE": "Choose the grammatically correct sentence expressing a change of state.",
+            "o": [
+              "날씨가 갑자기 춥어졌어요. (Weather got cold — wrong irregular)",
+              "새로 이사한 방이 아주 조용해졌어요. (The room became very quiet)",
+              "겨울 옷이 봄보다 더 싸아졌어요. (Clothes got cheaper — extra 아)",
+              "한국 생활이 이제 익숙어졌어요. (Got used to Korean life — wrong -하다)"
+            ],
+            "a": 1,
+            "eK": "'조용하다'처럼 '-하다'로 끝나는 형용사는 '-해지다'로 바뀌어 '조용해졌어요'가 맞아요. (춥다→추워졌어요, 싸다→싸졌어요, 익숙하다→익숙해졌어요)",
+            "eE": "'-하다' adjectives conjugate to '-해지다' ('조용해졌어요'). The others should be 추워졌어요, 싸졌어요, and 익숙해졌어요."
+          }
+        ]
+      },
+      "Lesson 2": {
+        "theme": "상태의 변화 1 (Change of State 1) · -게 되다 & -(으)려면",
+        "summary": {
+          "overview": "Concludes \"Change of State 1\" (상태의 변화 1) by introducing Grammar 2: Verb + -게 되다 (changes in actions/habits/situations) and Grammar 3: Verb + -(으)려면 (goals & prerequisite conditions).",
+          "sections": [
+            {
+              "heading": "1. Grammar 2 (문법 2): Verb + -게 되다",
+              "kind": "grammar",
+              "meaning": "Expresses a change of state, habit, action, or situation over time due to external circumstances or natural progression ('ended up doing...', 'came to do...').",
+              "rules": [
+                {
+                  "rule": "Key Contrast: Adjectives vs. Verbs",
+                  "examples": [
+                    "Adjectives (형용사) → -아/어/해지다 (날씨가 추워지다, 방이 조용해지다)",
+                    "Verbs (동사) → -게 되다 (김치를 먹게 되다, 이직하게 되다)"
+                  ]
+                },
+                {
+                  "rule": "Direct Attachment (no consonant drops or vowel changes!)",
+                  "examples": [
+                    "먹다 → 먹게 되다 (came to eat)",
+                    "가다 → 가게 되다 (ended up going)",
+                    "돕다 → 돕게 되다 (came to help)",
+                    "끊다 → 끊게 되다 (came to quit)",
+                    "벌다 → 벌게 되다 (came to earn)",
+                    "이직하다 → 이직하게 되다 (ended up changing jobs)"
+                  ]
+                },
+                {
+                  "rule": "Past & Future Tense Forms",
+                  "examples": [
+                    "Past (-게 되었어요): 지방으로 이직하게 되었어요. / 이제는 아침밥을 먹게 되었어요.",
+                    "Future (-게 될 거예요): 결혼 후에는 돈을 아끼게 될 거예요. / 담배를 끊게 될 거예요."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "2. Grammar 3 (문법 3): Verb + -(으)려면",
+              "kind": "grammar",
+              "meaning": "Contraction of -(으)려고 하면. States a purpose, goal, or intention in clause 1 followed by the necessary condition or method in clause 2 ('If you want/intend to Verb, you must...').",
+              "rules": [
+                {
+                  "rule": "Consonant-final stem (받침 O) → -으려면",
+                  "examples": [
+                    "넣다 → 넣으려면",
+                    "읽다 → 읽으려면",
+                    "받다 → 받으려면"
+                  ]
+                },
+                {
+                  "rule": "Vowel-final or ㄹ-final stem (받침 X / ㄹ) → -려면",
+                  "examples": [
+                    "가다 → 가려면",
+                    "예매하다 → 예매하려면",
+                    "살다 → 살려면 (ㄹ stays unchanged!)",
+                    "벌다 → 벌려면 (ㄹ stays unchanged!)"
+                  ]
+                },
+                {
+                  "rule": "Irregular Verbs (불규칙)",
+                  "examples": [
+                    "ㄷ-irregular: 걷다 → 걸으려면",
+                    "ㅂ-irregular: 돕다 → 도우려면",
+                    "ㅅ-irregular: 낫다 → 나으려면 (ㅅ drops before vowel)"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          { "term": "Verb + -게 되다", "meaning": "To come to / end up doing (Verb Change)", "type": "Grammar", "desc": "Attaches directly to ANY verb stem (no irregular changes!) to show a change in action, habit, or situation." },
+          { "term": "Adjective vs. Verb\nChange of State", "meaning": "Adj → -아/어/해지다\nVerb → -게 되다", "type": "Grammar", "desc": "Core exam rule! Example: 날씨가 추워지다 (Adj) vs. 김치를 먹게 되다 (Verb)." },
+          { "term": "-게 되었어요\n(-게 됐어요)", "meaning": "Came to / ended up (Past change)", "type": "Grammar", "desc": "Completed change of habit/situation. Ex: 지방으로 이직하게 되었어요. / 이제는 아침밥을 먹게 되었어요." },
+          { "term": "-게 될 거예요", "meaning": "Will come to / will end up (Future)", "type": "Grammar", "desc": "Predicted future change. Ex: 결혼 후에는 돈을 아끼게 될 거예요." },
+          { "term": "담배를 끊다\n→ 담배를 끊게 되었어요", "meaning": "I came to quit smoking", "type": "Expression", "desc": "Attach -게 되다 directly to stem 끊-." },
+          { "term": "돈을 아끼다\n→ 돈을 아끼게 되었어요", "meaning": "I came to save money", "type": "Expression", "desc": "Never add ㄹ or -어 before -게 되다 (취직하게 되었어요, 배우게 되었어요)." },
+          { "term": "Verb + -(으)려면", "meaning": "If you intend to / want to Verb...", "type": "Grammar", "desc": "Contraction of -(으)려고 하면. Clause 1 = goal/intention; Clause 2 = required condition or method." },
+          { "term": "넣다 / 읽다 / 받다\n→ -으려면", "meaning": "넣으려면, 읽으려면, 받으려면", "type": "Grammar", "desc": "Consonant-final verb stems take -으려면 (NOT -을려면!)." },
+          { "term": "가다 / 사다 / 타다\n→ -려면", "meaning": "가려면, 사려면, 타려면", "type": "Grammar", "desc": "Vowel-final stems attach -려면 directly (NOT 살려면/탈려면!)." },
+          { "term": "살다 → 살려면\n벌다 → 벌려면", "meaning": "If you want to live / earn...", "type": "Grammar", "desc": "ㄹ-final stems attach -려면 directly while keeping ㄹ unchanged." },
+          { "term": "걷다 → 걸으려면", "meaning": "If you want to walk...", "type": "Grammar", "desc": "ㄷ-irregular verb: ㄷ changes to ㄹ before -으려면." },
+          { "term": "돕다 → 도우려면", "meaning": "If you want to help...", "type": "Grammar", "desc": "ㅂ-irregular verb: ㅂ changes to 우 before -려면." },
+          { "term": "낫다 → 나으려면", "meaning": "If you want to recover/heal...", "type": "Grammar", "desc": "ㅅ-irregular verb: ㅅ drops before -으려면 → 나으려면." },
+          { "term": "장학금을 받으려면\n성적이 우수해야 해요.", "meaning": "If you want to get a scholarship, your grades must be outstanding.", "type": "Expression", "desc": "Classic goal + prerequisite condition sentence using -(으)려면." }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 어휘를 보기와 같이 바르게 바꾼 것을 고르세요.\n(보기) 담배를 끊다 → 담배를 끊게 되었어요.",
+            "qE": "Select the option that correctly transforms the vocabulary following the example: 'To quit smoking → I came to quit smoking.'",
+            "o": [
+              "돈을 아끼다 → 돈을 아끼게 되었어요. (I came to save money)",
+              "회사에 취직하다 → 회사에 취직할게 되었어요. (Incorrect ㄹ added)",
+              "친구를 만나다 → 친구를 만날게 되었어요. (Incorrect ㄹ added)",
+              "한국어를 배우다 → 한국어를 배워게 되었어요. (Incorrect -어 added)"
+            ],
+            "a": 0,
+            "eK": "'-게 되다'는 동사 어간에 바로 붙어요. '아끼다 → 아끼게 되었어요'가 맞고, 나머지는 '취직하게 되었어요', '만나게 되었어요', '배우게 되었어요'가 올바른 형태예요.",
+            "eE": "'-게 되다' attaches directly to the verb stem ('아끼게 되었어요'). Do not insert ㄹ or -어 (should be 취직하게, 만나게, 배우게)."
+          },
+          {
+            "qK": "다음 문장을 변화를 나타내는 문장으로 바꾸세요. 올바른 것을 고르세요.\n예전: 김치를 안 먹다 / 지금: 김치를 먹다",
+            "qE": "Change into a sentence expressing a change of state.\nPast: Did not eat kimchi / Present: Eats kimchi.",
+            "o": [
+              "김치를 먹을 줄 알아요. (I know how to eat kimchi — ability)",
+              "김치를 먹어야 해요. (I have to eat kimchi — obligation)",
+              "김치를 먹어졌어요. (Incorrect: 먹다 is a verb, cannot use -어지다)",
+              "김치를 먹게 되었어요. (I came to eat kimchi — change of state)"
+            ],
+            "a": 3,
+            "eK": "'먹다'는 동사이므로 상태나 습관의 변화를 나타낼 때 '-게 되다'를 써서 '김치를 먹게 되었어요'라고 해야 해요.",
+            "eE": "Since '먹다' is a verb, express a change in habit using '-게 되다' → '김치를 먹게 되었어요'."
+          },
+          {
+            "qK": "다음 어휘를 보기와 같이 바르게 바꾼 것을 고르세요.\n(보기) 백화점에 가다 → 백화점에 가려면",
+            "qE": "Select the option that correctly transforms the phrase using -(으)려면.\nExample: 'To go to a department store → If you intend to go...'",
+            "o": [
+              "집을 사다 → 집을 살려면 (Incorrect: 사다 ends in a vowel → 사려면)",
+              "한국에 살다 → 한국에 살려면 (Correct: ㄹ-stem takes -려면 directly)",
+              "버스를 타다 → 버스를 탈려면 (Incorrect: 타다 ends in a vowel → 타려면)",
+              "한국어 책을 읽다 → 한국어 책을 읽을려면 (Incorrect: consonant stem → 읽으려면)"
+            ],
+            "a": 1,
+            "eK": "'살다'처럼 ㄹ 받침으로 끝나는 동사는 바로 '-려면'이 붙어 '살려면'이 돼요. (사다→사려면, 타다→타려면, 읽다→읽으려면)",
+            "eE": "Stems ending in ㄹ like '살다' attach '-려면' directly ('살려면'). Vowel stems take '-려면' (사려면, 타려면) and consonant stems take '-으려면' (읽으려면)."
+          },
+          {
+            "qK": "다음 두 문장을 바르게 연결한 것을 고르세요.\n장학금을 받다 + 성적이 우수해야 해요.",
+            "qE": "Choose the correct sentence connecting: 'To receive a scholarship' + 'Your grades must be outstanding.'",
+            "o": [
+              "장학금을 받으려면 성적이 우수해야 해요. (If you want to get a scholarship, grades must be outstanding)",
+              "장학금을 받으면 성적이 우수해야 해요. (Simple conditional -면)",
+              "장학금을 받지만 성적이 우수해야 해요. (Contrast -지만)",
+              "장학금을 받은 지 성적이 우수해야 해요. (Elapsed time -은 지)"
+            ],
+            "a": 0,
+            "eK": "앞 절의 목표·의도와 뒤 절의 필수 조건을 연결할 때 '-(으)려면'을 써요. '받다'는 받침이 있으므로 '받으려면'이 맞아요.",
+            "eE": "Use '-(으)려면' to connect an intended goal with its prerequisite condition. Since '받다' ends in a consonant, it becomes '받으려면'."
+          }
+        ]
+      }
+    },
+    "Week 10": {
+      "Lesson 1": {
+        "theme": "상태의 변화 2 (Change of State 2) · 문형 연습 1 & 2",
+        "summary": {
+          "overview": "Transitions into \"Change of State 2\" (상태의 변화 2) with Pattern Practice 1 & 2, applying -아/어/해지다 and -게 되다 to dialogues, habit changes, and '50 Years Ago vs. Now' comparisons.",
+          "sections": [
+            {
+              "heading": "1. Pattern Practice 1: Adjective + -아/어/해지다 (Dialogues)",
+              "kind": "sentences",
+              "items": [
+                { "ko": "머리스타일이 예전하고 달라졌네요.", "en": "Your hairstyle has changed compared to before. (다르다 → 달라지다)" },
+                { "ko": "모모 씨는 점점 예뻐지네요.", "en": "Momo, you are gradually becoming prettier. (예쁘다 → 예뻐지다)" },
+                { "ko": "얼굴이 빨개졌어요.", "en": "My face turned red / blushed. (빨갛다 ㅎ-irregular → 빨개지다)" },
+                { "ko": "회사 동료들하고 많이 친해졌겠어요.", "en": "You must have become very close with your colleagues. (친하다 → 친해지다)" },
+                { "ko": "점점 재미있어지고 있어요.", "en": "It is gradually becoming more fun. (재미있다 → 재미있어지다)" },
+                { "ko": "미리 씨 머리가 점점 짧아지네요.", "en": "Miri, your hair is gradually getting shorter. (짧다 → 짧아지다)" }
+              ]
+            },
+            {
+              "heading": "2. Comparative Description: 50 Years Ago vs. Now (50년 전과 지금)",
+              "kind": "vocab",
+              "items": [
+                { "ko": "산이 없어졌어요 / 강이 없어졌어요", "en": "Mountains disappeared / Rivers were covered over", "note": "없다 → 없어지다" },
+                { "ko": "차가 많아졌어요 / 사람이 많아졌어요", "en": "Cars became numerous / People increased", "note": "많다 → 많아지다" },
+                { "ko": "빌딩이 생겼어요 / 큰 건물들이 생겼어요", "en": "Buildings appeared / were built", "note": "있다 → 생기다 (never 있어지다!)" },
+                { "ko": "공기가 안 좋아졌어요", "en": "The air quality worsened", "note": "안 좋다 → 안 좋아지다" }
+              ]
+            },
+            {
+              "heading": "3. Pattern Practice 2: Verb + -게 되다 (Dialogues)",
+              "kind": "sentences",
+              "items": [
+                { "ko": "처음에는 잘 못 탔지만 많이 연습해서 지금은 잘 타게 됐어요.", "en": "At first I couldn't ski well, but after lots of practice I came to ski well now." },
+                { "ko": "올해 승진해서 예전보다 월급을 많이 받게 됐어요.", "en": "I got promoted this year, so I came to receive a higher salary than before." },
+                { "ko": "이렇게 점점 더러워지면 나중에는 이 물을 못 마시게 될 거예요.", "en": "If it keeps getting dirty like this, later we'll end up unable to drink this water." },
+                { "ko": "어떻게 서울에 살게 됐어요? — 서울에 있는 회사에 취직해서 이사 왔어요.", "en": "How did you end up living in Seoul? — I got a job at a company in Seoul and moved here." },
+                { "ko": "얼마 전에 시작해서 지금은 피아노를 조금 치게 됐어요.", "en": "I started a little while ago, so now I have come to play the piano a little." }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          { "term": "다르다 → 달라졌네요", "meaning": "Has become different / changed", "type": "Expression", "desc": "Ex: 머리스타일이 예전하고 달라졌네요. (Your hairstyle changed compared to before.)" },
+          { "term": "예쁘다 → 예뻐지네요", "meaning": "Gradually becoming prettier", "type": "Expression", "desc": "Ex: 모모 씨는 점점 예뻐지네요. (ㅡ drops before -어지다)." },
+          { "term": "빨갛다 → 빨개졌어요", "meaning": "Turned red / blushed", "type": "Grammar", "desc": "ㅎ-irregular adjective: 빨갛다 → 빨개지다. Ex: 얼굴이 빨개졌어요." },
+          { "term": "친하다 → 친해졌겠어요", "meaning": "Must have become close", "type": "Expression", "desc": "Ex: 회사 동료들하고 많이 친해졌겠어요." },
+          { "term": "재미있다 → 재미있어지고 있어요", "meaning": "Gradually becoming more fun", "type": "Expression", "desc": "Ex: 점점 재미있어지고 있어요. (-아/어지다 + -고 있다 progressive)." },
+          { "term": "짧다 → 짧아지네요", "meaning": "Is becoming shorter (observed)", "type": "Expression", "desc": "Ex: 미리 씨 머리가 점점 짧아지네요. (점점 pairs naturally with -아/어지다)." },
+          { "term": "없다 → 없어졌어요", "meaning": "Disappeared / is gone", "type": "Vocabulary", "desc": "50 Years Ago vs. Now: 산이 없어졌어요 (Mountains disappeared), 강이 없어졌어요 (The river disappeared)." },
+          { "term": "많다 → 많아졌어요", "meaning": "Became numerous / increased", "type": "Vocabulary", "desc": "50 Years Ago vs. Now: 차가 많아졌어요 (Cars increased), 사람이 많아졌어요." },
+          { "term": "빌딩이 생겼어요", "meaning": "Buildings appeared / were built", "type": "Grammar", "desc": "Remember: 있다 → 생기다 (NEVER 있어지다!)." },
+          { "term": "공기가 안 좋아졌어요", "meaning": "The air became bad / polluted", "type": "Vocabulary", "desc": "50 Years Ago vs. Now comparison using 안 좋다 → 안 좋아지다." },
+          { "term": "타다 → 잘 타게 됐어요", "meaning": "Came to ride/ski well", "type": "Expression", "desc": "Skill gained through practice: 많이 연습해서 지금은 잘 타게 됐어요." },
+          { "term": "받다 → 많이 받게 됐어요", "meaning": "Came to receive more (salary)", "type": "Expression", "desc": "Ex: 올해 승진해서 예전보다 월급을 많이 받게 됐어요." },
+          { "term": "마시다 → 못 마시게 될 거예요", "meaning": "Will end up unable to drink", "type": "Expression", "desc": "Future warning: 이렇게 점점 더러워지면 나중에는 이 물을 못 마시게 될 거예요." },
+          { "term": "살다 → 서울에 살게 됐어요", "meaning": "Ended up living in Seoul", "type": "Expression", "desc": "External life change: 서울에 있는 회사에 취직해서 이사 왔어요." },
+          { "term": "덥다 → 더워졌어요\n(NOT 덥게 되었어요!)", "meaning": "The weather got hot", "type": "Grammar", "desc": "EXAM TRAP: 덥다 is an ADJECTIVE, so it must take -어지다 (더워졌어요), NEVER -게 되다!" }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 ( )에 들어갈 단어는 뭐예요? 올바른 것을 고르세요.\n미리: 미용실에서 머리를 짧게 잘랐는데 괜찮아요?\n케이: 잘 어울려요. 미리 씨 머리가 점점 ( ).",
+            "qE": "What word goes into the blank?\nMiri: I cut my hair short at the salon, is it okay?\nKay: It suits you well. Miri, your hair is gradually ( becoming shorter ).",
+            "o": [
+              "짧아요 (is short)",
+              "짧아지네요 (is becoming short — observed change)",
+              "짧았네요 (was short)",
+              "짧을 거예요 (will be short)"
+            ],
+            "a": 1,
+            "eK": "'점점'과 함께 길이가 점차 변하는 상태를 나타낼 때는 형용사에 '-아/어/해지다'를 붙여요. '짧다 + -아지다 + -네요 → 짧아지네요'가 정답이에요.",
+            "eE": "With '점점' (gradually), attach '-아/어/해지다' to the adjective stem. '짧다 + -아지다 + -네요' yields '짧아지네요'."
+          },
+          {
+            "qK": "50년 전(산, 강, 논밭, 자전거)과 지금(고층 빌딩, 버스, 차, 많은 사람, 강 복개)을 비교할 때, 지금의 모습으로 틀린 문장을 고르세요.",
+            "qE": "Comparing 50 years ago (mountains, river, fields, bicycles) vs. Now (high-rise buildings, buses, cars, crowds, covered river), choose the INCORRECT sentence about now.",
+            "o": [
+              "산이 없어졌어요. (The mountains disappeared)",
+              "빌딩이 생겼어요. (Buildings appeared / were built)",
+              "차가 많아졌어요. (Cars became numerous)",
+              "강이 넓어졌어요. (The river became wider)"
+            ],
+            "a": 3,
+            "eK": "50년 전에 있던 강은 도로와 건물로 덮여서 '지금은 강이 없어졌어요'. 넓어진 것이 아니므로 4번이 틀린 문장이에요.",
+            "eE": "In the modern city scene, the old river was paved over ('강이 없어졌어요')—it did not become wider, making option D false."
+          },
+          {
+            "qK": "다음 문장을 보고 ( )에 들어갈 알맞은 말을 고르세요.\n나미: 피아노 칠 줄 알아요?\n미키: 네, 얼마 전에 시작해서 지금은 조금 ( ).",
+            "qE": "Choose the right expression for the blank.\nNami: Do you know how to play the piano?\nMiki: Yes, I started a while ago, so now I ( have come to play ) a little.",
+            "o": [
+              "쳤으면 좋겠어요 (I wish I played)",
+              "쳤어요 (played)",
+              "치게 됐어요 (have come to play)",
+              "칠게요 (I will play)"
+            ],
+            "a": 2,
+            "eK": "예전에는 못 치다가 연습해서 칠 수 있게 된 능력의 변화를 나타낼 때 동사 '치다'에 '-게 되다'를 붙여 '치게 됐어요'라고 해요.",
+            "eE": "To express acquiring a new skill over time for a verb like '치다', attach '-게 되다' → '치게 됐어요'."
+          },
+          {
+            "qK": "다음 문장 중 바르지 않은 것을 고르세요.",
+            "qE": "Choose the sentence that is NOT grammatically correct.",
+            "o": [
+              "날씨가 많이 덥게 되었어요. (Incorrect: 덥다 is an adjective → 더워졌어요)",
+              "결혼을 한 후 낭비를 하지 않게 되었어요. (After marriage, came not to waste money)",
+              "이직을 한 후 돈을 많이 모으게 되었어요. (After switching jobs, came to save a lot)",
+              "이제는 김치를 먹게 되었어요. (Now came to eat kimchi)"
+            ],
+            "a": 0,
+            "eK": "'덥다'는 형용사이므로 '-게 되다'가 아니라 '-아/어지다'를 써서 '날씨가 많이 더워졌어요'로 고쳐야 해요.",
+            "eE": "'덥다' is an adjective, so it requires '-아/어지다' ('더워졌어요'). '-게 되다' attaches only to verbs (낭비하지 않다, 모으다, 먹다)."
+          }
+        ]
+      },
+      "Lesson 2": {
+        "theme": "상태의 변화 2 (Change of State 2) · 문형 연습 3 & 종합 정리",
+        "summary": {
+          "overview": "Concludes \"Change of State 2\" (상태의 변화 2) with Pattern Practice 3 (-(으)려면 advice formulas & irregulars) and integrated Speaking, Reading & Listening synthesizing all three state-change grammars.",
+          "sections": [
+            {
+              "heading": "1. Pattern Practice 3: Verb + -(으)려면 (Irregulars & Advice)",
+              "kind": "grammar",
+              "meaning": "Expresses a goal or desired state in clause 1 paired with advice, instructions, or conditions in clause 2.",
+              "rules": [
+                {
+                  "rule": "ㅅ-Irregular (ㅅ drops before -으려면)",
+                  "examples": [
+                    "낫다 (to recover/heal) + -으려면 → 나으려면",
+                    "감기가 빨리 나으려면 병원에 가 보세요."
+                  ]
+                },
+                {
+                  "rule": "ㄹ-Final Stems (attach -려면 directly, keep ㄹ)",
+                  "examples": [
+                    "살다 → 살려면",
+                    "벌다 → 벌려면"
+                  ]
+                },
+                {
+                  "rule": "ㄷ-Irregular (ㄷ → ㄹ before -으려면)",
+                  "examples": [
+                    "걷다 → 걸으려면",
+                    "듣다 → 들으려면"
+                  ]
+                },
+                {
+                  "rule": "Common Advice Sentence Formulas",
+                  "examples": [
+                    "Verb + -(으)려면 + -(으)세요 (건강해지려면 운동을 하세요.)",
+                    "Verb + -(으)려면 + -아/어 보세요 (감기가 빨리 나으려면 병원에 가 보세요.)",
+                    "Verb + -(으)려면 + -아야/어야 해요 / -는 게 좋아요 (술을 줄이려면 취미를 가지세요.)"
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "2. Master Synthesis: All 3 State-Change Grammars",
+              "kind": "grammar",
+              "meaning": "Compare how to pick the exact right grammar on the Final Exam:",
+              "rules": [
+                {
+                  "rule": "1) Adjective + -아/어/해지다",
+                  "examples": [
+                    "Changes in appearance, health, feelings, environment",
+                    "뚱뚱해지다, 피곤해지다, 건강이 안 좋아지다, 목소리가 커지다, 깨끗해지다"
+                  ]
+                },
+                {
+                  "rule": "2) Verb + -게 되다",
+                  "examples": [
+                    "Changes in actions, habits, abilities, job/living situations",
+                    "먹게 되다 (NOT 먹어지다!), 아끼게 되다, 이직하게 되다, 살게 되다"
+                  ]
+                },
+                {
+                  "rule": "3) Verb + -(으)려면",
+                  "examples": [
+                    "Goal/intention + prerequisite action or advice",
+                    "술을 줄이려면 취미를 가지세요. / 다시 건강해지려면 운동을 하세요."
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "3. Key Integrated Expressions",
+              "kind": "vocab",
+              "items": [
+                { "ko": "감기에 걸리다 / 감기가 빨리 낫다", "en": "To catch a cold / recover quickly from a cold", "note": "낫다 → 나으려면" },
+                { "ko": "술을 줄이다 / 취미를 가지다", "en": "To cut down on alcohol / take up a hobby", "note": "Advice for lifestyle change" },
+                { "ko": "자격증을 따다", "en": "To earn / obtain a certificate", "note": "Career & salary advice" },
+                { "ko": "야식을 먹다", "en": "To eat late-night snacks", "note": "City life reading passage" },
+                { "ko": "목소리가 커지다", "en": "One's voice becomes louder", "note": "크다 (Adjective) → 커지다" },
+                { "ko": "쉽게 피곤해지다", "en": "To get tired easily", "note": "피곤하다 → 피곤해지다" }
+              ]
+            }
+          ]
+        },
+        "flashcards": [
+          { "term": "낫다 → 나으려면", "meaning": "If you want to recover / heal", "type": "Grammar", "desc": "ㅅ-irregular verb: ㅅ drops before -으려면. Ex: 감기가 빨리 나으려면 병원에 가 보세요." },
+          { "term": "걷다 → 걸으려면\n듣다 → 들으려면", "meaning": "If you want to walk / listen", "type": "Grammar", "desc": "ㄷ-irregular verbs: ㄷ changes to ㄹ before -으려면." },
+          { "term": "-(으)려면 + -(으)세요 /\n-아야 해요 / -는 게 좋아요", "meaning": "Goal + Advice sentence formula", "type": "Grammar", "desc": "Used to give advice for achieving a desired goal or state change." },
+          { "term": "감기에 걸리다", "meaning": "To catch a cold", "type": "Vocabulary", "desc": "Ex: 옷을 얇게 입어서 감기에 걸렸어요." },
+          { "term": "술을 줄이다", "meaning": "To cut down on drinking alcohol", "type": "Vocabulary", "desc": "Ex: 술을 줄이려면 취미를 가지세요." },
+          { "term": "취미를 가지다", "meaning": "To take up / have a hobby", "type": "Vocabulary", "desc": "Common healthy lifestyle advice expression." },
+          { "term": "자격증을 따다", "meaning": "To earn / obtain a certificate", "type": "Vocabulary", "desc": "Career development expression (paired with getting a higher salary)." },
+          { "term": "야식을 먹다", "meaning": "To eat late-night snacks", "type": "Vocabulary", "desc": "Ex: 친구들이랑 야식도 먹고 재미있게 놀았거든요." },
+          { "term": "쉽게 피곤해지다", "meaning": "To become tired easily", "type": "Expression", "desc": "피곤하다 (Adj) + -해지다 → 피곤해지다." },
+          { "term": "목소리가 커지다", "meaning": "Voice becomes louder", "type": "Grammar", "desc": "크다 is an ADJECTIVE → 커지다 (NOT 크게 되다!)." },
+          { "term": "먹게 돼서\n(NOT 먹어져서!)", "meaning": "Because I came to eat (more)", "type": "Grammar", "desc": "EXAM TRAP: 먹다 is an action VERB, so it takes -게 되다 (먹게 돼서), NEVER -어지다!" },
+          { "term": "3-Way State Change\nQuick Check", "meaning": "Adj → -아/어/해지다\nVerb → -게 되다\nGoal+Advice → -(으)려면", "type": "Grammar", "desc": "Master summary for Weeks 9–10 (Change of State 1 & 2)." }
+        ],
+        "quiz": [
+          {
+            "qK": "다음 ( )에 들어갈 단어는 뭐예요? 올바른 것을 고르세요.\n가: 어제 너무 추웠는데 옷을 얇게 입어서 감기에 걸렸어요.\n나: 네, 많이 힘들겠어요. 빨리 ( ) 병원에 가 보세요.",
+            "qE": "What word goes in the blank?\nA: It was cold yesterday, and I dressed lightly and caught a cold.\nB: That must be tough. If you want to ( recover ) quickly, go to the hospital.",
+            "o": [
+              "나슬려면 (incorrect)",
+              "나려면 (missing 으)",
+              "낫으려면 (ㅅ did not drop)",
+              "나으려면 (correct ㅅ-irregular)"
+            ],
+            "a": 3,
+            "eK": "'낫다'는 ㅅ 불규칙 동사이므로 모음으로 시작하는 '-으려면' 앞에서 받침 ㅅ이 탈락하여 '나으려면'이 돼요.",
+            "eE": "'낫다' (to recover) is a ㅅ-irregular verb: ㅅ drops before '-으려면', forming '나으려면'."
+          },
+          {
+            "qK": "다음 문장을 읽고 제이크 씨에게 조언해 주세요. 올바른 것을 고르세요.\n\"저는 제이크예요. 올해 한국 회사로 이직했어요. 그런데 예전보다 월급이 적어졌어요. 그래서 저금을 적게 해요. 술은 더 많이 마시게 되었어요. 그래서 뚱뚱해졌어요. 저는 월급을 많이 받고 저금을 많이 하고 싶어요. 술을 줄이고 싶고 날씬해지고 싶어요.\"",
+            "qE": "Read Jake's story (lower salary, less savings, drinking more, gained weight; wants higher pay, more savings, less alcohol, to get slim) and choose the correct advice.",
+            "o": [
+              "월급을 많이 받으면 자격증을 따세요. (Logic reversed with -면)",
+              "날씬해지지만 운동을 하세요. (Wrong connector -지만)",
+              "술을 줄이려면 취미를 가지세요. (If you want to cut down on drinking, take up a hobby)",
+              "저금을 하면 돈을 아끼세요. (Logic reversed with -면)"
+            ],
+            "a": 2,
+            "eK": "목표(술을 줄이고 싶다)를 이루기 위한 조언을 할 때는 '-(으)려면'을 써서 '술을 줄이려면 취미를 가지세요'라고 하는 것이 자연스럽고 정확해요.",
+            "eE": "Use '-(으)려면' to connect Jake's stated goal ('술을 줄이고 싶어요') with practical advice: '술을 줄이려면 취미를 가지세요'."
+          },
+          {
+            "qK": "다음을 읽고 내용과 맞는 것을 고르세요.\n\"저는 계속 시골에 살았는데 올해 도시로 이사 왔어요. 처음에는 도시 생활이 재미있었어요. 밤늦게까지 여는 가게가 많아서 친구들이랑 야식도 먹고 술도 마시면서 재미있게 놀았거든요. 하지만 지금은 건강이 안 좋아졌어요. 쉽게 피곤해지고 뚱뚱해졌어요. 다시 건강해지려면 어떻게 해야 할까요?\"",
+            "qE": "Read the passage (moved from countryside to city; city life was fun at first hanging out with friends eating late-night snacks and drinking, but health worsened) and choose the matching statement.",
+            "o": [
+              "저는 계속 친구들과 밤늦게까지 놀고 싶어요. (Wants to keep staying up late)",
+              "저는 도시로 이사 와서 재미있게 놀았어요. (Moved to the city and had fun hanging out)",
+              "저는 도시로 이사 와서 불편해졌어요. (Became uncomfortable after moving)",
+              "저는 시골에 살고 있어서 건강이 안 좋아졌어요. (Health worsened from countryside life)"
+            ],
+            "a": 1,
+            "eK": "글에 '올해 도시로 이사 왔어요... 친구들이랑 야식도 먹고 술도 마시면서 재미있게 놀았거든요'라고 나와 있으므로 2번이 내용과 일치해요.",
+            "eE": "The passage directly states the writer moved to the city and had fun hanging out with friends, making option B accurate."
+          },
+          {
+            "qK": "다음 문장의 틀린 부분을 바르게 고친 것을 고르세요.\n\"저는 예전에는 날씬했지만 결혼 후에 많이 (ⓐ먹어져서) 뚱뚱해졌어요. 그리고 목소리도 (ⓑ커지고) … 결혼 전에는 쇼핑도 많이 했는데 지금은 돈을 (ⓒ아끼게 됐어요.) 하지만 사랑하는 사람과 함께 (ⓓ살게 되어서) 행복해졌어요.\"",
+            "qE": "Choose the correct revision for the grammatical error in the passage.",
+            "o": [
+              "ⓐ 먹어져서 → 먹게 돼서 (먹다 is a verb → must use -게 되다)",
+              "ⓑ 커지고 → 크게 되고 (크다 is an adjective, 커지고 is already correct)",
+              "ⓒ 아끼게 됐어요 → 아껴졌어요 (아끼다 is a verb, 아끼게 됐어요 is already correct)",
+              "ⓓ 살게 되어서 → 살아져서 (살다 is a verb, 살게 되어서 is already correct)"
+            ],
+            "a": 0,
+            "eK": "'먹다'는 동사이므로 '-어지다'가 아니라 '-게 되다'를 써서 '먹게 돼서(먹게 되어서)'로 고쳐야 해요. (크다=형용사→커지고, 아끼다/살다=동사→-게 되다 모두 맞음)",
+            "eE": "'먹다' is an action verb and must take '-게 되다' ('먹게 돼서'), not '-어지다'. The other three (커지고, 아끼게 됐어요, 살게 되어서) are already correct."
+          }
+        ]
+      }
+    }
+  }
+}
