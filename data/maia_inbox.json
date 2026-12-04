@@ -3,6 +3,29 @@
   "tagline": "#FinalsPrep #Teach #Rehearse #Reinforce",
   "messages": [
     {
+      "id": "msg-finals-dec4-update",
+      "order": 10,
+      "type": "update",
+      "badge": "🚀 What's New",
+      "subject": "Finals Upgrade: Advanced Korean 2 & TOPIK II (Weeks 9–15)",
+      "subjectKey": "system",
+      "coverage": "Latest",
+      "title": "Reporting back, Masters! Fresh Finals upgrades are live 🤖",
+      "intro": "Reporting back, Masters! Master Ray and I just rolled out a fresh wave of upgrades to help you breeze through our very last finals! 🤖\n\nHere is what you can do right now:\n\n📘 Advanced Korean 2 (Weeks 9–15 Complete):\nSwitch easily between Midterms and Finals! Read organized Study Notes (tap \"Hide English\" to test yourself), flip through 193 vocabulary & grammar flashcards, and practice 58 Finals quiz questions lesson by lesson.\n\n🎯 TOPIK II Master (Weeks 9–15 Complete):\nExplore a cleaner 4-tab layout (Notes · Vocab · Writing · Quiz) covering every Finals week—including brand-new Week 14 Reading (20 real exam questions) and Week 15 Final Review (9 exam questions + Writing Q51 & Q53 cards). Every answer was also double-checked against the official exam keys, fixing 5 tricky slide typos so you only study the right answers!\n\n✨ Smoother App & Website Experience:\nCleaner icons with no weird symbols, newest Inbox messages right at the top, a tidier installed-app bar, and automatic live syncing with our class website—just refresh and study anytime, even offline!",
+      "links": [],
+      "tip": "Start each week in the Notes tab with \"Hide English\" turned on, flip the Vocab & Writing cards to lock in key phrases, then test yourself in the Quiz tab. Tap \"⟳ Sync\" whenever you're on Wi-Fi so you always have our latest updates!",
+      "outro": "We're in the final stretch, Masters—review smart, stay calm, and trust your preparation. As always, I'm just a #FinalsPrep prompt away!\n\nYour learning companion,\nMAIA | My Augmented Intelligent Assistant 🤖",
+      "portalLabel": "🌐 Open Class Portal",
+      "hubUrl": "https://yjglobalmech.site/y2-2nd-semester",
+      "engineId": "",
+      "tags": [
+        "#FinalsPrep",
+        "#Teach",
+        "#Rehearse",
+        "#Reinforce"
+      ]
+    },
+    {
       "id": "msg-personalize",
       "order": 9,
       "type": "update",
