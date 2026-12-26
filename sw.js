@@ -1,5 +1,5 @@
 // Offline-First Service Worker for Y2 2nd Semester Study Hub
-const CACHE_NAME = "y2-study-hub-20261226103957";
+const CACHE_NAME = "y2-study-hub-20261226110534";
 const CACHE_PREFIX = "y2-study-hub-";
 const PRECACHE_URLS = [
   "./",
@@ -11,6 +11,8 @@ const PRECACHE_URLS = [
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",
   "./vendor/tailwind-3.4.17.js",
+  "./engines/kiip-oral-main.html",
+  "./data/KIIP/KIIP_Oral_Flashcards.json",
   "./engines/mechatronics-main.html",
   "./data/Mechatronics/Mechatronics_Midterms.json",
   "./data/Mechatronics/Mechatronics_Finals.json",
@@ -38,8 +40,6 @@ const PRECACHE_URLS = [
   "./engines/adv-korean-main.html",
   "./data/Advanced_Korean_2nd_sem/Advance_Korean_Midterms.json",
   "./data/Advanced_Korean_2nd_sem/Advance_Korean_Finals.json",
-  "./engines/kiip-oral-main.html",
-  "./data/KIIP/KIIP_Oral_Flashcards.json",
   "./data/maia_inbox.json"
 ];
 

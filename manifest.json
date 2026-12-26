@@ -31,6 +31,18 @@
   ],
   "shortcuts": [
     {
+      "name": "KIIP Oral Practice",
+      "short_name": "KIIP Oral",
+      "url": "./index.html#kiip-oral-main",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
       "name": "Mechatronics",
       "short_name": "Mechatronics",
       "url": "./index.html#mechatronics-main",
@@ -58,18 +70,6 @@
       "name": "TOPIK II Master",
       "short_name": "TOPIK II",
       "url": "./index.html#topik2-master",
-      "icons": [
-        {
-          "src": "./icons/icon-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "Precision Measurement",
-      "short_name": "Precision",
-      "url": "./index.html#precision-main",
       "icons": [
         {
           "src": "./icons/icon-192.png",
